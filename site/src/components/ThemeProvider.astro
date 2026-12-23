@@ -1,0 +1,10 @@
+{/* Padrao escuro: so usa o tema claro se a pessoa escolheu pela alternancia. */}
+<script is:inline>
+  (() => {
+    let stored = null;
+    try {
+      stored = localStorage.getItem('starlight-theme');
+    } catch (e) {}
+    document.documentElement.dataset.theme = stored === 'light' ? 'light' : 'dark';
+  })();
+</script>

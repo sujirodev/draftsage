@@ -1,0 +1,106 @@
+---
+import { Aside } from '@astrojs/starlight/components';
+import { withBase } from '../site.config';
+
+interface Props {
+  lang?: 'en' | 'pt-BR';
+}
+const { lang = 'en' } = Astro.props;
+const pt = lang === 'pt-BR';
+
+// Gerado por scripts/release-data.mjs antes do build. Ausente ou ilegivel = sem release.
+const files = import.meta.glob('../data/release.json', { eager: true, import: 'default' });
+const data: any = Object.values(files)[0] ?? { status: 'none' };
+
+const t = pt
+  ? {
+      noneTitle: 'Ainda não há release público',
+      none: 'Não existe release público do DraftSage. Os binários também não são assinados. A inscrição para assinatura de código está pendente.',
+      none2: 'Enquanto não houver release, a única forma de rodar é compilar a partir do código-fonte.',
+      install: 'Instalação',
+      signing: 'Code signing policy',
+      version: 'Versão',
+      date: 'Data',
+      file: 'Arquivo',
+      size: 'Tamanho',
+      hash: 'SHA-256',
+      noHash: 'não listado no SHA256SUMS',
+      pre: 'pré-lançamento',
+      page: 'Página do release no GitHub',
+      unsigned: 'Os binários não são assinados. Confira o SHA-256 antes de executar.',
+      noSums: 'Este release não traz um SHA256SUMS legível: não há hash publicado para conferir.',
+    }
+  : {
+      noneTitle: 'No public release yet',
+      none: 'There is no public release of DraftSage. The binaries are not signed either. The code-signing application is pending.',
+      none2: 'Until a release exists, the only way to run it is to build it from the source.',
+      install: 'Installation',
+      signing: 'Code signing policy',
+      version: 'Version',
+      date: 'Date',
+      file: 'File',
+      size: 'Size',
+      hash: 'SHA-256',
+      noHash: 'not listed in SHA256SUMS',
+      pre: 'pre-release',
+      page: 'Release page on GitHub',
+      unsigned: 'The binaries are not signed. Check the SHA-256 before you run a file.',
+      noSums: 'This release has no readable SHA256SUMS: there is no published hash to check.',
+    };
+
+const prefix = pt ? 'pt-br/' : '';
+const fmtSize = (n: number) => (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MiB` : `${Math.max(1, Math.round(n / 1024))} KiB`);
+const isHttps = (u: unknown): u is string => typeof u === 'string' && u.startsWith('https://');
+const date = data.publishedAt ? String(data.publishedAt).slice(0, 10) : null;
+---
+
+{
+  data.status === 'ok' ? (
+    <div class="ds-release">
+      <p>
+        <strong>{t.version}:</strong> <code>{data.tag}</code>
+        {data.prerelease && <span> ({t.pre})</span>}
+        {date && (
+          <>
+            {' '}
+            · <strong>{t.date}:</strong> <time datetime={date}>{date}</time>
+          </>
+        )}
+      </p>
+      <div class="ds-release-table">
+        <table>
+          <thead>
+            <tr>
+              <th>{t.file}</th>
+              <th>{t.size}</th>
+              <th>{t.hash}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {data.assets.map((a: any) => (
+              <tr>
+                <td>{isHttps(a.url) ? <a href={a.url}>{a.name}</a> : a.name}</td>
+                <td>{typeof a.size === 'number' ? fmtSize(a.size) : ''}</td>
+                <td>{a.sha256 ? <code class="ds-hash">{a.sha256}</code> : <em>{t.noHash}</em>}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {!data.hasSums && <p>{t.noSums}</p>}
+      <p>{t.unsigned}</p>
+      {isHttps(data.url) && (
+        <p>
+          <a href={data.url}>{t.page}</a>
+        </p>
+      )}
+    </div>
+  ) : (
+    <Aside type="caution" title={t.noneTitle}>
+      <p>{t.none}</p>
+      <p>
+        {t.none2} <a href={withBase(`${prefix}installation/`)}>{t.install}</a>. <a href={withBase(`${prefix}code-signing-policy/`)}>{t.signing}</a>.
+      </p>
+    </Aside>
+  )
+}

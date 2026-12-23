@@ -1,0 +1,93 @@
+{
+ "stats": {
+  "defaultLane": "middle",
+  "cid": 157,
+  "lane": "top",
+  "vsLane": "top",
+  "analysed": 24980317,
+  "avgWr": 51.64,
+  "br": 26.8,
+  "pr": "2.93",
+  "wr": "50.33",
+  "lanes": {
+   "top": 22.4,
+   "jungle": 0.1,
+   "middle": 60.1,
+   "bottom": 17,
+   "support": 0.4
+  },
+  "counters": {
+   "strong": [
+    81,
+    901,
+    110
+   ],
+   "weak": [
+    92,
+    58,
+    904
+   ]
+  }
+ },
+ "counters": [
+  {
+   "cid": 81,
+   "vsWr": 71.05,
+   "n": 114,
+   "d1": 14.41,
+   "d2": 12.46,
+   "allWr": 56.64,
+   "defaultLane": "bottom"
+  },
+  {
+   "cid": 901,
+   "vsWr": 64.04,
+   "n": 114,
+   "d1": 12.29,
+   "d2": 10.33,
+   "allWr": 51.75,
+   "defaultLane": "bottom"
+  },
+  {
+   "cid": 110,
+   "vsWr": 61.67,
+   "n": 300,
+   "d1": 10.17,
+   "d2": 8.21,
+   "allWr": 51.5,
+   "defaultLane": "bottom"
+  },
+  {
+   "cid": 4,
+   "vsWr": 61.11,
+   "n": 126,
+   "d1": 11.05,
+   "d2": 9.09,
+   "allWr": 50.06,
+   "defaultLane": "middle"
+  },
+  {
+   "cid": 103,
+   "vsWr": 61.11,
+   "n": 144,
+   "d1": 14.99,
+   "d2": 13.03,
+   "allWr": 46.12,
+   "defaultLane": "middle"
+  },
+  {
+   "cid": 82,
+   "vsWr": 49.56,
+   "n": 1489,
+   "d1": 1.82,
+   "d2": -0.14,
+   "allWr": 47.74,
+   "defaultLane": "top"
+  }
+ ],
+ "response": {
+  "valid": true,
+  "duration": "30"
+ },
+ "_nota": "reduzido: 5 primeiros + mordekaiser"
+}

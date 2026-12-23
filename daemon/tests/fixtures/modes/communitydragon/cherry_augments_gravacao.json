@@ -1,0 +1,744 @@
+[
+ {
+  "id": 2010,
+  "augmentNameId": "ARAM_DoubleTap",
+  "nameTRA": "Double Tap",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DualWield_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DualWield_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 1322,
+  "augmentNameId": "ARAM_GetExcited",
+  "nameTRA": "Get Excited!",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GetExcited_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GetExcited_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 1405,
+  "augmentNameId": "ARAM_SpeedDemon",
+  "nameTRA": "Speed Demon",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SpeedDemon_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SpeedDemon_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kSpeed"
+  ]
+ },
+ {
+  "id": 2009,
+  "augmentNameId": "ARAM_Zealot",
+  "nameTRA": "Zealot",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Zealot_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Zealot_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kGeneral"
+  ]
+ },
+ {
+  "id": 1344,
+  "augmentNameId": "FinalForm",
+  "nameTRA": "Final Form",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/FinalForm_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/FinalForm_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kResilience",
+   "kDamage"
+  ]
+ },
+ {
+  "id": 1325,
+  "augmentNameId": "GlassCannon",
+  "nameTRA": "Glass Cannon",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GlassCannon_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GlassCannon_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 2043,
+  "augmentNameId": "NatureIsHealing",
+  "nameTRA": "Nature is Healing",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/NatureIsHealing_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/NatureIsHealing_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kResilience"
+  ]
+ },
+ {
+  "id": 393,
+  "augmentNameId": "Quest_VoidImmolation",
+  "nameTRA": "Icathia's Fall",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Quest_VoidImmolation_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Quest_VoidImmolation_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage",
+   "kResilience",
+   "kQuest"
+  ]
+ },
+ {
+  "id": 205,
+  "augmentNameId": "ADAPt",
+  "nameTRA": "ADAPt",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ADAPt_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ADAPt_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kGeneral"
+  ]
+ },
+ {
+  "id": 1,
+  "augmentNameId": "AcceleratingSorcery",
+  "nameTRA": "Accelerating Sorcery",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/AcceleratingSorcery_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/AcceleratingSorcery_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kSpeed"
+  ]
+ },
+ {
+  "id": 336,
+  "augmentNameId": "AimForTheHead",
+  "nameTRA": "Aim for the Head",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Aim_For_The_Head_Small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Aim_For_The_Head_Large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 322,
+  "augmentNameId": "AugmentedPower",
+  "nameTRA": "Augmented Power",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Augmented_Power_Small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Augmented_Power_Large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 215,
+  "augmentNameId": "DarkBlessing",
+  "nameTRA": "Dark Blessing",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DarkBlessing_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DarkBlessing_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kResilience",
+   "kGeneral"
+  ]
+ },
+ {
+  "id": 19,
+  "augmentNameId": "Dashing",
+  "nameTRA": "Dashing",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Dashing_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Dashing_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kSpeed"
+  ]
+ },
+ {
+  "id": 23,
+  "augmentNameId": "DemonsDance",
+  "nameTRA": "Demon's Dance",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DemonsDance_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DemonsDance_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kSpeed",
+   "kResilience"
+  ]
+ },
+ {
+  "id": 218,
+  "augmentNameId": "Desecrator",
+  "nameTRA": "Desecrator",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Desecrator_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Desecrator_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kResilience"
+  ]
+ },
+ {
+  "id": 330,
+  "augmentNameId": "Despoil",
+  "nameTRA": "Despoil",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Desecrator_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Desecrator_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kSpeed"
+  ]
+ },
+ {
+  "id": 102,
+  "augmentNameId": "DontChase",
+  "nameTRA": "Don't Chase",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DontChase_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DontChase_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 219,
+  "augmentNameId": "Doomsayer",
+  "nameTRA": "Doomsayer",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Doomsayer_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Doomsayer_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage",
+   "kGeneral"
+  ]
+ },
+ {
+  "id": 216,
+  "augmentNameId": "Dreadbringer",
+  "nameTRA": "Dreadbringer",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Plaguebearer_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Plaguebearer_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kResilience"
+  ]
+ },
+ {
+  "id": 225,
+  "augmentNameId": "DualWield",
+  "nameTRA": "Dual Wield",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DualWield_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DualWield_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 30,
+  "augmentNameId": "Eureka",
+  "nameTRA": "Eureka",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Eureka_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Eureka_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kSpeed"
+  ]
+ },
+ {
+  "id": 220,
+  "augmentNameId": "FanTheHammer",
+  "nameTRA": "Fan the Hammer",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/FanTheHammer_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/FanTheHammer_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 36,
+  "augmentNameId": "Firebrand",
+  "nameTRA": "Firebrand",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Firebrand_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Firebrand_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 195,
+  "augmentNameId": "GiantSlayer",
+  "nameTRA": "Giant Slayer",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/GiantSlayer_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/GiantSlayer_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kSpeed",
+   "kDamage"
+  ]
+ },
+ {
+  "id": 41,
+  "augmentNameId": "Goliath",
+  "nameTRA": "Goliath",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Goliath_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Goliath_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kResilience",
+   "kDamage"
+  ]
+ },
+ {
+  "id": 138,
+  "augmentNameId": "Goredrink",
+  "nameTRA": "Goredrink",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/GoreDrink_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/GoreDrink_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kResilience"
+  ]
+ },
+ {
+  "id": 181,
+  "augmentNameId": "HeavyHitter",
+  "nameTRA": "Heavy Hitter",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/HeavyHitter_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/HeavyHitter_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kResilience",
+   "kDamage"
+  ]
+ },
+ {
+  "id": 45,
+  "augmentNameId": "InfernalConduit",
+  "nameTRA": "Infernal Conduit",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/InfernalConduit_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/InfernalConduit_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage",
+   "kSpeed"
+  ]
+ },
+ {
+  "id": 211,
+  "augmentNameId": "ItsKillingTime",
+  "nameTRA": "It's Killing Time",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ItsKillingTime_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ItsKillingTime_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 48,
+  "augmentNameId": "JeweledGauntlet",
+  "nameTRA": "Jeweled Gauntlet",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/JeweledGauntlet_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/JeweledGauntlet_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 51,
+  "augmentNameId": "LightemUp",
+  "nameTRA": "Light 'em Up!",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/LightEmUp_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/LightEmUp_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 52,
+  "augmentNameId": "LightningStrikes",
+  "nameTRA": "Lightning Strikes",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/LightningStrikes_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/LightningStrikes_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 133,
+  "augmentNameId": "MagicMissile",
+  "nameTRA": "Magic Missile",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MagicMissile_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MagicMissile_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 172,
+  "augmentNameId": "MirrorImage",
+  "nameTRA": "Mirror Image",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MirrorImage_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MirrorImage_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kUtility"
+  ]
+ },
+ {
+  "id": 57,
+  "augmentNameId": "MountainSoul",
+  "nameTRA": "Mountain Soul",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MountainSoul_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MountainSoul_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kResilience"
+  ]
+ },
+ {
+  "id": 43,
+  "augmentNameId": "NowYouSeeMe",
+  "nameTRA": "Now You See Me",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/NowYouSeeMe_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/NowYouSeeMe_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kUtility"
+  ]
+ },
+ {
+  "id": 60,
+  "augmentNameId": "OceanSoul",
+  "nameTRA": "Ocean Soul",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/OceanSoul_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/OceanSoul_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kResilience"
+  ]
+ },
+ {
+  "id": 208,
+  "augmentNameId": "OrbitalLaser",
+  "nameTRA": "Orbital Laser",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/OrbitalLaser_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/OrbitalLaser_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 64,
+  "augmentNameId": "Perseverance",
+  "nameTRA": "Perseverance",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Perseverance_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Perseverance_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kResilience"
+  ]
+ },
+ {
+  "id": 333,
+  "augmentNameId": "Quest_RiteOfTheForgeGod",
+  "nameTRA": "Quest: Rite Of The Forge God",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Quest_Rite_of_the_Forge_God_Small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Quest_Rite_of_the_Forge_God_Large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kGeneral"
+  ]
+ },
+ {
+  "id": 156,
+  "augmentNameId": "Quest_WoogletsWitchcap",
+  "nameTRA": "Quest: Wooglet's Witchcap",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Quest_WoogletsWitchcap_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Quest_WoogletsWitchcap_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage",
+   "kUtility"
+  ]
+ },
+ {
+  "id": 120,
+  "augmentNameId": "ServeBeyondDeath",
+  "nameTRA": "Serve Beyond Death",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ServeBeyondDeath_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ServeBeyondDeath_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kUtility"
+  ]
+ },
+ {
+  "id": 232,
+  "augmentNameId": "SlimeTime",
+  "nameTRA": "Slime Time",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SlimeTime_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SlimeTime_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kDamage",
+   "kResilience"
+  ]
+ },
+ {
+  "id": 75,
+  "augmentNameId": "SlowCooker",
+  "nameTRA": "Slow Cooker",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SlowCooker_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SlowCooker_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 214,
+  "augmentNameId": "SpinToWin",
+  "nameTRA": "Spin To Win",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SpinToWin_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SpinToWin_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 79,
+  "augmentNameId": "SymphonyofWar",
+  "nameTRA": "Symphony of War",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SymphonyOfWar_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SymphonyOfWar_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kDamage",
+   "kSpeed"
+  ]
+ },
+ {
+  "id": 313,
+  "augmentNameId": "TankEngine",
+  "nameTRA": "Tank Engine",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Tank_Engine_Small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Tank_Engine_Large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kResilience"
+  ]
+ },
+ {
+  "id": 82,
+  "augmentNameId": "TheBrutalizer",
+  "nameTRA": "The Brutalizer",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TheBrutalizer_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TheBrutalizer_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 238,
+  "augmentNameId": "TransmutePrismatic",
+  "nameTRA": "Transmute: Prismatic",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TransmutePrismatic_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TransmutePrismatic_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kUtility"
+  ]
+ },
+ {
+  "id": 87,
+  "augmentNameId": "Typhoon",
+  "nameTRA": "Typhoon",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Typhoon_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Typhoon_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 233,
+  "augmentNameId": "UltimateRoulette",
+  "nameTRA": "Ultimate Roulette",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/UltimateRevolution_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/UltimateRevolution_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kUtility"
+  ]
+ },
+ {
+  "id": 314,
+  "augmentNameId": "Unshackled",
+  "nameTRA": "Unshackled",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Unshackled_Small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Unshackled_Large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kUtility"
+  ]
+ },
+ {
+  "id": 92,
+  "augmentNameId": "Vulnerability",
+  "nameTRA": "Vulnerability",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Vulnerability_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Vulnerability_large.png",
+  "rarity": "kGold",
+  "augmentDisplayTags": [
+   "kDamage"
+  ]
+ },
+ {
+  "id": 96,
+  "augmentNameId": "WisdomofAges",
+  "nameTRA": "Wisdom of Ages",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/WisdomOfAges_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/WisdomOfAges_large.png",
+  "rarity": "kPrismatic",
+  "augmentDisplayTags": [
+   "kGeneral"
+  ]
+ },
+ {
+  "id": 97,
+  "augmentNameId": "WitchfulThinking",
+  "nameTRA": "Witchful Thinking",
+  "simpleNameTRA": "",
+  "summaryDescription": "",
+  "augmentSmallIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/WitchfulThinking_small.png",
+  "augmentLargeIconPath": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/WitchfulThinking_large.png",
+  "rarity": "kSilver",
+  "augmentDisplayTags": [
+   "kDamage",
+   "kGeneral"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+class LolListAramAugments: champion_id,data
+class Data: augments
+class Augment: id,name,tier,performance,popular
+
+# primeiros 10 de 151
+Augment(1129,"Marksmage",3,79.35,0.22)
+Augment(1349,"Ultimate Awakening",3,83.16,0.21)
+Augment(1002,"Apex Inventor",3,80.31,0.21)
+Augment(2083,"Tooth Fairy",3,84.4,0.21)
+Augment(1344,"Final Form",3,84.21,0.2)
+Augment(1413,"Stuck In Here With Me",3,83.95,0.2)
+Augment(2016,"Juiced",3,81.34,0.19)
+Augment(1018,"Courage of the Colossus",3,81.62,0.18)
+Augment(3078,"The Boom and the Bass",3,82.23,0.18)
+Augment(1310,"Clown College",3,83.92,0.18)

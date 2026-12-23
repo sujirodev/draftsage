@@ -1,0 +1,9 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Landing from '../components/Landing.astro';
+import { copy } from '../landing-copy';
+---
+
+<StarlightPage frontmatter={{ title: copy.en.title, description: copy.en.description, template: 'splash' }}>
+  <Landing lang="en" />
+</StarlightPage>

@@ -1,0 +1,90 @@
+[
+ {
+  "id": 220000,
+  "name": "Stat Bonus",
+  "priceTotal": 750,
+  "categories": [
+   "Health",
+   "SpellBlock",
+   "Armor",
+   "Damage",
+   "CriticalStrike",
+   "AttackSpeed",
+   "SpellDamage",
+   "Mana",
+   "Consumable",
+   "CooldownReduction",
+   "SpellVamp",
+   "NonbootsMovement",
+   "Tenacity",
+   "MagicPenetration",
+   "ArmorPenetration",
+   "MagicResist",
+   "AbilityHaste"
+  ]
+ },
+ {
+  "id": 220005,
+  "name": "Legendary Tank Item",
+  "priceTotal": 2250,
+  "categories": []
+ },
+ {
+  "id": 220007,
+  "name": "Prismatic Item",
+  "priceTotal": 4000,
+  "categories": [
+   "Consumable"
+  ]
+ },
+ {
+  "id": 223084,
+  "name": "Heartsteel",
+  "priceTotal": 2500,
+  "categories": [
+   "Health"
+  ]
+ },
+ {
+  "id": 223111,
+  "name": "Mercury's Treads",
+  "priceTotal": 500,
+  "categories": [
+   "Boots",
+   "SpellBlock",
+   "Tenacity"
+  ]
+ },
+ {
+  "id": 447109,
+  "name": "Cruelty",
+  "priceTotal": 2750,
+  "categories": [
+   "Armor",
+   "SpellDamage",
+   "MagicResist"
+  ]
+ },
+ {
+  "id": 447122,
+  "name": "Black Hole Gauntlet",
+  "priceTotal": 2750,
+  "categories": [
+   "SpellBlock",
+   "AttackSpeed",
+   "OnHit",
+   "AbilityHaste"
+  ]
+ },
+ {
+  "id": 443061,
+  "name": "Force Of Entropy",
+  "priceTotal": 2750,
+  "categories": [
+   "Health",
+   "SpellBlock",
+   "Armor",
+   "CriticalStrike"
+  ]
+ }
+]

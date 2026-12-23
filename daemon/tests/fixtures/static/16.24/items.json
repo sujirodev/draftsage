@@ -1,0 +1,162 @@
+[
+ {
+  "id": 1001,
+  "name": "Boots"
+ },
+ {
+  "id": 1004,
+  "name": "Faerie Charm"
+ },
+ {
+  "id": 1006,
+  "name": "Rejuvenation Bead"
+ },
+ {
+  "id": 1011,
+  "name": "Giant's Belt"
+ },
+ {
+  "id": 1018,
+  "name": "Cloak of Agility"
+ },
+ {
+  "id": 1026,
+  "name": "Blasting Wand"
+ },
+ {
+  "id": 1027,
+  "name": "Sapphire Crystal"
+ },
+ {
+  "id": 1028,
+  "name": "Ruby Crystal"
+ },
+ {
+  "id": 1029,
+  "name": "Cloth Armor"
+ },
+ {
+  "id": 1031,
+  "name": "Chain Vest"
+ },
+ {
+  "id": 1033,
+  "name": "Null-Magic Mantle"
+ },
+ {
+  "id": 1035,
+  "name": "Emberknife"
+ },
+ {
+  "id": 1036,
+  "name": "Long Sword"
+ },
+ {
+  "id": 1037,
+  "name": "Pickaxe"
+ },
+ {
+  "id": 1038,
+  "name": "B. F. Sword"
+ },
+ {
+  "id": 1039,
+  "name": "Hailblade"
+ },
+ {
+  "id": 1040,
+  "name": "Obsidian Edge"
+ },
+ {
+  "id": 1042,
+  "name": "Dagger"
+ },
+ {
+  "id": 1043,
+  "name": "Recurve Bow"
+ },
+ {
+  "id": 1052,
+  "name": "Amplifying Tome"
+ },
+ {
+  "id": 1053,
+  "name": "Vampiric Scepter"
+ },
+ {
+  "id": 1054,
+  "name": "Doran's Shield"
+ },
+ {
+  "id": 1055,
+  "name": "Doran's Blade"
+ },
+ {
+  "id": 1056,
+  "name": "Doran's Ring"
+ },
+ {
+  "id": 1057,
+  "name": "Negatron Cloak"
+ },
+ {
+  "id": 1058,
+  "name": "Needlessly Large Rod"
+ },
+ {
+  "id": 1082,
+  "name": "Dark Seal"
+ },
+ {
+  "id": 1083,
+  "name": "Cull"
+ },
+ {
+  "id": 1086,
+  "name": "Doran's Bow"
+ },
+ {
+  "id": 1090,
+  "name": "Quest: Top"
+ },
+ {
+  "id": 1091,
+  "name": "Quest: Mid"
+ },
+ {
+  "id": 1092,
+  "name": "Quest: Bot"
+ },
+ {
+  "id": 1093,
+  "name": "Quest: Support"
+ },
+ {
+  "id": 1094,
+  "name": "Quest: Jungle"
+ },
+ {
+  "id": 1101,
+  "name": "Scorchclaw Pup"
+ },
+ {
+  "id": 1102,
+  "name": "Gustwalker Hatchling"
+ },
+ {
+  "id": 1103,
+  "name": "Mosstomper Seedling"
+ },
+ {
+  "id": 1104,
+  "name": "Eye of the Herald"
+ },
+ {
+  "id": 1105,
+  "name": "Mosstomper Seedling"
+ },
+ {
+  "id": 1106,
+  "name": "Gustwalker Hatchling"
+ }
+]

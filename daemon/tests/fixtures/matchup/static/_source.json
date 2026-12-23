@@ -1,0 +1,10 @@
+{
+ "_source": {
+  "urls": [
+   "https://raw.communitydragon.org/16.24/plugins/rcp-be-lol-game-data/global/default/v1/champion-summary.json",
+   "https://raw.communitydragon.org/16.24/plugins/rcp-be-lol-game-data/global/default/v1/items.json"
+  ],
+  "date": "2026-12-22",
+  "nota": "champion-summary reduzido a id/name/alias (ids < 10000); items reduzido a id/name/categories (ids < 10000); perkstyles e summoner-spells copiados de tests/fixtures/static/16.24"
+ }
+}

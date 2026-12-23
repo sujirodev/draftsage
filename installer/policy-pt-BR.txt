@@ -1,0 +1,71 @@
+draftsage - riscos, mudancas no sistema e licenca
+
+Leia antes de continuar. Para instalar, voce precisa aceitar este aviso.
+
+1. O que o draftsage e
+
+O draftsage e um programa open source (licenca GPL-3.0-only) que ajuda na selecao de
+campeoes do League of Legends: importa runas, feiticos e item sets, sugere picks e bans e
+mostra dados do confronto. Ele tem tres partes: um daemon local (roda so na sua maquina, em
+127.0.0.1), um painel dentro do client do League e um injetor que carrega esse painel na
+interface do client (LeagueClientUx.exe).
+
+O draftsage nao e afiliado, endossado nem aprovado pela Riot Games.
+
+2. Riscos com a Riot Games
+
+- Os Termos de Servico da Riot (secao 7.1) proibem "programas de terceiros nao autorizados,
+  incluindo mods". Injetar uma interface no client e, pela letra desses termos, um mod nao
+  autorizado. Nao existe declaracao oficial da Riot sobre o Pengu Loader nem sobre o
+  draftsage. Use por sua conta e risco: a conta pode sofrer punicao.
+- Automacoes na selecao de campeoes (aceitar partida, banir ou travar campeao sozinho) sao
+  citadas como motivo de banimento. No draftsage elas vem desligadas e so ligam com um aceite
+  de risco separado.
+- Na Coreia (servidor KR), apps que usam a API local do client foram proibidos no passado.
+  Nao use o draftsage em contas KR.
+- O draftsage nunca toca no processo do jogo (League of Legends.exe), nao le memoria e nao
+  automatiza nada dentro da partida.
+
+3. Mudancas no sistema
+
+- Arquivos: C:\Program Files\draftsage (programa, core do injetor e painel) e
+  C:\ProgramData\draftsage\draftsage-boot.dll (boot do injetor, pasta protegida: so
+  administradores gravam).
+- Registro do Windows, so se voce escolher "Ativar o injetor": o instalador grava o valor
+  Debugger em
+  HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\LeagueClientUx.exe
+  com o texto rundll32 "C:\ProgramData\draftsage\draftsage-boot.dll", #6000. Com isso o
+  Windows abre o LeagueClientUx.exe pelo nosso boot, que carrega o painel. Se ja existir um
+  valor de outro programa (por exemplo o Pengu Loader), ele e guardado em
+  HKLM\SOFTWARE\draftsage e volta no lugar quando voce desinstala o draftsage.
+- Iniciar com o Windows (opcional): valor "draftsage" em
+  HKCU\Software\Microsoft\Windows\CurrentVersion\Run. Aparece em Configuracoes > Aplicativos
+  > Inicializacao e pode ser desligado no icone da bandeja.
+- Dados do usuario: %LOCALAPPDATA%\draftsage (configuracao, cache, logs, estado do injetor).
+- Se algo falhar no injetor, o client abre normalmente, sem o painel. Para desligar sem
+  desinstalar, use o icone na bandeja (Injetor ligado) ou rode
+  "C:\Program Files\draftsage\daemon\draftsage-cli.exe" deactivate.
+
+4. Desinstalacao
+
+Pelo Windows (Configuracoes > Aplicativos > draftsage > Desinstalar). A desinstalacao:
+- remove o valor Debugger se ele for do draftsage e devolve o valor anterior (Pengu), se
+  houver backup e o arquivo dele ainda existir; nunca mexe em valor de outro programa;
+- apaga C:\Program Files\draftsage e C:\ProgramData\draftsage (arquivos em uso pelo client
+  aberto sao apagados no proximo reinicio do Windows);
+- remove a entrada de inicializacao e o painel da pasta de plugins do Pengu;
+- pergunta se voce quer apagar tambem %LOCALAPPDATA%\draftsage e a chave da Anthropic
+  guardada no Gerenciador de Credenciais.
+
+5. Privacidade
+
+O draftsage nao tem telemetria nem servidor proprio. A proxima tela mostra a politica de
+privacidade completa e, na tela de tarefas, da para desligar as consultas a servicos de
+terceiros (builds e estatisticas).
+
+6. Sem garantia
+
+Este programa e distribuido na esperanca de ser util, mas SEM NENHUMA GARANTIA, nem mesmo a
+garantia implicita de COMERCIALIZACAO ou de ADEQUACAO A UM PROPOSITO ESPECIFICO. Veja a GNU
+General Public License versao 3 (arquivo LICENSE, instalado em
+C:\Program Files\draftsage\licenses).

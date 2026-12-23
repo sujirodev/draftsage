@@ -1,0 +1,130 @@
+name: Site (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '.github/workflows/pages.yml'
+  pull_request:
+    paths:
+      - 'site/**'
+      - '.github/workflows/pages.yml'
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: site
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          package-manager-cache: false
+
+      - run: npm ci
+
+      # Em PR nao ha deploy: usa os padroes do astro.config.mjs.
+      - id: pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      # Fora de PR, URL e base vem do Pages (base_path vazio = site de usuario, base "/").
+      - name: Resolve site URL and base
+        if: github.event_name != 'pull_request'
+        env:
+          ORIGIN: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          echo "SITE_URL=$ORIGIN" >> "$GITHUB_ENV"
+          echo "SITE_BASE=${BASE_PATH:-/}" >> "$GITHUB_ENV"
+
+      # Le o ultimo release no build. O token vai so a este passo (leitura de release publico). Sem release ou
+      # sem rede o JSON fica "sem release" e o build segue.
+      - name: Read latest release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/release-data.mjs
+
+      # astro build direto: o "npm run build" refaria a leitura do release, agora sem token.
+      - name: Build
+        run: npx astro build
+
+      # lychee offline: so links internos. Em subcaminho (/repo), espelha o base dentro de uma raiz temporaria.
+      - name: Prepare lychee root
+        id: root
+        run: |
+          BASE="${SITE_BASE:-/draftsage}"
+          if [ "$BASE" = "/" ]; then
+            echo "dir=site/dist" >> "$GITHUB_OUTPUT"
+          else
+            mkdir -p "$RUNNER_TEMP/lychee-root/$(dirname "${BASE#/}")"
+            cp -r "$GITHUB_WORKSPACE/site/dist" "$RUNNER_TEMP/lychee-root/${BASE#/}"
+            echo "dir=$RUNNER_TEMP/lychee-root" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check internal links (lychee, offline)
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          args: --offline --no-progress --root-dir "${{ steps.root.outputs.dir }}" "site/dist/**/*.html"
+          fail: true
+
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        if: github.event_name != 'pull_request'
+        with:
+          path: site/dist
+
+  # Lighthouse CI (limiar 90). Job separado e nao bloqueante na primeira versao:
+  # o deploy nao depende dele. Para tornar bloqueante, remova continue-on-error e
+  # inclua "lighthouse" em needs do job deploy.
+  lighthouse:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          package-manager-cache: false
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - run: npx lhci autorun
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

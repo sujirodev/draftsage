@@ -1,0 +1,22 @@
+{
+ "fases": [
+  "Lobby"
+ ],
+ "champ_select": {
+  "posicoes": [],
+  "campeao_travado": null
+ },
+ "matchup_final": null,
+ "acoes": [],
+ "sugestoes": [],
+ "builds": [],
+ "matchup": [],
+ "cenario": "06-convite-amigo",
+ "modo": "lobby",
+ "inicio_utc": "2026-12-22T19:40:20Z",
+ "auto_accept": {},
+ "notas": [
+  "Convite de amigo (received-invitations, invitationType party, state Pending) chega em PreEndOfGame da Arena; aceito manualmente ~6 s depois.",
+  "Depois do aceite: received-invitations vazio e lobby troca para o grupo do amigo (2400, KIWI, mapa 12, 2 membros, local nao e lider)."
+ ]
+}

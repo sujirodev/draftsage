@@ -1,0 +1,116 @@
+{
+ "data": {
+  "lol": {
+   "champion": {
+    "activeFilters": {
+     "patch": "16.24",
+     "rank": "EmeraldPlus",
+     "role": "TOP",
+     "slug": "yasuo"
+    },
+    "build": {
+     "id": "1717675962",
+     "type": "MATCHUP_SPECIFIC",
+     "role": "TOP",
+     "patch": "16.24",
+     "vsChampionSlug": "mordekaiser",
+     "spells": [
+      3,
+      4
+     ],
+     "skillOrder": [
+      1,
+      3,
+      2,
+      1,
+      1,
+      4,
+      1,
+      3,
+      1,
+      3,
+      4,
+      3,
+      3,
+      2,
+      2,
+      4,
+      2,
+      2
+     ],
+     "perks": {
+      "IDs": [
+       8008,
+       9101,
+       9104,
+       8299,
+       8451,
+       8444,
+       5005,
+       5008,
+       5001
+      ],
+      "style": 8000,
+      "subStyle": 8400
+     },
+     "items": [
+      {
+       "type": "Starter",
+       "items": [
+        1086,
+        2003,
+        2003,
+        3340
+       ]
+      },
+      {
+       "type": "Early",
+       "items": [
+        1042,
+        1042,
+        1001
+       ]
+      },
+      {
+       "type": "Core",
+       "items": [
+        3153,
+        3006,
+        6673
+       ]
+      },
+      {
+       "type": "FullBuild",
+       "items": [
+        3031,
+        6333,
+        3026
+       ]
+      },
+      {
+       "type": "Situational",
+       "items": [
+        3036,
+        3033,
+        3091,
+        2504,
+        6665,
+        3072
+       ]
+      }
+     ],
+     "stats": {
+      "matchCount": 401,
+      "wins": 195
+     }
+    }
+   }
+  }
+ },
+ "_source": {
+  "url": "https://mobalytics.gg/api/lol/graphql/v1/query",
+  "method": "POST",
+  "date": "2026-12-22",
+  "query": "{ lol { champion(filters:{slug:\"yasuo\", role: TOP, gameMode: SUMMONER_RIFT}) { activeFilters { patch rank role slug } build(filters:{buildId:null, vsChampionSlug:\"mordekaiser\"}) { id type role patch vsChampionSlug spells skillOrder perks { IDs style subStyle } items { type items } stats { matchCount wins } } } } }"
+ }
+}

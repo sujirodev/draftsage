@@ -1,0 +1,63 @@
+---
+import { copy } from '../landing-copy';
+import { siteConfig, withBase } from '../site.config';
+
+interface Props {
+  lang: 'en' | 'pt-BR';
+}
+const { lang } = Astro.props;
+const t = copy[lang];
+const docsHref = withBase(`${lang === 'pt-BR' ? 'pt-br/' : ''}${t.docsHref}`);
+---
+
+<div class="ds-landing ds-wrap">
+  <section class="ds-hero">
+    <div>
+      <h1>{t.title}</h1>
+      <p class="ds-lead">{t.tagline}</p>
+      <div class="ds-actions">
+        <a class="ds-btn ds-btn-primary" href={withBase(`${lang === 'pt-BR' ? 'pt-br/' : ''}download/`)}>{t.download}</a>
+        <a class="ds-btn" href={siteConfig.repoUrl}>{t.github}</a>
+        <a class="ds-btn" href={docsHref}>{t.docs}</a>
+      </div>
+      <p class="ds-status">{t.status}</p>
+      <p class="ds-signing">
+        <a href={withBase(`${lang === 'pt-BR' ? 'pt-br/' : ''}code-signing-policy/`)}>Code signing policy</a>
+      </p>
+    </div>
+    <div class="ds-mock" role="img" aria-label={`${t.mockTag}: ${t.mockTitle}`}>
+      <span class="ds-mock-tag">{t.mockTag}</span>
+      <div class="ds-mock-label">{t.mockTitle}</div>
+      {
+        t.mockRows.map((r) => (
+          <div class="ds-mock-row" aria-hidden="true">
+            <span class="ds-mock-dot" />
+            <div>
+              <div class="ds-mock-label">{r.name}</div>
+              <div class="ds-mock-bar"><i style={`width:${r.pct}%`} /></div>
+            </div>
+            <span class="ds-mock-val">{r.wr}</span>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <ul class="ds-trust">
+    {t.trust.map((item) => <li>{item}</li>)}
+  </ul>
+
+  <section>
+    <h2>{t.featuresTitle}</h2>
+    <div class="ds-bento">
+      {
+        t.features.map((f) => (
+          <article class="ds-card">
+            <h3>{f.title}</h3>
+            <p>{f.body}</p>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+</div>

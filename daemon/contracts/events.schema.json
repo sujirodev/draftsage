@@ -1,0 +1,124 @@
+{
+  "$defs": {
+    "Envelope": {
+      "properties": {
+        "data": {
+          "default": null,
+          "title": "Data"
+        },
+        "rev": {
+          "title": "Rev",
+          "type": "integer"
+        },
+        "seq": {
+          "title": "Seq",
+          "type": "integer"
+        },
+        "ts": {
+          "title": "Ts",
+          "type": "string"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        },
+        "v": {
+          "const": 1,
+          "default": 1,
+          "title": "V",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "type",
+        "seq",
+        "rev",
+        "ts"
+      ],
+      "title": "Envelope",
+      "type": "object"
+    },
+    "Hello": {
+      "properties": {
+        "api_version": {
+          "title": "Api Version",
+          "type": "string"
+        },
+        "client": {
+          "default": "panel",
+          "title": "Client",
+          "type": "string"
+        },
+        "client_version": {
+          "default": "",
+          "title": "Client Version",
+          "type": "string"
+        },
+        "token": {
+          "title": "Token",
+          "type": "string"
+        },
+        "type": {
+          "const": "hello",
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "token",
+        "api_version"
+      ],
+      "title": "Hello",
+      "type": "object"
+    },
+    "Welcome": {
+      "properties": {
+        "api_version": {
+          "title": "Api Version",
+          "type": "string"
+        },
+        "rev": {
+          "title": "Rev",
+          "type": "integer"
+        },
+        "seq": {
+          "const": 0,
+          "default": 0,
+          "title": "Seq",
+          "type": "integer"
+        },
+        "state": {
+          "additionalProperties": true,
+          "title": "State",
+          "type": "object"
+        },
+        "type": {
+          "const": "welcome",
+          "default": "welcome",
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "api_version",
+        "rev",
+        "state"
+      ],
+      "title": "Welcome",
+      "type": "object"
+    }
+  },
+  "anyOf": [
+    {
+      "$ref": "#/$defs/Hello"
+    },
+    {
+      "$ref": "#/$defs/Welcome"
+    },
+    {
+      "$ref": "#/$defs/Envelope"
+    }
+  ],
+  "title": "draftsage WS /v1/events"
+}

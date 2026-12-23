@@ -1,0 +1,115 @@
+---
+title: Installation
+description: What exists today to install DraftSage, the registry change made by the injector, and how to turn it off.
+---
+
+import Repo from '../../components/Repo.astro';
+
+There is no public release. Today you either build the setup from the source or run the daemon from the source. Both are for people who are comfortable with a terminal.
+
+The maintainer tested on Windows 11 x64, with League client 16.24.848.5056 (CEF 108). Other Windows and client versions were not verified.
+
+## Setup built from the source
+
+You need Windows 11, Inno Setup 7.1.1, `uv` and Node.js with npm, plus the injector and panel builds done. From the repository root, in PowerShell 7:
+
+```powershell
+pwsh scripts/build-installer.ps1
+```
+
+It runs PyInstaller, prepares the payload and runs the Inno Setup compiler. The output is `build\installer\draftsage-<version>-setup.exe`. The setup asks for administrator rights and installs for all users.
+
+The setup:
+
+1. Shows the risk notice and the system changes. You must accept it. It also shows the privacy policy.
+2. Asks how to show the panel in the client: enable the injector (default), use Pengu Loader, or do nothing for now.
+3. Offers to turn off requests to third-party services and to start with Windows.
+4. Installs to `C:\Program Files\draftsage\` and the boot DLL to `C:\ProgramData\draftsage\`.
+5. Starts `draftsage.exe` without administrator rights. It stays in the tray.
+
+Silent install, with the tasks `injector`, `pengu` or `nomode`, plus `sources` and `autostart`:
+
+```powershell
+draftsage-0.1.0-setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /TASKS="injector,sources,autostart"
+```
+
+The setup never closes the League client. A DLL in use by an open client is moved to `C:\Windows\Temp` and deleted at the next restart.
+
+## Registry change (IFEO)
+
+If you choose "enable the injector", the setup writes a `Debugger` value for `LeagueClientUx.exe` here:
+
+```text
+HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\LeagueClientUx.exe
+```
+
+The value is `rundll32 "C:\ProgramData\draftsage\draftsage-boot.dll", #6000`. Windows then starts the client UI through the DraftSage boot, which loads the panel.
+
+If another program already has that value, such as Pengu Loader, the old value is saved in `HKLM\SOFTWARE\draftsage\IfeoBackup` and comes back when you uninstall. There is only one `Debugger` per executable, so the injector and Pengu cannot be active at the same time.
+
+Autostart uses `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, value `draftsage`.
+
+## Run the daemon from the source
+
+You need `uv` (it installs Python 3.13) and, for the panel, Node.js.
+
+```powershell
+cd daemon
+uv sync
+uv run draftsage run
+uv run draftsage print-token
+```
+
+To show the panel with Pengu Loader 1.1.6:
+
+```powershell
+cd painel
+npm ci
+npm run build
+npm run install-dev
+```
+
+Set the daemon to `pengu` mode (`uv run draftsage config set system.mode pengu`) so it copies `bridge.json` to the plugin folder. Restart the client UI.
+
+## Injector without the setup (development)
+
+Use an elevated PowerShell 7. With DraftSage installed, stop the installed daemon first with `draftsage-cli.exe stop`.
+
+```powershell
+pwsh scripts/build-injector.ps1
+cd painel; npm run build; cd ..
+pwsh scripts/injector-activate.ps1
+```
+
+`injector-activate.ps1` does this:
+
+1. Saves the current `Debugger` value, for example Pengu's, to `injector\backup-ifeo-pengu.txt`.
+2. Copies the boot, the core and the panel to their folders.
+3. Writes `%LOCALAPPDATA%\draftsage\runtime\active` and resets the circuit breaker.
+4. Changes the IFEO value and restarts the client UI.
+5. Waits up to 90 s for the panel to connect. If it does not, it rolls back by itself.
+
+To turn it off and go back exactly to Pengu:
+
+```powershell
+pwsh scripts/injector-deactivate.ps1 -Restart
+```
+
+The script only touches the value if it is DraftSage's. It does not delete Pengu files or yours.
+
+## If the client does not open, or opens without the panel
+
+- Kill switch: create an empty file `%LOCALAPPDATA%\draftsage\runtime\disabled` and restart the UI. The boot opens the client without injection. Delete the file to turn it back on.
+- Circuit breaker: 3 starts in a row without the core reporting health turn the injection off by itself.
+- New client patch with a CEF other than 108: the core refuses the hooks and the client opens normally.
+- Manual rollback, in an elevated prompt: restore the old `Debugger` value with `reg add`, or delete the `Debugger` value to have neither tool. The steps are in the <Repo path="blob/main/README.md">README</Repo>.
+
+## Updates
+
+There is no automatic updater. To update, install the new version over the old one or rebuild from the source.
+
+## Command line
+
+`draftsage-cli.exe`, next to `draftsage.exe`, has `activate`, `deactivate`, `pengu-install`, `pengu-uninstall`, `autostart on|off`, `stop` and `self-test`.
+
+See also [Download](../download/) and [Risks](../risks/).

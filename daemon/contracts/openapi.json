@@ -1,0 +1,2513 @@
+{
+  "components": {
+    "schemas": {
+      "ApplyRequest": {
+        "properties": {
+          "champion_id": {
+            "exclusiveMinimum": 0.0,
+            "title": "Champion Id",
+            "type": "integer"
+          },
+          "mode": {
+            "anyOf": [
+              {
+                "enum": [
+                  "rift",
+                  "aram"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mode"
+          },
+          "parts": {
+            "items": {
+              "enum": [
+                "runes",
+                "spells",
+                "items"
+              ],
+              "type": "string"
+            },
+            "minItems": 1,
+            "title": "Parts",
+            "type": "array"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "enum": [
+                  "top",
+                  "jungle",
+                  "middle",
+                  "bottom",
+                  "utility"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position"
+          },
+          "vs": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Vs"
+          }
+        },
+        "required": [
+          "champion_id"
+        ],
+        "title": "ApplyRequest",
+        "type": "object"
+      },
+      "ApplyResponse": {
+        "properties": {
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/PartResult"
+            },
+            "title": "Results",
+            "type": "array"
+          }
+        },
+        "required": [
+          "results"
+        ],
+        "title": "ApplyResponse",
+        "type": "object"
+      },
+      "Arsenal": {
+        "additionalProperties": false,
+        "properties": {
+          "boots": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/BootsPick"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "core_order": {
+            "items": {
+              "$ref": "#/components/schemas/CoreSlot"
+            },
+            "title": "Core Order",
+            "type": "array"
+          },
+          "situational": {
+            "items": {
+              "$ref": "#/components/schemas/ItemStat"
+            },
+            "title": "Situational",
+            "type": "array"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "start": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StartPick"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "source"
+        ],
+        "title": "Arsenal",
+        "type": "object"
+      },
+      "AskRequest": {
+        "properties": {
+          "question": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Question"
+          }
+        },
+        "title": "AskRequest",
+        "type": "object"
+      },
+      "AskResponse": {
+        "properties": {
+          "explanation": {
+            "title": "Explanation",
+            "type": "string"
+          },
+          "fallback_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fallback Reason"
+          },
+          "fallback_used": {
+            "title": "Fallback Used",
+            "type": "boolean"
+          },
+          "latency_ms": {
+            "title": "Latency Ms",
+            "type": "integer"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "proposal": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Proposal"
+          },
+          "suggestions": {
+            "additionalProperties": true,
+            "title": "Suggestions",
+            "type": "object"
+          }
+        },
+        "required": [
+          "explanation",
+          "proposal",
+          "suggestions",
+          "model",
+          "latency_ms",
+          "fallback_used",
+          "fallback_reason"
+        ],
+        "title": "AskResponse",
+        "type": "object"
+      },
+      "BootsPick": {
+        "additionalProperties": false,
+        "properties": {
+          "alternatives": {
+            "items": {
+              "$ref": "#/components/schemas/ItemStat"
+            },
+            "title": "Alternatives",
+            "type": "array"
+          },
+          "games": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Games"
+          },
+          "item_id": {
+            "title": "Item Id",
+            "type": "integer"
+          },
+          "slot": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slot"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "required": [
+          "item_id"
+        ],
+        "title": "BootsPick",
+        "type": "object"
+      },
+      "BuildModel": {
+        "additionalProperties": false,
+        "properties": {
+          "champion_id": {
+            "exclusiveMinimum": 0.0,
+            "title": "Champion Id",
+            "type": "integer"
+          },
+          "fetched_at": {
+            "format": "date-time",
+            "title": "Fetched At",
+            "type": "string"
+          },
+          "items": {
+            "$ref": "#/components/schemas/Items"
+          },
+          "low_sample": {
+            "default": false,
+            "title": "Low Sample",
+            "type": "boolean"
+          },
+          "mode": {
+            "default": "rift",
+            "enum": [
+              "rift",
+              "aram"
+            ],
+            "title": "Mode",
+            "type": "string"
+          },
+          "patch": {
+            "pattern": "^\\d+\\.\\d+$",
+            "title": "Patch",
+            "type": "string"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "enum": [
+                  "top",
+                  "jungle",
+                  "middle",
+                  "bottom",
+                  "utility"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position"
+          },
+          "runes": {
+            "$ref": "#/components/schemas/Runes"
+          },
+          "skill_order": {
+            "items": {
+              "enum": [
+                "Q",
+                "W",
+                "E",
+                "R"
+              ],
+              "type": "string"
+            },
+            "maxItems": 18,
+            "title": "Skill Order",
+            "type": "array"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "spells": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "Spells",
+            "type": "array"
+          },
+          "stats": {
+            "$ref": "#/components/schemas/BuildStats"
+          },
+          "tier": {
+            "title": "Tier",
+            "type": "string"
+          },
+          "vs_champion_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Vs Champion Id"
+          }
+        },
+        "required": [
+          "champion_id",
+          "position",
+          "patch",
+          "tier",
+          "runes",
+          "spells",
+          "items",
+          "skill_order",
+          "stats",
+          "source"
+        ],
+        "title": "BuildModel",
+        "type": "object"
+      },
+      "BuildStats": {
+        "additionalProperties": false,
+        "properties": {
+          "games": {
+            "minimum": 0.0,
+            "title": "Games",
+            "type": "integer"
+          },
+          "pick_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pick Rate"
+          },
+          "win_rate": {
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Win Rate",
+            "type": "number"
+          }
+        },
+        "required": [
+          "games",
+          "win_rate"
+        ],
+        "title": "BuildStats",
+        "type": "object"
+      },
+      "CoreSlot": {
+        "additionalProperties": false,
+        "properties": {
+          "alternatives": {
+            "items": {
+              "$ref": "#/components/schemas/ItemStat"
+            },
+            "title": "Alternatives",
+            "type": "array"
+          },
+          "games": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Games"
+          },
+          "item_id": {
+            "title": "Item Id",
+            "type": "integer"
+          },
+          "low_sample": {
+            "default": false,
+            "title": "Low Sample",
+            "type": "boolean"
+          },
+          "pick_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pick Rate"
+          },
+          "slot": {
+            "minimum": 1.0,
+            "title": "Slot",
+            "type": "integer"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "required": [
+          "item_id",
+          "slot"
+        ],
+        "title": "CoreSlot",
+        "type": "object"
+      },
+      "FeatureToggle": {
+        "properties": {
+          "ack_risk": {
+            "default": false,
+            "title": "Ack Risk",
+            "type": "boolean"
+          },
+          "ack_text_version": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ack Text Version"
+          },
+          "enabled": {
+            "title": "Enabled",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "enabled"
+        ],
+        "title": "FeatureToggle",
+        "type": "object"
+      },
+      "FriendMark": {
+        "properties": {
+          "auto_accept": {
+            "title": "Auto Accept",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "auto_accept"
+        ],
+        "title": "FriendMark",
+        "type": "object"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "title": "Detail",
+            "type": "array"
+          }
+        },
+        "title": "HTTPValidationError",
+        "type": "object"
+      },
+      "Health": {
+        "properties": {
+          "api_version": {
+            "title": "Api Version",
+            "type": "string"
+          },
+          "lcu": {
+            "title": "Lcu",
+            "type": "string"
+          },
+          "mode": {
+            "default": "normal",
+            "enum": [
+              "normal",
+              "replay"
+            ],
+            "title": "Mode",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "pid": {
+            "title": "Pid",
+            "type": "integer"
+          },
+          "replay": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Replay"
+          },
+          "started_at": {
+            "title": "Started At",
+            "type": "string"
+          },
+          "version": {
+            "title": "Version",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "version",
+          "api_version",
+          "pid",
+          "lcu",
+          "started_at"
+        ],
+        "title": "Health",
+        "type": "object"
+      },
+      "HoverRequest": {
+        "properties": {
+          "action_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Action Id"
+          },
+          "champ_select_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Champ Select Id"
+          },
+          "champion_id": {
+            "exclusiveMinimum": 0.0,
+            "title": "Champion Id",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "champion_id"
+        ],
+        "title": "HoverRequest",
+        "type": "object"
+      },
+      "HoverResponse": {
+        "properties": {
+          "action_id": {
+            "title": "Action Id",
+            "type": "integer"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "action_id"
+        ],
+        "title": "HoverResponse",
+        "type": "object"
+      },
+      "ItemSetStat": {
+        "additionalProperties": false,
+        "properties": {
+          "games": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Games"
+          },
+          "item_ids": {
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 1,
+            "title": "Item Ids",
+            "type": "array"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "required": [
+          "item_ids"
+        ],
+        "title": "ItemSetStat",
+        "type": "object"
+      },
+      "ItemStat": {
+        "additionalProperties": false,
+        "properties": {
+          "games": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Games"
+          },
+          "item_id": {
+            "title": "Item Id",
+            "type": "integer"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "required": [
+          "item_id"
+        ],
+        "title": "ItemStat",
+        "type": "object"
+      },
+      "Items": {
+        "additionalProperties": false,
+        "properties": {
+          "core": {
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 1,
+            "title": "Core",
+            "type": "array"
+          },
+          "situational": {
+            "items": {
+              "type": "integer"
+            },
+            "title": "Situational",
+            "type": "array"
+          },
+          "start": {
+            "items": {
+              "type": "integer"
+            },
+            "title": "Start",
+            "type": "array"
+          }
+        },
+        "required": [
+          "core"
+        ],
+        "title": "Items",
+        "type": "object"
+      },
+      "MatchupApplyRequest": {
+        "properties": {
+          "champion_id": {
+            "exclusiveMinimum": 0.0,
+            "title": "Champion Id",
+            "type": "integer"
+          },
+          "parts": {
+            "items": {
+              "enum": [
+                "runes",
+                "items"
+              ],
+              "type": "string"
+            },
+            "minItems": 1,
+            "title": "Parts",
+            "type": "array"
+          },
+          "position": {
+            "enum": [
+              "top",
+              "jungle",
+              "middle",
+              "bottom",
+              "utility"
+            ],
+            "title": "Position",
+            "type": "string"
+          },
+          "rune_option_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rune Option Id"
+          },
+          "vs": {
+            "exclusiveMinimum": 0.0,
+            "title": "Vs",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "champion_id",
+          "vs",
+          "position",
+          "parts"
+        ],
+        "title": "MatchupApplyRequest",
+        "type": "object"
+      },
+      "MatchupData": {
+        "additionalProperties": false,
+        "properties": {
+          "arsenal": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Arsenal"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "champion_id": {
+            "exclusiveMinimum": 0.0,
+            "title": "Champion Id",
+            "type": "integer"
+          },
+          "fetched_at": {
+            "format": "date-time",
+            "title": "Fetched At",
+            "type": "string"
+          },
+          "low_sample": {
+            "default": false,
+            "title": "Low Sample",
+            "type": "boolean"
+          },
+          "patch": {
+            "title": "Patch",
+            "type": "string"
+          },
+          "position": {
+            "enum": [
+              "top",
+              "jungle",
+              "middle",
+              "bottom",
+              "utility"
+            ],
+            "title": "Position",
+            "type": "string"
+          },
+          "runes_options": {
+            "items": {
+              "$ref": "#/components/schemas/RuneOption"
+            },
+            "title": "Runes Options",
+            "type": "array"
+          },
+          "scope": {
+            "default": "matchup",
+            "enum": [
+              "matchup",
+              "general"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "summary": {
+            "$ref": "#/components/schemas/Stat"
+          },
+          "tier": {
+            "title": "Tier",
+            "type": "string"
+          },
+          "vs_champion_id": {
+            "exclusiveMinimum": 0.0,
+            "title": "Vs Champion Id",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "champion_id",
+          "vs_champion_id",
+          "position",
+          "source",
+          "patch",
+          "tier"
+        ],
+        "title": "MatchupData",
+        "type": "object"
+      },
+      "PartResult": {
+        "properties": {
+          "message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Message"
+          },
+          "part": {
+            "enum": [
+              "runes",
+              "spells",
+              "items"
+            ],
+            "title": "Part",
+            "type": "string"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          },
+          "status": {
+            "enum": [
+              "applied",
+              "rejected"
+            ],
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "part",
+          "status"
+        ],
+        "title": "PartResult",
+        "type": "object"
+      },
+      "PerkStat": {
+        "additionalProperties": false,
+        "properties": {
+          "games": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Games"
+          },
+          "perk_id": {
+            "title": "Perk Id",
+            "type": "integer"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "required": [
+          "perk_id"
+        ],
+        "title": "PerkStat",
+        "type": "object"
+      },
+      "PinRequest": {
+        "properties": {
+          "champion_id": {
+            "anyOf": [
+              {
+                "exclusiveMinimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Champion Id"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "enum": [
+                  "top",
+                  "jungle",
+                  "middle",
+                  "bottom",
+                  "utility"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position"
+          }
+        },
+        "title": "PinRequest",
+        "type": "object"
+      },
+      "PluginToggle": {
+        "properties": {
+          "ack_risk": {
+            "default": false,
+            "title": "Ack Risk",
+            "type": "boolean"
+          },
+          "enabled": {
+            "title": "Enabled",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "enabled"
+        ],
+        "title": "PluginToggle",
+        "type": "object"
+      },
+      "PluginsPatch": {
+        "properties": {
+          "source": {
+            "enum": [
+              "draftsage",
+              "pengu"
+            ],
+            "title": "Source",
+            "type": "string"
+          }
+        },
+        "required": [
+          "source"
+        ],
+        "title": "PluginsPatch",
+        "type": "object"
+      },
+      "ProbeResponse": {
+        "properties": {
+          "backend": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Backend"
+          },
+          "explanation": {
+            "title": "Explanation",
+            "type": "string"
+          },
+          "latency_ms": {
+            "title": "Latency Ms",
+            "type": "integer"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "ok": {
+            "title": "Ok",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "ok",
+          "backend",
+          "model",
+          "latency_ms",
+          "explanation"
+        ],
+        "title": "ProbeResponse",
+        "type": "object"
+      },
+      "ReadOnlyBody": {
+        "properties": {
+          "enabled": {
+            "title": "Enabled",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "enabled"
+        ],
+        "title": "ReadOnlyBody",
+        "type": "object"
+      },
+      "RuneOption": {
+        "additionalProperties": false,
+        "properties": {
+          "basis": {
+            "enum": [
+              "page",
+              "keystone"
+            ],
+            "title": "Basis",
+            "type": "string"
+          },
+          "games": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Games"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "label": {
+            "title": "Label",
+            "type": "string"
+          },
+          "low_sample": {
+            "default": false,
+            "title": "Low Sample",
+            "type": "boolean"
+          },
+          "perk_ids": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 9,
+            "minItems": 9,
+            "title": "Perk Ids",
+            "type": "array"
+          },
+          "perks": {
+            "items": {
+              "$ref": "#/components/schemas/PerkStat"
+            },
+            "title": "Perks",
+            "type": "array"
+          },
+          "primary_style_id": {
+            "title": "Primary Style Id",
+            "type": "integer"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "sub_style_id": {
+            "title": "Sub Style Id",
+            "type": "integer"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "primary_style_id",
+          "sub_style_id",
+          "perk_ids",
+          "basis",
+          "source"
+        ],
+        "title": "RuneOption",
+        "type": "object"
+      },
+      "Runes": {
+        "additionalProperties": false,
+        "properties": {
+          "perk_ids": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 9,
+            "minItems": 9,
+            "title": "Perk Ids",
+            "type": "array"
+          },
+          "primary_style_id": {
+            "title": "Primary Style Id",
+            "type": "integer"
+          },
+          "sub_style_id": {
+            "title": "Sub Style Id",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "primary_style_id",
+          "sub_style_id",
+          "perk_ids"
+        ],
+        "title": "Runes",
+        "type": "object"
+      },
+      "SecretBody": {
+        "properties": {
+          "api_key": {
+            "minLength": 10,
+            "title": "Api Key",
+            "type": "string"
+          }
+        },
+        "required": [
+          "api_key"
+        ],
+        "title": "SecretBody",
+        "type": "object"
+      },
+      "Seek": {
+        "properties": {
+          "t_ms": {
+            "minimum": 0.0,
+            "title": "T Ms",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "t_ms"
+        ],
+        "title": "Seek",
+        "type": "object"
+      },
+      "ShutdownBody": {
+        "properties": {
+          "reason": {
+            "default": "",
+            "title": "Reason",
+            "type": "string"
+          }
+        },
+        "title": "ShutdownBody",
+        "type": "object"
+      },
+      "StartPick": {
+        "additionalProperties": false,
+        "properties": {
+          "alternatives": {
+            "items": {
+              "$ref": "#/components/schemas/ItemSetStat"
+            },
+            "title": "Alternatives",
+            "type": "array"
+          },
+          "games": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Games"
+          },
+          "item_ids": {
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 1,
+            "title": "Item Ids",
+            "type": "array"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "required": [
+          "item_ids"
+        ],
+        "title": "StartPick",
+        "type": "object"
+      },
+      "Stat": {
+        "additionalProperties": false,
+        "properties": {
+          "games": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Games"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "title": "Stat",
+        "type": "object"
+      },
+      "ValidationError": {
+        "properties": {
+          "ctx": {
+            "title": "Context",
+            "type": "object"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "title": "Location",
+            "type": "array"
+          },
+          "msg": {
+            "title": "Message",
+            "type": "string"
+          },
+          "type": {
+            "title": "Error Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "title": "draftsage",
+    "version": "0.1.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/v1/actions/hover": {
+      "post": {
+        "operationId": "hover_v1_actions_hover_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HoverRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HoverResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Hover"
+      }
+    },
+    "/v1/advisor/ask": {
+      "post": {
+        "operationId": "ask_v1_advisor_ask_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AskResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Ask"
+      }
+    },
+    "/v1/advisor/test": {
+      "post": {
+        "operationId": "probe_v1_advisor_test_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProbeResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Probe"
+      }
+    },
+    "/v1/builds": {
+      "get": {
+        "operationId": "get_build_v1_builds_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "champion_id",
+            "required": true,
+            "schema": {
+              "exclusiveMinimum": 0,
+              "title": "Champion Id",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "position",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "top",
+                    "jungle",
+                    "middle",
+                    "bottom",
+                    "utility"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Position"
+            }
+          },
+          {
+            "in": "query",
+            "name": "vs",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Vs"
+            }
+          },
+          {
+            "in": "query",
+            "name": "tier",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Tier"
+            }
+          },
+          {
+            "in": "query",
+            "name": "mode",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "rift",
+                    "aram"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Mode"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BuildModel"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Build"
+      }
+    },
+    "/v1/builds/apply": {
+      "post": {
+        "operationId": "apply_build_v1_builds_apply_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApplyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApplyResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Apply Build"
+      }
+    },
+    "/v1/config": {
+      "get": {
+        "operationId": "get_config_v1_config_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Get Config V1 Config Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Config"
+      },
+      "patch": {
+        "operationId": "patch_config_v1_config_patch",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": true,
+                "title": "Patch",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Patch Config V1 Config Patch",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Patch Config"
+      }
+    },
+    "/v1/dev/replay": {
+      "get": {
+        "operationId": "replay_state_v1_dev_replay_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Replay State V1 Dev Replay Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Replay State"
+      }
+    },
+    "/v1/dev/replay/pause": {
+      "post": {
+        "operationId": "pause_v1_dev_replay_pause_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Pause V1 Dev Replay Pause Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Pause"
+      }
+    },
+    "/v1/dev/replay/restart": {
+      "post": {
+        "operationId": "restart_v1_dev_replay_restart_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Restart V1 Dev Replay Restart Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Restart"
+      }
+    },
+    "/v1/dev/replay/resume": {
+      "post": {
+        "operationId": "resume_v1_dev_replay_resume_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Resume V1 Dev Replay Resume Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Resume"
+      }
+    },
+    "/v1/dev/replay/seek": {
+      "post": {
+        "operationId": "seek_v1_dev_replay_seek_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Seek"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Seek V1 Dev Replay Seek Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Seek"
+      }
+    },
+    "/v1/diagnostics": {
+      "get": {
+        "operationId": "diagnostics_v1_diagnostics_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Diagnostics V1 Diagnostics Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Diagnostics"
+      }
+    },
+    "/v1/features": {
+      "get": {
+        "operationId": "list_features_v1_features_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "additionalProperties": true,
+                    "type": "object"
+                  },
+                  "title": "Response List Features V1 Features Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "List Features"
+      }
+    },
+    "/v1/features/{feature_id}": {
+      "put": {
+        "operationId": "set_feature_v1_features__feature_id__put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "feature_id",
+            "required": true,
+            "schema": {
+              "title": "Feature Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FeatureToggle"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Set Feature V1 Features  Feature Id  Put",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Set Feature"
+      }
+    },
+    "/v1/health": {
+      "get": {
+        "operationId": "health_v1_health_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Health"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Health"
+      }
+    },
+    "/v1/invites/friends": {
+      "get": {
+        "description": "Amigos de `/lol-chat/v1/friends` (nome e status) com a marcacao atual.\n\nMarcados que nao vieram da LCU (amigo removido) aparecem sem nome, para poder desmarcar.",
+        "operationId": "list_friends_v1_invites_friends_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "additionalProperties": true,
+                    "type": "object"
+                  },
+                  "title": "Response List Friends V1 Invites Friends Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "List Friends"
+      }
+    },
+    "/v1/invites/friends/{puuid}": {
+      "put": {
+        "operationId": "mark_friend_v1_invites_friends__puuid__put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "puuid",
+            "required": true,
+            "schema": {
+              "title": "Puuid",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FriendMark"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Mark Friend V1 Invites Friends  Puuid  Put",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Mark Friend"
+      }
+    },
+    "/v1/matchup": {
+      "get": {
+        "operationId": "get_matchup_v1_matchup_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "champion_id",
+            "required": true,
+            "schema": {
+              "exclusiveMinimum": 0,
+              "title": "Champion Id",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "vs",
+            "required": true,
+            "schema": {
+              "exclusiveMinimum": 0,
+              "title": "Vs",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "position",
+            "required": true,
+            "schema": {
+              "enum": [
+                "top",
+                "jungle",
+                "middle",
+                "bottom",
+                "utility"
+              ],
+              "title": "Position",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "tier",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Tier"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatchupData"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Matchup"
+      }
+    },
+    "/v1/matchup/apply": {
+      "post": {
+        "operationId": "apply_matchup_v1_matchup_apply_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatchupApplyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApplyResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Apply Matchup"
+      }
+    },
+    "/v1/matchup/pin": {
+      "post": {
+        "operationId": "pin_v1_matchup_pin_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PinRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Pin V1 Matchup Pin Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Pin"
+      }
+    },
+    "/v1/plugins": {
+      "get": {
+        "operationId": "list_plugins_v1_plugins_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response List Plugins V1 Plugins Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "List Plugins"
+      },
+      "patch": {
+        "operationId": "patch_plugins_v1_plugins_patch",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PluginsPatch"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Patch Plugins V1 Plugins Patch",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Patch Plugins"
+      }
+    },
+    "/v1/plugins/{plugin_id}": {
+      "put": {
+        "operationId": "set_plugin_v1_plugins__plugin_id__put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "plugin_id",
+            "required": true,
+            "schema": {
+              "title": "Plugin Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PluginToggle"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Set Plugin V1 Plugins  Plugin Id  Put",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Set Plugin"
+      }
+    },
+    "/v1/readonly": {
+      "post": {
+        "operationId": "read_only_v1_readonly_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReadOnlyBody"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "boolean"
+                  },
+                  "title": "Response Read Only V1 Readonly Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Read Only"
+      }
+    },
+    "/v1/secrets/anthropic": {
+      "delete": {
+        "operationId": "delete_secret_v1_secrets_anthropic_delete",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "boolean"
+                  },
+                  "title": "Response Delete Secret V1 Secrets Anthropic Delete",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Delete Secret"
+      },
+      "put": {
+        "operationId": "put_secret_v1_secrets_anthropic_put",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SecretBody"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "boolean"
+                  },
+                  "title": "Response Put Secret V1 Secrets Anthropic Put",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Put Secret"
+      }
+    },
+    "/v1/shutdown": {
+      "post": {
+        "operationId": "shutdown_v1_shutdown_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "anyOf": [
+                  {
+                    "$ref": "#/components/schemas/ShutdownBody"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Body"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Shutdown"
+      }
+    },
+    "/v1/state": {
+      "get": {
+        "operationId": "state_v1_state_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response State V1 State Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "State"
+      }
+    },
+    "/v1/suggestions/refresh": {
+      "post": {
+        "operationId": "refresh_suggestions_v1_suggestions_refresh_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Refresh Suggestions V1 Suggestions Refresh Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Refresh Suggestions"
+      }
+    },
+    "/v1/token/rotate": {
+      "post": {
+        "operationId": "rotate_v1_token_rotate_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "boolean"
+                  },
+                  "title": "Response Rotate V1 Token Rotate Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Rotate"
+      }
+    }
+  }
+}

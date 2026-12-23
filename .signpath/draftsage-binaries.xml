@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  draftsage: artifact configuration da SignPath, slug draftsage-binaries (primeira etapa).
+  Copie para o projeto no SignPath. O artefato e o zip gerado pelo actions/upload-artifact
+  no job "build" de .github/workflows/release.yml (artefato "binarios-brutos"; a raiz do zip e
+  a pasta sign-bin/). O setup tem a configuracao propria, draftsage-setup.xml.
+  So os PE compilados pelo nosso CI sao assinados: as DLLs do injetor e os dois executaveis
+  do daemon. As DLLs/.pyd de terceiros em daemon/_internal/ ficam fora do zip e sem a nossa
+  assinatura.
+  O parametro "version" vem do conteudo de injector/VERSION (ex.: 0.1.0), o mesmo valor
+  gravado em ProductVersion/FileVersion do VERSIONINFO.
+-->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <parameters>
+    <parameter name="version" required="true" />
+  </parameters>
+  <zip-file>
+    <pe-file-set product-name="draftsage" product-version="${version}" file-version="${version}">
+      <include path="injector/draftsage-boot.dll" />
+      <include path="injector/draftsage-core.dll" />
+      <include path="daemon/draftsage.exe" />
+      <include path="daemon/draftsage-cli.exe" />
+      <for-each>
+        <authenticode-sign />
+      </for-each>
+    </pe-file-set>
+  </zip-file>
+</artifact-configuration>

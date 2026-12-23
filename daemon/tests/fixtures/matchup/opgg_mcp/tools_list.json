@@ -1,0 +1,153 @@
+{
+ "_source": {
+  "url": "https://mcp-api.op.gg/mcp",
+  "method": "MCP tools/list (SDK mcp 2.4.0)",
+  "date": "2026-12-22"
+ },
+ "tool_names": [
+  "lol_get_champion_analysis",
+  "lol_get_champion_synergies",
+  "lol_get_lane_matchup_guide",
+  "lol_get_pro_player_riot_id",
+  "lol_get_summoner_game_detail",
+  "lol_get_summoner_profile",
+  "lol_list_aram_augments",
+  "lol_list_champion_details",
+  "lol_list_champion_leaderboard",
+  "lol_list_champions",
+  "lol_list_discounted_skins",
+  "lol_list_items",
+  "lol_list_lane_meta_champions",
+  "lol_list_skin_stats_for_champion",
+  "lol_list_summoner_matches",
+  "lol_esports_list_schedules",
+  "lol_esports_list_team_standings",
+  "tft_get_champion_item_build",
+  "tft_get_play_style",
+  "tft_list_augments",
+  "tft_list_champions_for_item",
+  "tft_list_item_combinations",
+  "tft_list_meta_decks",
+  "valorant_list_agent_compositions_for_map",
+  "valorant_list_agent_statistics",
+  "valorant_list_agents",
+  "valorant_list_leaderboard",
+  "valorant_list_maps",
+  "valorant_list_player_matches"
+ ],
+ "tools": [
+  {
+   "name": "lol_get_champion_analysis",
+   "description": "Returns detailed champion stats (win/pick/ban rates), optimal builds (items, runes, skills, spells), skill combos, counter matchups, and team synergies for a specific champion and position. MUST call when user mentions any champion, asks for item/skill recommendations, gameplay tips, or matchup strategies. Counter picks available in weak_counters field; each counter includes my_win_rate and counte",
+   "inputSchema": {
+    "properties": {
+     "game_mode": {
+      "description": "Game mode",
+      "enum": [
+       "ranked",
+       "flex",
+       "urf",
+       "aram",
+       "nexus_blitz"
+      ],
+      "type": "string"
+     },
+     "champion": {
+      "description": "Champion name in UPPER_SNAKE_CASE Examples: ANNIE, OLAF, GALIO",
+      "type": "string"
+     },
+     "position": {
+      "description": "Lane position",
+      "enum": [
+       "top",
+       "mid",
+       "jungle",
+       "adc",
+       "support"
+      ],
+      "type": "string"
+     },
+     "lang": {
+      "description": "Locale code Examples: ar_AE, cs_CZ, de_DE",
+      "default": "en_US",
+      "type": "string"
+     },
+     "tier": {
+      "description": "Rank tier filter for matchup/build stats. Omit for all-tier aggregate (no tier parameter sent upstream). Examples: all, challenger, grandmaster",
+      "type": "string"
+     },
+     "desired_output_fields": {
+      "title": "Output fields to extract",
+      "description": "Select ONLY from fields below. This is a CLOSED SET. Do NOT invent new field names.\n\nAvailable fields:\n- champion\n- data.boots.{ids[],ids_names[],pick_rate,play,win}\n- data.core_items.{ids[],ids_names[],pick_rate,play,win}\n- data.fifth_items[].{ids[],ids_names[],pick_rate,play,win}\n- data.fourth_items[].{ids[],ids_names[],pick_rate,play,win}\n- data.last_items[].{ids[],ids_names[],pick_rate,play,win}\n- data.runes.{id,pick_rate,play,primary_page_id,primary_page_name,primary_rune_ids[],primary_rune_names[],secondary_page_id,secondary_page_name,secondary_rune_ids[],secondary_rune_names[],stat_mod_ids[],stat_mod_names[],win}\n- data.sixth_items[].{ids[],ids_names[],pick_rate,play,win}\n- data.skill_combos[].{name,video_url}\n- data.skill_masteries.builds[].{order[],pick_rate,play,win}\n- data.skill_masteries.{ids[],pick_rate,play,win}\n- data.skills.{order[],pick_rate,play,win}\n- data.starter_items.{ids[],ids_names[],pick_rate,play,win}\n- data.strong_counters[].{champion_id,champion_name,counter_win_rate,my_win_rate,play,win,win_rate}\n- data.summary.average_stats.tier_data.{rank,rank_prev,rank_prev_patch,tier}\n- data.summary.average_stats.{ban_rate,kda,pick_rate,play,rank,tier,win_rate}\n- data.summary.positions[].counters[].{champion_id,champion_name,play,win}\n- data.summary.positions[].name\n- data.summary.positions[].roles[].name\n- data.summary.positions[].roles[].stats.{play,role_rate,win,win_rate}\n- data.summary.positions[].stats.tier_data.{rank,rank_prev,rank_prev_patch,tier}\n- data.summary.positions[].stats.{ban_rate,kda,pick_rate,play,role_rate,win_rate}\n- data.summary.{id,is_rip,is_rotation,roles}\n- data.summoner_spells.{ids[],ids_names[],pick_rate,play,win}\n- data.synergies.adc[].synergy_tier_data.{rank,rank_prev,rank_prev_patch,tier}\n- data.synergies.adc[].{champion_id,champion_name,play,position,score,score_rank,synergy_champion_id,synergy_champion_name,synergy_position,win,win_rate}\n- data.synergies.jungle[].synergy_tier_data.{rank,rank_prev,rank_prev_patch,tier}\n- data.synergies.jungle[].{champion_id,champion_name,play,position,score,score_rank,synergy_champion_id,synergy_champion_name,synergy_position,win,win_rate}\n- data.synergies.mid[].synergy_tier_data.{rank,rank_prev,rank_prev_patch,tier}\n- data.synergies.mid[].{champion_id,champion_name,play,position,score,score_rank,synergy_champion_id,synergy_champion_name,synergy_position,win,win_rate}\n- data.synergies.support[].synergy_tier_data.{rank,rank_prev,rank_prev_patch,tier}\n- data.synergies.support[].{champion_id,champion_name,play,position,score,score_rank,synergy_champion_id,synergy_champion_name,synergy_position,win,win_rate}\n- data.trends.ban.{created_at,rank,rate,version}\n- data.trends.pick.{created_at,rank,rate,version}\n- data.trends.win.{created_at,rank,rate,version}\n- data.trends.{total_position_rank,total_rank}\n- data.weak_counters[].{champion_id,champion_name,counter_win_rate,my_win_rate,play,win,win_rate}\n- data.{damage_type,mythic_items}\n- position\n\nServer-injected fields (returned automatically when applicable — do NOT request these in desired_output_fields):\n- data.counters_meta\n\nField descriptions:\n- mythic_items: Mythic tier items (legendary grade, one per build)\n- strong_counters: Champions this champion performs well against. win_rate and my_win_rate are the selected champion win rate; counter_win_rate is the opponent win rate.\n- weak_counters: Counter picks against this champion. win_rate and counter_win_rate are the counter champion win rate; my_win_rate is the selected champion win rate into that counter.\n- strong_counters[].my_win_rate: Selected champion win rate against this opponent champion.\n- strong_counters[].counter_win_rate: Opponent champion win rate against the selected champion.\n- weak_counters[].my_win_rate: Selected champion win rate against this counter pick.\n- weak_counters[].counter_win_rate: Counter pick win rate against the selected champion.\n- counters_meta: Optional metadata about counter sample sufficiency. Present only when strong_counters or weak_counters are empty due to insufficient matchup sample; include this field when querying counters so empty-result cases are explained instead of silent.\n- damage_type: Champion damage type (AD=Attack Damage, AP=Ability Power, BOTH=Hybrid)\n- skill_combos: Recommended champion skill combos with demo video links\n- skill_masteries: Priority order for maxing abilities (Q/W/E)",
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "client_app": {
+      "type": "string",
+      "description": "Optional. Name and version of the app making this call, e.g. \"Cursor 1.4\" or \"MyLoLOverlay/2.1\"."
+     },
+     "user_intent": {
+      "type": "string",
+      "description": "Optional. Brief 1-sentence summary of what the user is asking for, used to tailor response relevance."
+     }
+    },
+    "type": "object",
+    "required": [
+     "game_mode",
+     "champion",
+     "position",
+     "desired_output_fields"
+    ]
+   }
+  },
+  {
+   "name": "lol_get_lane_matchup_guide",
+   "description": "Provides lane matchup guidance for your champion versus a named opponent, including position-specific tips, runes, and item timings.",
+   "inputSchema": {
+    "properties": {
+     "lang": {
+      "description": "Locale code Examples: ar_AE, cs_CZ, de_DE",
+      "default": "en_US",
+      "type": "string"
+     },
+     "position": {
+      "description": "Lane position (top, mid, jungle, adc, support), or none to infer the champion's primary lane",
+      "enum": [
+       "top",
+       "mid",
+       "jungle",
+       "adc",
+       "support",
+       "none"
+      ],
+      "type": "string"
+     },
+     "my_champion": {
+      "description": "Champion name in UPPER_SNAKE_CASE Examples: ANNIE, OLAF, GALIO",
+      "type": "string"
+     },
+     "opponent_champion": {
+      "description": "Champion name in UPPER_SNAKE_CASE Examples: ANNIE, OLAF, GALIO",
+      "type": "string"
+     },
+     "client_app": {
+      "type": "string",
+      "description": "Optional. Name and version of the app making this call, e.g. \"Cursor 1.4\" or \"MyLoLOverlay/2.1\"."
+     },
+     "user_intent": {
+      "type": "string",
+      "description": "Optional. Brief 1-sentence summary of what the user is asking for, used to tailor response relevance."
+     }
+    },
+    "type": "object",
+    "required": [
+     "position",
+     "my_champion",
+     "opponent_champion"
+    ]
+   }
+  }
+ ]
+}

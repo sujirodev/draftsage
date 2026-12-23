@@ -1,0 +1,139 @@
+# Copyright (C) 2026 Matheus Alves
+# SPDX-License-Identifier: GPL-3.0-only
+#
+# CI do draftsage: testes e builds de conferencia em pull request e em push na main.
+# Sem segredos, sem montar instalador e sem assinar (isso e do release.yml). O site tem o
+# proprio workflow (pages.yml).
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  versao:
+    name: Versao unica
+    runs-on: windows-2025
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Conferir versao unica
+        run: ./scripts/check-version.ps1
+
+  daemon:
+    name: Daemon
+    runs-on: windows-2025
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: daemon
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          working-directory: daemon
+          enable-cache: false
+          cache-dependency-glob: daemon/uv.lock
+
+      - name: Dependencias
+        run: uv sync --frozen
+
+      - name: ruff check
+        run: uv run --frozen ruff check .
+
+      - name: ruff format
+        run: uv run --frozen ruff format --check .
+
+      - name: mypy
+        run: uv run --frozen mypy
+
+      - name: pytest
+        run: uv run --frozen pytest -q
+
+  painel:
+    name: Painel
+    runs-on: windows-2025
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: painel
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26'
+          package-manager-cache: false
+
+      - name: Dependencias
+        run: npm ci
+
+      - name: typecheck
+        run: npm run typecheck
+
+      - name: testes
+        run: npm test
+
+      - name: build
+        run: npm run build
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: painel-dist
+          path: painel/dist/
+          retention-days: 7
+          if-no-files-found: error
+
+  injetor:
+    name: Injetor
+    runs-on: windows-2025
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # MSVC + CMake + Ninja; vcvars64 localizado pelo vswhere. Roda o ctest junto.
+      - name: Build e ctest
+        run: ./scripts/build-injector.ps1 -Config Release
+
+      - name: Conferir VERSIONINFO
+        run: |
+          $v = (Get-Content injector/VERSION -Raw).Trim()
+          foreach ($name in 'draftsage-boot.dll', 'draftsage-core.dll') {
+            $info = (Get-Item "injector/build/windows-x64-release/$name").VersionInfo
+            "{0}: ProductName={1} ProductVersion={2} FileVersion={3} LegalCopyright={4}" -f `
+              $name, $info.ProductName, $info.ProductVersion, $info.FileVersion, $info.LegalCopyright
+            if ($info.ProductName -ne 'draftsage' -or $info.ProductVersion -ne $v -or $info.FileVersion -ne $v) {
+              throw "VERSIONINFO incoerente em $name"
+            }
+          }
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: injetor-dlls
+          path: |
+            injector/build/windows-x64-release/draftsage-boot.dll
+            injector/build/windows-x64-release/draftsage-core.dll
+          retention-days: 7
+          if-no-files-found: error

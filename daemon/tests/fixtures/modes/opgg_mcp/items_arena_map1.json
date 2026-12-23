@@ -1,0 +1,81 @@
+{
+ "map": "ARENA_MAP_1",
+ "total": 231,
+ "items": [
+  {
+   "item_id": 2142,
+   "name": "Juice of Power",
+   "gold_total": 500
+  },
+  {
+   "item_id": 2143,
+   "name": "Juice of Vitality",
+   "gold_total": 500
+  },
+  {
+   "item_id": 2144,
+   "name": "Juice of Haste",
+   "gold_total": 500
+  },
+  {
+   "item_id": 3330,
+   "name": "Scarecrow Effigy",
+   "gold_total": 0
+  },
+  {
+   "item_id": 3430,
+   "name": "Rite Of Ruin",
+   "gold_total": 2500
+  },
+  {
+   "item_id": 3599,
+   "name": "Kalista's Black Spear",
+   "gold_total": 0
+  },
+  {
+   "item_id": 3600,
+   "name": "Kalista's Black Spear",
+   "gold_total": 0
+  },
+  {
+   "item_id": 4010,
+   "name": "Bloodletter's Curse",
+   "gold_total": 2500
+  },
+  {
+   "item_id": 4011,
+   "name": "Sword of Blossoming Dawn",
+   "gold_total": 2500
+  },
+  {
+   "item_id": 4015,
+   "name": "Perplexity",
+   "gold_total": 2500
+  },
+  {
+   "item_id": 4016,
+   "name": "Wordless Promise",
+   "gold_total": 2500
+  },
+  {
+   "item_id": 4017,
+   "name": "Hellfire Hatchet",
+   "gold_total": 2500
+  },
+  {
+   "item_id": 220000,
+   "name": "Stat Bonus",
+   "gold_total": 750
+  },
+  {
+   "item_id": 220001,
+   "name": "Legendary Fighter Item",
+   "gold_total": 2250
+  },
+  {
+   "item_id": 220002,
+   "name": "Legendary Marksman Item",
+   "gold_total": 2250
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+---
+title: Download
+description: The latest release, what DraftSage does, what it needs, and how to verify a download.
+---
+
+import Repo from '../../components/Repo.astro';
+import ReleaseInfo from '../../components/ReleaseInfo.astro';
+
+<ReleaseInfo lang="en" />
+
+## What the software does
+
+DraftSage is a local assistant for the League of Legends champion select. A daemon runs on your machine and listens only on `127.0.0.1`. It reads the client through the LCU, shows the matchup in your lane with runes and items, and writes them to the client when you click. See [Features](../features/).
+
+It has an optional injector that loads its panel into the client UI. Read [Risks](../risks/) before you turn it on.
+
+## Requirements
+
+- Windows 11 x64. The maintainer tested it on Windows 11 x64. Other Windows versions were not verified.
+- League client: the maintainer tested 16.24.848.5056, with CEF 108. Other client versions were not verified. On any other CEF version the core refuses the hooks and the client opens normally, without the panel.
+- Pengu Loader 1.1.6 is the common path to show a panel in the client. It is optional.
+- Python 3.13 or newer, only if you run from source. `uv` installs it.
+- To build the installer: Inno Setup 7.1.1. The installer asks for administrator rights.
+
+## Official sources
+
+Download only from this site and from the <Repo>GitHub repository</Repo>. There are no other official sources. Do not trust a copy from a forum, a video description or a file-sharing site.
+
+## Verify a download
+
+When a release exists, check the file before you run it. Replace the file name with the one you downloaded.
+
+Compute the SHA-256 hash and compare it with the one on the release page:
+
+```powershell
+Get-FileHash .\draftsage-VERSION-setup.exe -Algorithm SHA256
+```
+
+```bat
+certutil -hashfile draftsage-VERSION-setup.exe SHA256
+```
+
+Check the build attestation, if the release has one:
+
+```powershell
+gh attestation verify draftsage-VERSION-setup.exe --repo sujirodev/draftsage
+```
+
+Read the signer, if the file is signed. An unsigned file returns an empty value:
+
+```powershell
+(Get-AuthenticodeSignature .\draftsage-VERSION-setup.exe).SignerCertificate.Subject
+```
+
+## SmartScreen and antivirus
+
+Today the binaries are not signed. Windows SmartScreen will warn you that the publisher is unknown.
+
+- A low reputation warning is not a malware detection. It means the file is new and few people have run it.
+- Programs that inject a DLL often get 1 to 3 heuristic detections, usually named HackTool or PUP. DraftSage has an injector, so this can happen. This page does not promise that your antivirus will stay quiet.
+- If you think a detection is a false positive, you can submit the file at `microsoft.com/wdsi/filesubmission`. Do not turn off your antivirus to run it.
+
+The source is public. You can read it and build the files yourself.
+
+## Uninstall and go back to Pengu
+
+Uninstall from Settings, Apps, draftsage, or run `"C:\Program Files\draftsage\unins000.exe"`. Add `/PURGEDATA` to also delete your data. The uninstaller:
+
+- stops the daemon;
+- gives the registry entry back to Pengu Loader, if the installer saved one, or deletes only its own entry;
+- removes the program folders, the autostart entry and the panel in the Pengu folder;
+- asks if it should delete `%LOCALAPPDATA%\draftsage` and the Anthropic key.
+
+To go back to Pengu without uninstalling, run `scripts/injector-deactivate.ps1` from the repository in an elevated PowerShell 7. Details in [Installation](../installation/).
+
+## More
+
+- [Code signing policy](../code-signing-policy/)
+- [Privacy](../privacy/)
+- [Licenses](../licenses/)

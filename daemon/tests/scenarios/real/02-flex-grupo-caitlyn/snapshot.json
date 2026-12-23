@@ -1,0 +1,2714 @@
+{
+ "inicio_utc": "2026-12-22T16:18:45Z",
+ "rest": {
+  "/lol-summoner/v1/current-summoner": {
+   "accountId": 9100001,
+   "displayName": "",
+   "gameName": "Jogador1",
+   "internalName": "",
+   "nameChangeFlag": false,
+   "percentCompleteForNextLevel": 45,
+   "privacy": "PUBLIC",
+   "profileIconId": 582,
+   "puuid": "00000000-0000-4000-a000-000000000001",
+   "rerollPoints": {
+    "currentPoints": 0,
+    "maxRolls": 2,
+    "numberOfRolls": 0,
+    "pointsCostToRoll": 250,
+    "pointsToReroll": 250
+   },
+   "summonerId": 9100002,
+   "summonerLevel": 781,
+   "tagLine": "TAG1",
+   "unnamed": false,
+   "xpSinceLastLevel": 1298,
+   "xpUntilNextLevel": 2880
+  },
+  "/lol-gameflow/v1/gameflow-phase": "EndOfGame",
+  "/lol-gameflow/v1/session": {
+   "phase": "EndOfGame",
+   "gameClient": {
+    "observerServerIp": "",
+    "observerServerPort": 0,
+    "running": false,
+    "serverIp": "10.0.0.1",
+    "serverPort": 5001,
+    "visible": false
+   },
+   "gameDodge": {
+    "dodgeIds": [],
+    "phase": "None",
+    "state": "Invalid"
+   },
+   "map": {
+    "id": 11,
+    "gameMode": "CLASSIC"
+   },
+   "gameData": {
+    "gameId": 9900000001,
+    "isCustomGame": false,
+    "teamOne": [
+     {
+      "championId": 79,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 938,
+      "puuid": "00000000-0000-4000-a000-000000000002",
+      "selectedPosition": "MIDDLE",
+      "selectedRole": "MIDDLE.PRIMARY.MIDDLE.JUNGLE",
+      "summonerId": 9100003,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 1
+     },
+     {
+      "championId": 412,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 582,
+      "puuid": "00000000-0000-4000-a000-000000000001",
+      "selectedPosition": "TOP",
+      "selectedRole": "TOP.SECONDARY.UTILITY.TOP",
+      "summonerId": 9100002,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 2
+     },
+     {
+      "championId": 25,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 7336,
+      "puuid": "00000000-0000-4000-a000-000000000003",
+      "selectedPosition": "UTILITY",
+      "selectedRole": "UTILITY.FILL_PRIMARY.FILL.UNSELECTED.FILL",
+      "summonerId": 9100004,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 3
+     },
+     {
+      "championId": 21,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 938,
+      "puuid": "00000000-0000-4000-a000-000000000004",
+      "selectedPosition": "BOTTOM",
+      "selectedRole": "BOTTOM.PRIMARY.BOTTOM.MIDDLE.FILL",
+      "summonerId": 9100005,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 5
+     },
+     {
+      "championId": 5,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 6446,
+      "puuid": "00000000-0000-4000-a000-000000000005",
+      "selectedPosition": "JUNGLE",
+      "selectedRole": "JUNGLE.PRIMARY.JUNGLE.MIDDLE",
+      "summonerId": 9100006,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 4
+     }
+    ],
+    "teamTwo": [
+     {
+      "championId": 16,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 4793,
+      "puuid": "00000000-0000-4000-a000-000000000006",
+      "selectedPosition": "UTILITY",
+      "selectedRole": "UTILITY.PRIMARY.UTILITY.MIDDLE",
+      "summonerId": 9100007,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 6
+     },
+     {
+      "championId": 157,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 7332,
+      "puuid": "00000000-0000-4000-a000-000000000007",
+      "selectedPosition": "TOP",
+      "selectedRole": "TOP.PRIMARY.TOP.BOTTOM.FILL",
+      "summonerId": 9100008,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 7
+     },
+     {
+      "championId": 91,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 4030,
+      "puuid": "00000000-0000-4000-a000-000000000008",
+      "selectedPosition": "JUNGLE",
+      "selectedRole": "JUNGLE.PRIMARY.JUNGLE.MIDDLE",
+      "summonerId": 9100009,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 8
+     },
+     {
+      "championId": 18,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 3891,
+      "puuid": "00000000-0000-4000-a000-000000000009",
+      "selectedPosition": "BOTTOM",
+      "selectedRole": "BOTTOM.PRIMARY.BOTTOM.UTILITY",
+      "summonerId": 9100010,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 6
+     },
+     {
+      "championId": 55,
+      "lastSelectedSkinIndex": 0,
+      "profileIconId": 7249,
+      "puuid": "00000000-0000-4000-a000-000000000010",
+      "selectedPosition": "MIDDLE",
+      "selectedRole": "MIDDLE.PRIMARY.MIDDLE.TOP.FILL",
+      "summonerId": 9100011,
+      "summonerInternalName": "",
+      "summonerName": "",
+      "teamOwner": false,
+      "teamParticipantId": 8
+     }
+    ],
+    "playerChampionSelections": [
+     {
+      "championId": 79,
+      "puuid": "00000000-0000-4000-a000-000000000002",
+      "selectedSkinIndex": 36,
+      "spell1Id": 14,
+      "spell2Id": 4
+     },
+     {
+      "championId": 412,
+      "puuid": "00000000-0000-4000-a000-000000000001",
+      "selectedSkinIndex": 12,
+      "spell1Id": 4,
+      "spell2Id": 14
+     },
+     {
+      "championId": 25,
+      "puuid": "00000000-0000-4000-a000-000000000003",
+      "selectedSkinIndex": 67,
+      "spell1Id": 4,
+      "spell2Id": 3
+     },
+     {
+      "championId": 5,
+      "puuid": "00000000-0000-4000-a000-000000000005",
+      "selectedSkinIndex": 6,
+      "spell1Id": 11,
+      "spell2Id": 4
+     },
+     {
+      "championId": 21,
+      "puuid": "00000000-0000-4000-a000-000000000004",
+      "selectedSkinIndex": 0,
+      "spell1Id": 4,
+      "spell2Id": 21
+     },
+     {
+      "championId": 18,
+      "puuid": "00000000-0000-4000-a000-000000000009",
+      "selectedSkinIndex": 52,
+      "spell1Id": 21,
+      "spell2Id": 4
+     },
+     {
+      "championId": 16,
+      "puuid": "00000000-0000-4000-a000-000000000006",
+      "selectedSkinIndex": 34,
+      "spell1Id": 4,
+      "spell2Id": 3
+     },
+     {
+      "championId": 157,
+      "puuid": "00000000-0000-4000-a000-000000000007",
+      "selectedSkinIndex": 54,
+      "spell1Id": 3,
+      "spell2Id": 4
+     },
+     {
+      "championId": 55,
+      "puuid": "00000000-0000-4000-a000-000000000010",
+      "selectedSkinIndex": 5,
+      "spell1Id": 4,
+      "spell2Id": 14
+     },
+     {
+      "championId": 91,
+      "puuid": "00000000-0000-4000-a000-000000000008",
+      "selectedSkinIndex": 4,
+      "spell1Id": 11,
+      "spell2Id": 4
+     }
+    ],
+    "queue": {
+     "id": 420,
+     "type": "RANKED_SOLO_5x5",
+     "isRanked": true,
+     "gameMode": "CLASSIC",
+     "mapId": 11,
+     "description": "Ranqueada Solo/Duo"
+    }
+   }
+  },
+  "/lol-lobby/v2/lobby": {
+   "canStartActivity": false,
+   "gameConfig": {
+    "allowablePremadeSizes": [
+     0,
+     1,
+     2
+    ],
+    "customLobbyName": "Custom Lobby",
+    "customMutatorName": "TeamBuilderDraftPickStrategy",
+    "customRewardsDisabledReasons": [],
+    "customSpectatorPolicy": "NotAllowed",
+    "customSpectators": [],
+    "customTeam100": [],
+    "customTeam200": [],
+    "gameMode": "CLASSIC",
+    "isCustom": false,
+    "isLobbyFull": false,
+    "isTeamBuilderManaged": false,
+    "mapId": 11,
+    "maxHumanPlayers": 0,
+    "maxLobbySize": 2,
+    "maxLobbySpectatorCount": 0,
+    "maxTeamSize": 5,
+    "numPlayersPerTeam": 5,
+    "numberOfTeamsInLobby": 1,
+    "pickType": "",
+    "premadeSizeAllowed": true,
+    "queueId": 420,
+    "shouldForceScarcePositionSelection": false,
+    "showPositionSelector": true,
+    "showQuickPlaySlotSelection": false
+   },
+   "invitations": [
+    {
+     "invitationId": "",
+     "invitationType": "invalid",
+     "state": "Accepted",
+     "timestamp": "0",
+     "toPuuid": "00000000-0000-4000-a000-000000000001",
+     "toSummonerId": 9100002,
+     "toSummonerName": ""
+    }
+   ],
+   "localMember": {
+    "allowedChangeActivity": true,
+    "allowedInviteOthers": true,
+    "allowedKickOthers": true,
+    "allowedStartActivity": false,
+    "allowedToggleInvite": true,
+    "autoFillEligible": true,
+    "autoFillProtectedForPromos": false,
+    "autoFillProtectedForRemedy": false,
+    "autoFillProtectedForSoloing": false,
+    "autoFillProtectedForStreaking": false,
+    "botChampionId": 0,
+    "botDifficulty": "NONE",
+    "botId": "",
+    "botPosition": "NONE",
+    "botUuid": "",
+    "fifthPositionPreference": null,
+    "firstPositionPreference": "UTILITY",
+    "fourthPositionPreference": null,
+    "intraSubteamPosition": null,
+    "isBot": false,
+    "isLeader": true,
+    "isSpectator": false,
+    "memberData": null,
+    "playerSlots": [],
+    "puuid": "00000000-0000-4000-a000-000000000001",
+    "ready": false,
+    "secondPositionPreference": "TOP",
+    "showGhostedBanner": false,
+    "strawberryMapId": null,
+    "subteamIndex": null,
+    "summonerIconId": 582,
+    "summonerId": 9100002,
+    "summonerInternalName": "",
+    "summonerLevel": 781,
+    "summonerName": "",
+    "teamId": 0,
+    "thirdPositionPreference": null
+   },
+   "members": [
+    {
+     "allowedChangeActivity": true,
+     "allowedInviteOthers": true,
+     "allowedKickOthers": true,
+     "allowedStartActivity": false,
+     "allowedToggleInvite": true,
+     "autoFillEligible": true,
+     "autoFillProtectedForPromos": false,
+     "autoFillProtectedForRemedy": false,
+     "autoFillProtectedForSoloing": false,
+     "autoFillProtectedForStreaking": false,
+     "botChampionId": 0,
+     "botDifficulty": "NONE",
+     "botId": "",
+     "botPosition": "NONE",
+     "botUuid": "",
+     "fifthPositionPreference": null,
+     "firstPositionPreference": "UTILITY",
+     "fourthPositionPreference": null,
+     "intraSubteamPosition": null,
+     "isBot": false,
+     "isLeader": true,
+     "isSpectator": false,
+     "memberData": null,
+     "playerSlots": [],
+     "puuid": "00000000-0000-4000-a000-000000000001",
+     "ready": false,
+     "secondPositionPreference": "TOP",
+     "showGhostedBanner": false,
+     "strawberryMapId": null,
+     "subteamIndex": null,
+     "summonerIconId": 582,
+     "summonerId": 9100002,
+     "summonerInternalName": "",
+     "summonerLevel": 781,
+     "summonerName": "",
+     "teamId": 0,
+     "thirdPositionPreference": null
+    }
+   ],
+   "mucJwtDto": {
+    "channelClaim": "00000000-0000-4000-b000-000000000001",
+    "domain": "lol-pre-game",
+    "jwt": "REDACTED",
+    "targetRegion": "br1"
+   },
+   "multiUserChatId": "00000000-0000-4000-b000-000000000001",
+   "multiUserChatPassword": "REDACTED",
+   "partyId": "00000000-0000-4000-b000-000000000001",
+   "partyType": "closed",
+   "popularChampions": [],
+   "restrictions": [],
+   "scarcePositions": [
+    "JUNGLE",
+    "UTILITY"
+   ],
+   "warnings": []
+  },
+  "/lol-matchmaking/v1/search": {
+   "dodgeData": {
+    "dodgerId": 0,
+    "state": "Invalid"
+   },
+   "errors": [],
+   "estimatedQueueTime": 67.23500061035156,
+   "isCurrentlyInQueue": true,
+   "lobbyId": "",
+   "lowPriorityData": {
+    "bustedLeaverAccessToken": "",
+    "penalizedSummonerIds": [],
+    "penaltyTime": 0.0,
+    "penaltyTimeRemaining": 0.0,
+    "reason": ""
+   },
+   "queueId": 420,
+   "readyCheck": {
+    "declinerIds": [],
+    "dodgeWarning": "None",
+    "playerResponse": "None",
+    "state": "Invalid",
+    "suppressUx": false,
+    "timer": 0.0
+   },
+   "searchState": "Found",
+   "timeInQueue": 28.0
+  },
+  "/lol-perks/v1/currentpage": {
+   "autoModifiedSelections": [],
+   "current": true,
+   "id": 1483311506,
+   "isActive": false,
+   "isDeletable": true,
+   "isEditable": true,
+   "isRecommendationOverride": false,
+   "isTemporary": true,
+   "isValid": true,
+   "lastModified": 1797954316872,
+   "name": "Thresh – Pós-choque",
+   "order": 10,
+   "pageKeystone": {
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+    "id": 8439,
+    "name": "Pós-choque",
+    "slotType": "kKeyStone",
+    "styleId": 8400
+   },
+   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+   "primaryStyleId": 8400,
+   "primaryStyleName": "Determinação",
+   "quickPlayChampionIds": [],
+   "recommendationChampionId": 412,
+   "recommendationIndex": 2,
+   "runeRecommendationId": "2026-11-30.001163",
+   "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
+   "secondaryStyleName": "Inspiração",
+   "selectedPerkIds": [
+    8439,
+    8463,
+    8473,
+    8242,
+    8345,
+    8347,
+    5008,
+    5008,
+    5001
+   ],
+   "subStyleId": 8300,
+   "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/p8400_s8300_k8439.jpg",
+   "uiPerks": [
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+     "id": 8439,
+     "name": "Pós-choque",
+     "slotType": "kKeyStone",
+     "styleId": 8400
+    },
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/FontOfLife/FontOfLife.png",
+     "id": 8463,
+     "name": "Fonte da Vida",
+     "slotType": "kMixedRegularSplashable",
+     "styleId": 8400
+    },
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/BonePlating/BonePlating.png",
+     "id": 8473,
+     "name": "Osso Revestido",
+     "slotType": "kMixedRegularSplashable",
+     "styleId": 8400
+    },
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Unflinching/Unflinching.png",
+     "id": 8242,
+     "name": "Inabalável",
+     "slotType": "kMixedRegularSplashable",
+     "styleId": 8400
+    },
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/BiscuitDelivery/BiscuitDelivery.png",
+     "id": 8345,
+     "name": "Entrega de Biscoitos",
+     "slotType": "kMixedRegularSplashable",
+     "styleId": 8300
+    },
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/CosmicInsight/CosmicInsight.png",
+     "id": 8347,
+     "name": "Perspicácia Cósmica",
+     "slotType": "kMixedRegularSplashable",
+     "styleId": 8300
+    },
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+     "id": 5008,
+     "name": "Força Adaptativa",
+     "slotType": "kStatMod",
+     "styleId": 8400
+    },
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+     "id": 5008,
+     "name": "Força Adaptativa",
+     "slotType": "kStatMod",
+     "styleId": 8400
+    },
+    {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthPlusIcon.png",
+     "id": 5001,
+     "name": "Escalamento de Vida",
+     "slotType": "kStatMod",
+     "styleId": 8400
+    }
+   ]
+  },
+  "/lol-perks/v1/pages": [
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 1483311506,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": true,
+    "isValid": true,
+    "lastModified": 1797954270407,
+    "name": "Thresh – Pós-choque",
+    "order": 10,
+    "pageKeystone": {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+     "id": 8439,
+     "name": "Pós-choque",
+     "slotType": "kKeyStone",
+     "styleId": 8400
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+    "primaryStyleId": 8400,
+    "primaryStyleName": "Determinação",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 412,
+    "recommendationIndex": 2,
+    "runeRecommendationId": "2026-11-30.001163",
+    "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
+    "secondaryStyleName": "Inspiração",
+    "selectedPerkIds": [
+     8439,
+     8463,
+     8473,
+     8242,
+     8345,
+     8347,
+     5008,
+     5008,
+     5001
+    ],
+    "subStyleId": 8300,
+    "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/p8400_s8300_k8439.jpg",
+    "uiPerks": [
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+      "id": 8439,
+      "name": "Pós-choque",
+      "slotType": "kKeyStone",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/FontOfLife/FontOfLife.png",
+      "id": 8463,
+      "name": "Fonte da Vida",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/BonePlating/BonePlating.png",
+      "id": 8473,
+      "name": "Osso Revestido",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Unflinching/Unflinching.png",
+      "id": 8242,
+      "name": "Inabalável",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/BiscuitDelivery/BiscuitDelivery.png",
+      "id": 8345,
+      "name": "Entrega de Biscoitos",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8300
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/CosmicInsight/CosmicInsight.png",
+      "id": 8347,
+      "name": "Perspicácia Cósmica",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8300
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthPlusIcon.png",
+      "id": 5001,
+      "name": "Escalamento de Vida",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 2013571382,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": false,
+    "lastModified": 1797917237323,
+    "name": "Nasus",
+    "order": 0,
+    "pageKeystone": {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/Electrocute/Electrocute.png",
+     "id": 8112,
+     "name": "Eletrocutar",
+     "slotType": "kKeyStone",
+     "styleId": 8100
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/domination_icon_16.svg",
+    "primaryStyleId": 8100,
+    "primaryStyleName": "Dominação",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+    "secondaryStyleName": "Determinação",
+    "selectedPerkIds": [
+     8112,
+     8139,
+     8140,
+     8106,
+     8444,
+     8451,
+     5008,
+     5002,
+     5002
+    ],
+    "subStyleId": 8400,
+    "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/p8100_s8400_k8112.jpg",
+    "uiPerks": [
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/Electrocute/Electrocute.png",
+      "id": 8112,
+      "name": "Eletrocutar",
+      "slotType": "kKeyStone",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/TasteOfBlood/GreenTerror_TasteOfBlood.png",
+      "id": 8139,
+      "name": "Gosto de Sangue",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/GrislyMementos/GrislyMementos.png",
+      "id": 8140,
+      "name": "Lembranças Aterrorizantes",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/UltimateHunter/UltimateHunter.png",
+      "id": 8106,
+      "name": "Caça Suprema",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/SecondWind/SecondWind.png",
+      "id": 8444,
+      "name": "Ventos Revigorantes",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/Overgrowth/Overgrowth.png",
+      "id": 8451,
+      "name": "Crescimento Excessivo",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsArmorIcon.png",
+      "id": 5002,
+      "name": "Armadura",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsArmorIcon.png",
+      "id": 5002,
+      "name": "Armadura",
+      "slotType": "",
+      "styleId": -1
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 1387672603,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": false,
+    "lastModified": 1679004698932,
+    "name": "[op.gg-urf] Nidalee, pick 45.97%, win rate 3276",
+    "order": 4,
+    "pageKeystone": {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/DarkHarvest/DarkHarvest.png",
+     "id": 8128,
+     "name": "Colheita Sombria",
+     "slotType": "kKeyStone",
+     "styleId": 8100
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/domination_icon_16.svg",
+    "primaryStyleId": 8100,
+    "primaryStyleName": "Dominação",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
+    "secondaryStyleName": "Feitiçaria",
+    "selectedPerkIds": [
+     8128,
+     8143,
+     8140,
+     8135,
+     8210,
+     8232,
+     5005,
+     5008,
+     5002
+    ],
+    "subStyleId": 8200,
+    "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/p8100_s8200_k8128.jpg",
+    "uiPerks": [
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/DarkHarvest/DarkHarvest.png",
+      "id": 8128,
+      "name": "Colheita Sombria",
+      "slotType": "kKeyStone",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/SuddenImpact/SuddenImpact.png",
+      "id": 8143,
+      "name": "Impacto Repentino",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/GrislyMementos/GrislyMementos.png",
+      "id": 8140,
+      "name": "Lembranças Aterrorizantes",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/TreasureHunter/TreasureHunter.png",
+      "id": 8135,
+      "name": "Caçador de Tesouros",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Transcendence/Transcendence.png",
+      "id": 8210,
+      "name": "Transcendência",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8200
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Waterwalking/Waterwalking.png",
+      "id": 8232,
+      "name": "Caminhar Sobre as Águas",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8200
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAttackSpeedIcon.png",
+      "id": 5005,
+      "name": "Velocidade de Ataque",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsArmorIcon.png",
+      "id": 5002,
+      "name": "Armadura",
+      "slotType": "",
+      "styleId": -1
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": true,
+    "id": 643429350,
+    "isActive": true,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": true,
+    "lastModified": 1797954266862,
+    "name": "[draftsage] Thresh top",
+    "order": 5,
+    "pageKeystone": {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+     "id": 8439,
+     "name": "Pós-choque",
+     "slotType": "kKeyStone",
+     "styleId": 8400
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+    "primaryStyleId": 8400,
+    "primaryStyleName": "Determinação",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
+    "secondaryStyleName": "Inspiração",
+    "selectedPerkIds": [
+     8439,
+     8463,
+     8473,
+     8242,
+     8345,
+     8347,
+     5008,
+     5008,
+     5001
+    ],
+    "subStyleId": 8300,
+    "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/p8400_s8300_k8439.jpg",
+    "uiPerks": [
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+      "id": 8439,
+      "name": "Pós-choque",
+      "slotType": "kKeyStone",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/FontOfLife/FontOfLife.png",
+      "id": 8463,
+      "name": "Fonte da Vida",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/BonePlating/BonePlating.png",
+      "id": 8473,
+      "name": "Osso Revestido",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Unflinching/Unflinching.png",
+      "id": 8242,
+      "name": "Inabalável",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/BiscuitDelivery/BiscuitDelivery.png",
+      "id": 8345,
+      "name": "Entrega de Biscoitos",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8300
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/CosmicInsight/CosmicInsight.png",
+      "id": 8347,
+      "name": "Perspicácia Cósmica",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8300
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthPlusIcon.png",
+      "id": 5001,
+      "name": "Escalamento de Vida",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 817206326,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": false,
+    "lastModified": 1704120348585,
+    "name": "OP.GG support Nautilus",
+    "order": 6,
+    "pageKeystone": {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/GlacialAugment/GlacialAugment.png",
+     "id": 8351,
+     "name": "Aprimoramento Glacial",
+     "slotType": "kKeyStone",
+     "styleId": 8300
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
+    "primaryStyleId": 8300,
+    "primaryStyleName": "Inspiração",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+    "secondaryStyleName": "Determinação",
+    "selectedPerkIds": [
+     8351,
+     8306,
+     8313,
+     8347,
+     8242,
+     8473,
+     5005,
+     5002,
+     5002
+    ],
+    "subStyleId": 8400,
+    "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/p8300_s8400_k8351.jpg",
+    "uiPerks": [
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/GlacialAugment/GlacialAugment.png",
+      "id": 8351,
+      "name": "Aprimoramento Glacial",
+      "slotType": "kKeyStone",
+      "styleId": 8300
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/HextechFlashtraption/HextechFlashtraption.png",
+      "id": 8306,
+      "name": "Flashtração Hextec",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8300
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/PerfectTiming/AlchemistCabinet.png",
+      "id": 8313,
+      "name": "Tônico Triplo",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8300
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/CosmicInsight/CosmicInsight.png",
+      "id": 8347,
+      "name": "Perspicácia Cósmica",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8300
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Unflinching/Unflinching.png",
+      "id": 8242,
+      "name": "Inabalável",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/BonePlating/BonePlating.png",
+      "id": 8473,
+      "name": "Osso Revestido",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAttackSpeedIcon.png",
+      "id": 5005,
+      "name": "Velocidade de Ataque",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsArmorIcon.png",
+      "id": 5002,
+      "name": "Armadura",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsArmorIcon.png",
+      "id": 5002,
+      "name": "Armadura",
+      "slotType": "",
+      "styleId": -1
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 953757975,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": true,
+    "lastModified": 1757466128378,
+    "name": "Blitz: Darius Topo",
+    "order": 6,
+    "pageKeystone": {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/Conqueror/Conqueror.png",
+     "id": 8010,
+     "name": "Conquistador",
+     "slotType": "kKeyStone",
+     "styleId": 8000
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/precision_icon_16.svg",
+    "primaryStyleId": 8000,
+    "primaryStyleName": "Precisão",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+    "secondaryStyleName": "Determinação",
+    "selectedPerkIds": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8473,
+     8242,
+     5005,
+     5008,
+     5001
+    ],
+    "subStyleId": 8400,
+    "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/p8000_s8400_k8010.jpg",
+    "uiPerks": [
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/Conqueror/Conqueror.png",
+      "id": 8010,
+      "name": "Conquistador",
+      "slotType": "kKeyStone",
+      "styleId": 8000
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/Triumph.png",
+      "id": 9111,
+      "name": "Triunfo",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8000
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/LegendAlacrity/LegendAlacrity.png",
+      "id": 9104,
+      "name": "Lenda: Espontaneidade",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8000
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/LastStand/LastStand.png",
+      "id": 8299,
+      "name": "Até a Morte",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8000
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/BonePlating/BonePlating.png",
+      "id": 8473,
+      "name": "Osso Revestido",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Unflinching/Unflinching.png",
+      "id": 8242,
+      "name": "Inabalável",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAttackSpeedIcon.png",
+      "id": 5005,
+      "name": "Velocidade de Ataque",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthPlusIcon.png",
+      "id": 5001,
+      "name": "Escalamento de Vida",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 1795889770,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": false,
+    "lastModified": 1741378430106,
+    "name": "",
+    "order": 6,
+    "pageKeystone": {
+     "iconPath": "",
+     "id": -1,
+     "name": "",
+     "slotType": "",
+     "styleId": -1
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+    "primaryStyleId": 8400,
+    "primaryStyleName": "Determinação",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "",
+    "secondaryStyleName": "",
+    "selectedPerkIds": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "subStyleId": -1,
+    "tooltipBgPath": "",
+    "uiPerks": [
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 1508452672,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": true,
+    "lastModified": 1758939128723,
+    "name": "Nova Página de Runas 8",
+    "order": 7,
+    "pageKeystone": {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/Electrocute/Electrocute.png",
+     "id": 8112,
+     "name": "Eletrocutar",
+     "slotType": "kKeyStone",
+     "styleId": 8100
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/domination_icon_16.svg",
+    "primaryStyleId": 8100,
+    "primaryStyleName": "Dominação",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
+    "secondaryStyleName": "Feitiçaria",
+    "selectedPerkIds": [
+     8112,
+     8126,
+     8137,
+     8106,
+     8226,
+     8237,
+     5008,
+     5008,
+     5013
+    ],
+    "subStyleId": 8200,
+    "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/p8100_s8200_k8112.jpg",
+    "uiPerks": [
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/Electrocute/Electrocute.png",
+      "id": 8112,
+      "name": "Eletrocutar",
+      "slotType": "kKeyStone",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/CheapShot/CheapShot.png",
+      "id": 8126,
+      "name": "Golpe Desleal",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/SixthSense/SixthSense.png",
+      "id": 8137,
+      "name": "Sexto Sentido",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/UltimateHunter/UltimateHunter.png",
+      "id": 8106,
+      "name": "Caça Suprema",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8100
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/ManaflowBand/ManaflowBand.png",
+      "id": 8226,
+      "name": "Faixa de Fluxo de Mana",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8200
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Scorch/Scorch.png",
+      "id": 8237,
+      "name": "Chamuscar",
+      "slotType": "kMixedRegularSplashable",
+      "styleId": 8200
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+      "id": 5008,
+      "name": "Força Adaptativa",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     },
+     {
+      "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsTenacityIcon.png",
+      "id": 5013,
+      "name": "Tenacidade e Resistência a Lentidão",
+      "slotType": "kStatMod",
+      "styleId": 8400
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 1613624198,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": false,
+    "lastModified": 1741391866705,
+    "name": "",
+    "order": 7,
+    "pageKeystone": {
+     "iconPath": "",
+     "id": -1,
+     "name": "",
+     "slotType": "",
+     "styleId": -1
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/domination_icon_16.svg",
+    "primaryStyleId": 8100,
+    "primaryStyleName": "Dominação",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "",
+    "secondaryStyleName": "",
+    "selectedPerkIds": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "subStyleId": -1,
+    "tooltipBgPath": "",
+    "uiPerks": [
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 79186718,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": false,
+    "lastModified": 1797922116022,
+    "name": "",
+    "order": 8,
+    "pageKeystone": {
+     "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/LethalTempo/LethalTempoTemp.png",
+     "id": 8008,
+     "name": "Ritmo Fatal",
+     "slotType": "kKeyStone",
+     "styleId": 8000
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
+    "primaryStyleId": 8300,
+    "primaryStyleName": "Inspiração",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+    "secondaryStyleName": "Determinação",
+    "selectedPerkIds": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "subStyleId": -1,
+    "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/p8000_s8400_k8008.jpg",
+    "uiPerks": [
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     }
+    ]
+   },
+   {
+    "autoModifiedSelections": [],
+    "current": false,
+    "id": 2053834197,
+    "isActive": false,
+    "isDeletable": true,
+    "isEditable": true,
+    "isRecommendationOverride": false,
+    "isTemporary": false,
+    "isValid": false,
+    "lastModified": 1759964905955,
+    "name": "",
+    "order": 9,
+    "pageKeystone": {
+     "iconPath": "",
+     "id": -1,
+     "name": "",
+     "slotType": "",
+     "styleId": -1
+    },
+    "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
+    "primaryStyleId": 8300,
+    "primaryStyleName": "Inspiração",
+    "quickPlayChampionIds": [],
+    "recommendationChampionId": 0,
+    "recommendationIndex": -1,
+    "runeRecommendationId": "",
+    "secondaryStyleIconPath": "",
+    "secondaryStyleName": "",
+    "selectedPerkIds": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "subStyleId": -1,
+    "tooltipBgPath": "",
+    "uiPerks": [
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     },
+     {
+      "iconPath": "",
+      "id": -1,
+      "name": "",
+      "slotType": "",
+      "styleId": -1
+     }
+    ]
+   }
+  ],
+  "/lol-perks/v1/inventory": {
+   "canAddCustomPage": false,
+   "customPageCount": 10,
+   "isCustomPageCreationUnlocked": true,
+   "ownedPageCount": 10
+  },
+  "/lol-champion-mastery/v1/local-player/champion-mastery": [
+   {
+    "championId": 75,
+    "championLevel": 34,
+    "championPoints": 342476
+   },
+   {
+    "championId": 25,
+    "championLevel": 31,
+    "championPoints": 317580
+   },
+   {
+    "championId": 51,
+    "championLevel": 31,
+    "championPoints": 310075
+   },
+   {
+    "championId": 58,
+    "championLevel": 28,
+    "championPoints": 277081
+   },
+   {
+    "championId": 21,
+    "championLevel": 25,
+    "championPoints": 251281
+   },
+   {
+    "championId": 6,
+    "championLevel": 24,
+    "championPoints": 237558
+   },
+   {
+    "championId": 121,
+    "championLevel": 22,
+    "championPoints": 208899
+   },
+   {
+    "championId": 54,
+    "championLevel": 21,
+    "championPoints": 203150
+   },
+   {
+    "championId": 157,
+    "championLevel": 20,
+    "championPoints": 195842
+   },
+   {
+    "championId": 56,
+    "championLevel": 19,
+    "championPoints": 181473
+   },
+   {
+    "championId": 412,
+    "championLevel": 18,
+    "championPoints": 168183
+   },
+   {
+    "championId": 86,
+    "championLevel": 18,
+    "championPoints": 167353
+   },
+   {
+    "championId": 82,
+    "championLevel": 18,
+    "championPoints": 163971
+   },
+   {
+    "championId": 111,
+    "championLevel": 16,
+    "championPoints": 147977
+   },
+   {
+    "championId": 99,
+    "championLevel": 15,
+    "championPoints": 133096
+   },
+   {
+    "championId": 222,
+    "championLevel": 14,
+    "championPoints": 128792
+   },
+   {
+    "championId": 81,
+    "championLevel": 13,
+    "championPoints": 117287
+   },
+   {
+    "championId": 105,
+    "championLevel": 13,
+    "championPoints": 111142
+   },
+   {
+    "championId": 53,
+    "championLevel": 12,
+    "championPoints": 102716
+   },
+   {
+    "championId": 236,
+    "championLevel": 11,
+    "championPoints": 90710
+   },
+   {
+    "championId": 235,
+    "championLevel": 10,
+    "championPoints": 88745
+   },
+   {
+    "championId": 43,
+    "championLevel": 11,
+    "championPoints": 87045
+   },
+   {
+    "championId": 117,
+    "championLevel": 10,
+    "championPoints": 76924
+   },
+   {
+    "championId": 18,
+    "championLevel": 8,
+    "championPoints": 62199
+   },
+   {
+    "championId": 22,
+    "championLevel": 8,
+    "championPoints": 60931
+   },
+   {
+    "championId": 120,
+    "championLevel": 8,
+    "championPoints": 59648
+   },
+   {
+    "championId": 29,
+    "championLevel": 8,
+    "championPoints": 58463
+   },
+   {
+    "championId": 33,
+    "championLevel": 7,
+    "championPoints": 51153
+   },
+   {
+    "championId": 80,
+    "championLevel": 7,
+    "championPoints": 48999
+   },
+   {
+    "championId": 15,
+    "championLevel": 7,
+    "championPoints": 46623
+   },
+   {
+    "championId": 45,
+    "championLevel": 6,
+    "championPoints": 41494
+   },
+   {
+    "championId": 115,
+    "championLevel": 6,
+    "championPoints": 41150
+   },
+   {
+    "championId": 24,
+    "championLevel": 6,
+    "championPoints": 39768
+   },
+   {
+    "championId": 35,
+    "championLevel": 6,
+    "championPoints": 39326
+   },
+   {
+    "championId": 61,
+    "championLevel": 6,
+    "championPoints": 38085
+   },
+   {
+    "championId": 11,
+    "championLevel": 6,
+    "championPoints": 35940
+   },
+   {
+    "championId": 901,
+    "championLevel": 6,
+    "championPoints": 34215
+   },
+   {
+    "championId": 32,
+    "championLevel": 6,
+    "championPoints": 34137
+   },
+   {
+    "championId": 133,
+    "championLevel": 6,
+    "championPoints": 33572
+   },
+   {
+    "championId": 122,
+    "championLevel": 6,
+    "championPoints": 31706
+   },
+   {
+    "championId": 350,
+    "championLevel": 5,
+    "championPoints": 31521
+   },
+   {
+    "championId": 76,
+    "championLevel": 5,
+    "championPoints": 30920
+   },
+   {
+    "championId": 267,
+    "championLevel": 5,
+    "championPoints": 30472
+   },
+   {
+    "championId": 1,
+    "championLevel": 5,
+    "championPoints": 30423
+   },
+   {
+    "championId": 74,
+    "championLevel": 5,
+    "championPoints": 30088
+   },
+   {
+    "championId": 16,
+    "championLevel": 5,
+    "championPoints": 28669
+   },
+   {
+    "championId": 238,
+    "championLevel": 5,
+    "championPoints": 28402
+   },
+   {
+    "championId": 31,
+    "championLevel": 5,
+    "championPoints": 27538
+   },
+   {
+    "championId": 19,
+    "championLevel": 5,
+    "championPoints": 25887
+   },
+   {
+    "championId": 202,
+    "championLevel": 5,
+    "championPoints": 25162
+   },
+   {
+    "championId": 201,
+    "championLevel": 5,
+    "championPoints": 23166
+   },
+   {
+    "championId": 10,
+    "championLevel": 5,
+    "championPoints": 21782
+   },
+   {
+    "championId": 96,
+    "championLevel": 4,
+    "championPoints": 21274
+   },
+   {
+    "championId": 17,
+    "championLevel": 4,
+    "championPoints": 21106
+   },
+   {
+    "championId": 902,
+    "championLevel": 4,
+    "championPoints": 18654
+   },
+   {
+    "championId": 62,
+    "championLevel": 4,
+    "championPoints": 18395
+   },
+   {
+    "championId": 103,
+    "championLevel": 4,
+    "championPoints": 18316
+   },
+   {
+    "championId": 64,
+    "championLevel": 4,
+    "championPoints": 15226
+   },
+   {
+    "championId": 42,
+    "championLevel": 4,
+    "championPoints": 14998
+   },
+   {
+    "championId": 36,
+    "championLevel": 4,
+    "championPoints": 14768
+   },
+   {
+    "championId": 131,
+    "championLevel": 4,
+    "championPoints": 14579
+   },
+   {
+    "championId": 127,
+    "championLevel": 4,
+    "championPoints": 13767
+   },
+   {
+    "championId": 63,
+    "championLevel": 4,
+    "championPoints": 13735
+   },
+   {
+    "championId": 234,
+    "championLevel": 4,
+    "championPoints": 13379
+   },
+   {
+    "championId": 89,
+    "championLevel": 4,
+    "championPoints": 12909
+   },
+   {
+    "championId": 30,
+    "championLevel": 4,
+    "championPoints": 12761
+   },
+   {
+    "championId": 555,
+    "championLevel": 4,
+    "championPoints": 12670
+   },
+   {
+    "championId": 254,
+    "championLevel": 3,
+    "championPoints": 12539
+   },
+   {
+    "championId": 90,
+    "championLevel": 3,
+    "championPoints": 12513
+   },
+   {
+    "championId": 119,
+    "championLevel": 3,
+    "championPoints": 12480
+   },
+   {
+    "championId": 223,
+    "championLevel": 3,
+    "championPoints": 12403
+   },
+   {
+    "championId": 360,
+    "championLevel": 3,
+    "championPoints": 11378
+   },
+   {
+    "championId": 37,
+    "championLevel": 3,
+    "championPoints": 11362
+   },
+   {
+    "championId": 50,
+    "championLevel": 3,
+    "championPoints": 10899
+   },
+   {
+    "championId": 799,
+    "championLevel": 3,
+    "championPoints": 10623
+   },
+   {
+    "championId": 67,
+    "championLevel": 3,
+    "championPoints": 10587
+   },
+   {
+    "championId": 106,
+    "championLevel": 3,
+    "championPoints": 9987
+   },
+   {
+    "championId": 143,
+    "championLevel": 3,
+    "championPoints": 9395
+   },
+   {
+    "championId": 26,
+    "championLevel": 3,
+    "championPoints": 9036
+   },
+   {
+    "championId": 59,
+    "championLevel": 3,
+    "championPoints": 8963
+   },
+   {
+    "championId": 145,
+    "championLevel": 3,
+    "championPoints": 8792
+   },
+   {
+    "championId": 23,
+    "championLevel": 3,
+    "championPoints": 8764
+   },
+   {
+    "championId": 38,
+    "championLevel": 3,
+    "championPoints": 8542
+   },
+   {
+    "championId": 27,
+    "championLevel": 3,
+    "championPoints": 8029
+   },
+   {
+    "championId": 48,
+    "championLevel": 3,
+    "championPoints": 7896
+   },
+   {
+    "championId": 101,
+    "championLevel": 3,
+    "championPoints": 7358
+   },
+   {
+    "championId": 57,
+    "championLevel": 3,
+    "championPoints": 7284
+   },
+   {
+    "championId": 12,
+    "championLevel": 3,
+    "championPoints": 7231
+   },
+   {
+    "championId": 110,
+    "championLevel": 3,
+    "championPoints": 6954
+   },
+   {
+    "championId": 136,
+    "championLevel": 3,
+    "championPoints": 6645
+   },
+   {
+    "championId": 44,
+    "championLevel": 3,
+    "championPoints": 6615
+   },
+   {
+    "championId": 20,
+    "championLevel": 3,
+    "championPoints": 6597
+   },
+   {
+    "championId": 39,
+    "championLevel": 3,
+    "championPoints": 6242
+   },
+   {
+    "championId": 9,
+    "championLevel": 3,
+    "championPoints": 6027
+   },
+   {
+    "championId": 14,
+    "championLevel": 3,
+    "championPoints": 6012
+   },
+   {
+    "championId": 221,
+    "championLevel": 2,
+    "championPoints": 5873
+   },
+   {
+    "championId": 13,
+    "championLevel": 2,
+    "championPoints": 5773
+   },
+   {
+    "championId": 79,
+    "championLevel": 2,
+    "championPoints": 5357
+   },
+   {
+    "championId": 55,
+    "championLevel": 2,
+    "championPoints": 4564
+   },
+   {
+    "championId": 429,
+    "championLevel": 2,
+    "championPoints": 4500
+   },
+   {
+    "championId": 166,
+    "championLevel": 2,
+    "championPoints": 3921
+   },
+   {
+    "championId": 516,
+    "championLevel": 2,
+    "championPoints": 3485
+   },
+   {
+    "championId": 40,
+    "championLevel": 2,
+    "championPoints": 3438
+   },
+   {
+    "championId": 102,
+    "championLevel": 2,
+    "championPoints": 3327
+   },
+   {
+    "championId": 84,
+    "championLevel": 2,
+    "championPoints": 3231
+   },
+   {
+    "championId": 113,
+    "championLevel": 2,
+    "championPoints": 3089
+   },
+   {
+    "championId": 83,
+    "championLevel": 2,
+    "championPoints": 3040
+   },
+   {
+    "championId": 7,
+    "championLevel": 2,
+    "championPoints": 2898
+   },
+   {
+    "championId": 875,
+    "championLevel": 2,
+    "championPoints": 2816
+   },
+   {
+    "championId": 777,
+    "championLevel": 2,
+    "championPoints": 2816
+   },
+   {
+    "championId": 420,
+    "championLevel": 2,
+    "championPoints": 2611
+   },
+   {
+    "championId": 2,
+    "championLevel": 2,
+    "championPoints": 2558
+   },
+   {
+    "championId": 41,
+    "championLevel": 2,
+    "championPoints": 2554
+   },
+   {
+    "championId": 163,
+    "championLevel": 2,
+    "championPoints": 2291
+   },
+   {
+    "championId": 518,
+    "championLevel": 2,
+    "championPoints": 2226
+   },
+   {
+    "championId": 498,
+    "championLevel": 2,
+    "championPoints": 2081
+   },
+   {
+    "championId": 28,
+    "championLevel": 2,
+    "championPoints": 1959
+   },
+   {
+    "championId": 69,
+    "championLevel": 2,
+    "championPoints": 1952
+   },
+   {
+    "championId": 161,
+    "championLevel": 2,
+    "championPoints": 1910
+   },
+   {
+    "championId": 517,
+    "championLevel": 2,
+    "championPoints": 1905
+   },
+   {
+    "championId": 85,
+    "championLevel": 2,
+    "championPoints": 1885
+   },
+   {
+    "championId": 60,
+    "championLevel": 1,
+    "championPoints": 1776
+   },
+   {
+    "championId": 92,
+    "championLevel": 1,
+    "championPoints": 1715
+   },
+   {
+    "championId": 200,
+    "championLevel": 1,
+    "championPoints": 1645
+   },
+   {
+    "championId": 266,
+    "championLevel": 1,
+    "championPoints": 1625
+   },
+   {
+    "championId": 887,
+    "championLevel": 1,
+    "championPoints": 1581
+   },
+   {
+    "championId": 233,
+    "championLevel": 1,
+    "championPoints": 1450
+   },
+   {
+    "championId": 523,
+    "championLevel": 1,
+    "championPoints": 1378
+   },
+   {
+    "championId": 114,
+    "championLevel": 1,
+    "championPoints": 1333
+   },
+   {
+    "championId": 68,
+    "championLevel": 1,
+    "championPoints": 1297
+   },
+   {
+    "championId": 4,
+    "championLevel": 1,
+    "championPoints": 1269
+   },
+   {
+    "championId": 245,
+    "championLevel": 1,
+    "championPoints": 1239
+   },
+   {
+    "championId": 800,
+    "championLevel": 1,
+    "championPoints": 1188
+   },
+   {
+    "championId": 147,
+    "championLevel": 1,
+    "championPoints": 1161
+   },
+   {
+    "championId": 141,
+    "championLevel": 1,
+    "championPoints": 1077
+   },
+   {
+    "championId": 72,
+    "championLevel": 1,
+    "championPoints": 1020
+   },
+   {
+    "championId": 432,
+    "championLevel": 1,
+    "championPoints": 1014
+   },
+   {
+    "championId": 427,
+    "championLevel": 1,
+    "championPoints": 973
+   },
+   {
+    "championId": 154,
+    "championLevel": 1,
+    "championPoints": 877
+   },
+   {
+    "championId": 142,
+    "championLevel": 1,
+    "championPoints": 856
+   },
+   {
+    "championId": 126,
+    "championLevel": 1,
+    "championPoints": 836
+   },
+   {
+    "championId": 246,
+    "championLevel": 1,
+    "championPoints": 812
+   },
+   {
+    "championId": 91,
+    "championLevel": 1,
+    "championPoints": 805
+   },
+   {
+    "championId": 107,
+    "championLevel": 1,
+    "championPoints": 801
+   },
+   {
+    "championId": 104,
+    "championLevel": 1,
+    "championPoints": 753
+   },
+   {
+    "championId": 78,
+    "championLevel": 1,
+    "championPoints": 674
+   },
+   {
+    "championId": 134,
+    "championLevel": 1,
+    "championPoints": 671
+   },
+   {
+    "championId": 98,
+    "championLevel": 1,
+    "championPoints": 590
+   },
+   {
+    "championId": 421,
+    "championLevel": 1,
+    "championPoints": 572
+   },
+   {
+    "championId": 3,
+    "championLevel": 1,
+    "championPoints": 527
+   },
+   {
+    "championId": 526,
+    "championLevel": 1,
+    "championPoints": 518
+   },
+   {
+    "championId": 804,
+    "championLevel": 1,
+    "championPoints": 460
+   },
+   {
+    "championId": 112,
+    "championLevel": 1,
+    "championPoints": 411
+   },
+   {
+    "championId": 950,
+    "championLevel": 1,
+    "championPoints": 364
+   },
+   {
+    "championId": 77,
+    "championLevel": 1,
+    "championPoints": 285
+   },
+   {
+    "championId": 5,
+    "championLevel": 1,
+    "championPoints": 237
+   },
+   {
+    "championId": 240,
+    "championLevel": 1,
+    "championPoints": 208
+   },
+   {
+    "championId": 164,
+    "championLevel": 1,
+    "championPoints": 196
+   },
+   {
+    "championId": 150,
+    "championLevel": 1,
+    "championPoints": 155
+   },
+   {
+    "championId": 876,
+    "championLevel": 1,
+    "championPoints": 121
+   },
+   {
+    "championId": 711,
+    "championLevel": 1,
+    "championPoints": 92
+   }
+  ],
+  "/lol-item-sets/v1/item-sets/9100002/sets": {
+   "accountId": 9100001,
+   "itemSets": [
+    {
+     "associatedChampions": [
+      103
+     ],
+     "associatedMaps": [
+      11
+     ],
+     "blocks": [
+      {
+       "hideIfSummonerSpell": "",
+       "items": [
+        {
+         "count": 1,
+         "id": "1056"
+        },
+        {
+         "count": 1,
+         "id": "2003"
+        },
+        {
+         "count": 1,
+         "id": "2003"
+        }
+       ],
+       "showIfSummonerSpell": "",
+       "type": "Inicio"
+      },
+      {
+       "hideIfSummonerSpell": "",
+       "items": [
+        {
+         "count": 1,
+         "id": "3118"
+        },
+        {
+         "count": 1,
+         "id": "4645"
+        },
+        {
+         "count": 1,
+         "id": "3157"
+        },
+        {
+         "count": 1,
+         "id": "3020"
+        }
+       ],
+       "showIfSummonerSpell": "",
+       "type": "Principais"
+      },
+      {
+       "hideIfSummonerSpell": "",
+       "items": [
+        {
+         "count": 1,
+         "id": "3089"
+        },
+        {
+         "count": 1,
+         "id": "3041"
+        }
+       ],
+       "showIfSummonerSpell": "",
+       "type": "Situacionais"
+      }
+     ],
+     "map": "any",
+     "mode": "any",
+     "preferredItemSlots": [],
+     "sortrank": 0,
+     "startedFrom": "blank",
+     "title": "[lol-agent] Ahri middle",
+     "type": "custom",
+     "uid": "lol-agent-103-middle"
+    },
+    {
+     "associatedChampions": [
+      412
+     ],
+     "associatedMaps": [
+      11
+     ],
+     "blocks": [
+      {
+       "hideIfSummonerSpell": "",
+       "items": [
+        {
+         "count": 1,
+         "id": "1054"
+        },
+        {
+         "count": 1,
+         "id": "2003"
+        }
+       ],
+       "showIfSummonerSpell": "",
+       "type": "Inicio"
+      },
+      {
+       "hideIfSummonerSpell": "",
+       "items": [
+        {
+         "count": 1,
+         "id": "3070"
+        },
+        {
+         "count": 1,
+         "id": "3087"
+        },
+        {
+         "count": 1,
+         "id": "3121"
+        },
+        {
+         "count": 1,
+         "id": "4633"
+        },
+        {
+         "count": 1,
+         "id": "3047"
+        }
+       ],
+       "showIfSummonerSpell": "",
+       "type": "Principais"
+      },
+      {
+       "hideIfSummonerSpell": "",
+       "items": [
+        {
+         "count": 1,
+         "id": "3075"
+        },
+        {
+         "count": 1,
+         "id": "3302"
+        },
+        {
+         "count": 1,
+         "id": "6665"
+        }
+       ],
+       "showIfSummonerSpell": "",
+       "type": "Situacionais"
+      }
+     ],
+     "map": "any",
+     "mode": "any",
+     "preferredItemSlots": [],
+     "sortrank": 0,
+     "startedFrom": "blank",
+     "title": "[draftsage] Thresh top",
+     "type": "custom",
+     "uid": "draftsage-412-top"
+    }
+   ],
+   "timestamp": 1596046625755
+  },
+  "/riotclient/region-locale": {
+   "region": "BR",
+   "locale": "pt_BR"
+  },
+  "/lol-patch/v1/game-version": "16.24.1+branch.releases-16-24"
+ }
+}

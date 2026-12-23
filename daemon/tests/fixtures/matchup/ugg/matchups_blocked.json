@@ -1,0 +1,11 @@
+{
+ "_source": {
+  "url": "https://stats2.u.gg/lol/1.5/matchups/16_24/ranked_solo_5x5/157/1.5.0.json",
+  "date": "2026-12-22",
+  "user_agent": "draftsage-probe/0.1 (personal research) e draftsage/0.1"
+ },
+ "status": 403,
+ "server": "cloudflare",
+ "cf-mitigated": "challenge",
+ "body_title": "Just a moment..."
+}

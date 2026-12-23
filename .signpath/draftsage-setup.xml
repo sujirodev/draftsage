@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  draftsage: artifact configuration da SignPath, slug draftsage-setup (segunda etapa).
+  Copie para o projeto no SignPath. O artefato e o zip gerado pelo actions/upload-artifact
+  no job "instalador" de .github/workflows/release.yml (artefato "setup-bruto"; a raiz do zip
+  e a pasta sign-setup/). O setup e compilado com os executaveis ja assinados pela
+  configuracao draftsage-binaries.xml; aqui so o proprio setup e assinado.
+  O parametro "version" vem do conteudo de injector/VERSION (ex.: 0.1.0), o mesmo valor
+  gravado em ProductVersion/FileVersion do setup.
+-->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <parameters>
+    <parameter name="version" required="true" />
+  </parameters>
+  <zip-file>
+    <pe-file-set product-name="draftsage" product-version="${version}" file-version="${version}">
+      <include path="installer/draftsage-*-setup.exe" />
+      <for-each>
+        <authenticode-sign />
+      </for-each>
+    </pe-file-set>
+  </zip-file>
+</artifact-configuration>

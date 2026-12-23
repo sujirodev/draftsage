@@ -1,0 +1,10 @@
+---
+import { siteConfig } from '../site.config';
+interface Props {
+  path?: string;
+}
+const { path = '' } = Astro.props;
+const href = path ? `${siteConfig.repoUrl}/${path.replace(/^\//, '')}` : siteConfig.repoUrl;
+---
+
+<a href={href}><slot /></a>

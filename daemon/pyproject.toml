@@ -1,0 +1,80 @@
+[project]
+name = "draftsage"
+version = "0.1.0"
+description = "Daemon local do draftsage (LCU, features, builds, Claude, API)"
+authors = [
+    { name = "Matheus Alves" }
+]
+requires-python = ">=3.13"
+license = "GPL-3.0-only"
+dependencies = [
+    "aiolimiter==1.3.0",
+    "anthropic==2.24.0",
+    "fastapi==0.168.4",
+    "httpx2[ws]==2.18.1",
+    "keyring==25.7.0",
+    "mcp==2.4.0",
+    "platformdirs==4.16.0",
+    "psutil==7.2.2",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.4",
+    "structlog==26.1.0",
+    "tenacity==9.2.1",
+    "tomli-w==1.2.0",
+    "uvicorn==0.58.0",
+    "websockets==17.4",
+]
+
+[project.scripts]
+draftsage = "draftsage.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "asgi-lifespan==2.1.0",
+    "mypy==2.5.0",
+    "pyinstaller==6.22.3",
+    "pytest==9.2.0",
+    "pytest-asyncio==1.5.0",
+    "pytest-cov==7.1.0",
+    "pytest-timeout==2.4.0",
+    "respx2==2.0.0",
+    "ruff==0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ASYNC", "RUF", "S", "SIM"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S104", "S105", "S106", "S311", "S603"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+mypy_path = "src"
+packages = ["draftsage"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["psutil.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+timeout = 30
+addopts = "-m 'not live and not tls'"
+markers = [
+    "live: precisa do client do League aberto",
+    "tls: integracao com FakeLcu sobre TLS real",
+]

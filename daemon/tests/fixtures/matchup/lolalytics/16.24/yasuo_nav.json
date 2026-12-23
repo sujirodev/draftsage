@@ -1,0 +1,51 @@
+{
+ "_request": {
+  "url": "https://a1.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&c=yasuo&lane=middle&tier=emerald_plus&queue=ranked&region=all",
+  "fetched": "2026-12-22",
+  "note": "reduzido a header e nav"
+ },
+ "header": {
+  "patch": "16.24",
+  "defaultLane": "middle",
+  "cid": 157,
+  "lane": "middle",
+  "queue": 420,
+  "counters": {
+   "strong": [
+    81,
+    166,
+    800
+   ],
+   "weak": [
+    92,
+    1,
+    136
+   ]
+  },
+  "wr": 51.58,
+  "avgWr": 49.67,
+  "avgWrDelta": 1.91,
+  "pr": 7.77,
+  "n": 195020,
+  "br": 26.8,
+  "rank": 9,
+  "rankTotal": 98,
+  "tier": "S-",
+  "topWin": 56.62,
+  "topElo": "Challenger",
+  "damage": {
+   "physical": 21145.37,
+   "magic": 2099.37,
+   "true": 824.92
+  }
+ },
+ "nav": {
+  "lanes": {
+   "top": 22.4,
+   "jungle": 0.1,
+   "middle": 60.1,
+   "bottom": 17,
+   "support": 0.4
+  }
+ }
+}

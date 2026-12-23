@@ -1,0 +1,230 @@
+[
+ {
+  "name": "lol_get_champion_analysis",
+  "required": [
+   "game_mode",
+   "champion",
+   "position",
+   "desired_output_fields"
+  ],
+  "enums": {
+   "game_mode": [
+    "ranked",
+    "flex",
+    "urf",
+    "aram",
+    "nexus_blitz"
+   ],
+   "position": [
+    "top",
+    "mid",
+    "jungle",
+    "adc",
+    "support"
+   ]
+  }
+ },
+ {
+  "name": "lol_get_champion_synergies",
+  "required": [
+   "champion",
+   "my_position",
+   "synergy_position",
+   "desired_output_fields"
+  ],
+  "enums": {
+   "my_position": [
+    "top",
+    "mid",
+    "jungle",
+    "adc",
+    "support"
+   ],
+   "synergy_position": [
+    "top",
+    "mid",
+    "jungle",
+    "adc",
+    "support"
+   ]
+  }
+ },
+ {
+  "name": "lol_get_lane_matchup_guide",
+  "required": [
+   "position",
+   "my_champion",
+   "opponent_champion"
+  ],
+  "enums": {
+   "position": [
+    "top",
+    "mid",
+    "jungle",
+    "adc",
+    "support",
+    "none"
+   ]
+  }
+ },
+ {
+  "name": "lol_get_pro_player_riot_id",
+  "required": [
+   "player_name",
+   "region"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_get_summoner_game_detail",
+  "required": [
+   "region",
+   "game_id",
+   "created_at",
+   "desired_output_fields"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_get_summoner_profile",
+  "required": [
+   "game_name",
+   "tag_line",
+   "region",
+   "desired_output_fields"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_list_aram_augments",
+  "required": [
+   "desired_output_fields"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_list_champion_details",
+  "required": [
+   "desired_output_fields"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_list_champion_leaderboard",
+  "required": [
+   "region",
+   "champion",
+   "desired_output_fields"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_list_champions",
+  "required": [
+   "desired_output_fields"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_list_discounted_skins",
+  "required": [
+   "desired_output_fields"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_list_items",
+  "required": [],
+  "enums": {
+   "map": [
+    "SUMMONERS_RIFT",
+    "HOWLING_ABYSS",
+    "NEXUS_BLITZ",
+    "TEAMFIGHT_TACTICS",
+    "ARENA_MAP_1"
+   ]
+  }
+ },
+ {
+  "name": "lol_list_lane_meta_champions",
+  "required": [
+   "desired_output_fields"
+  ],
+  "enums": {
+   "position": [
+    "all",
+    "none",
+    "top",
+    "mid",
+    "jungle",
+    "adc",
+    "support"
+   ]
+  }
+ },
+ {
+  "name": "lol_list_skin_stats_for_champion",
+  "required": [
+   "champion",
+   "desired_output_fields"
+  ],
+  "enums": {
+   "sort_by": [
+    "play",
+    "ownership"
+   ]
+  }
+ },
+ {
+  "name": "lol_list_summoner_matches",
+  "required": [
+   "game_name",
+   "tag_line",
+   "region",
+   "desired_output_fields"
+  ],
+  "enums": {}
+ },
+ {
+  "name": "lol_esports_list_schedules",
+  "required": [],
+  "enums": {
+   "mode": [
+    "schedule",
+    "result"
+   ],
+   "league": [
+    "lck",
+    "kespa",
+    "ewc",
+    "lpl",
+    "lec",
+    "lcs",
+    "ljl",
+    "vcs",
+    "cblol",
+    "lcl",
+    "lla",
+    "tcl",
+    "pcs",
+    "lco",
+    "lta south",
+    "lta north",
+    "lcp",
+    "first stand",
+    "fst",
+    "al",
+    "msi",
+    "worlds",
+    "lta"
+   ]
+  }
+ },
+ {
+  "name": "lol_esports_list_team_standings",
+  "required": [
+   "short_name"
+  ],
+  "enums": {}
+ }
+]

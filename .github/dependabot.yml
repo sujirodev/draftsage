@@ -1,0 +1,43 @@
+# Atualizacoes semanais agrupadas. Actions ficam fixadas por SHA; o Dependabot
+# atualiza o SHA e o comentario de versao juntos.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ['*']
+
+  - package-ecosystem: npm
+    directory: /painel
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      painel-npm:
+        patterns: ['*']
+
+  - package-ecosystem: uv
+    directory: /daemon
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      daemon-uv:
+        patterns: ['*']
+
+  - package-ecosystem: npm
+    directory: /site
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      site-npm:
+        patterns: ['*']

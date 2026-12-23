@@ -1,0 +1,4 @@
+; draftsage injetor - exporta o bootstrap como ordinal #6000 para o rundll32
+; (IFEO Debugger = rundll32 "...\draftsage-boot.dll", #6000). C-04.
+EXPORTS
+    DraftsageBootstrap @6000

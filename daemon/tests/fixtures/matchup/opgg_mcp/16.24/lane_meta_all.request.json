@@ -1,0 +1,4 @@
+{"server": "https://mcp-api.op.gg/mcp", "tool": "lol_list_lane_meta_champions", "fetched": "2026-12-22",
+ "args": {"position": "all", "client_app": "draftsage-research/0.1",
+  "desired_output_fields": ["data.positions.top[].{champion,role_rate,pick_rate,play,win_rate,is_rip}", "data.positions.jungle[].{champion,role_rate,pick_rate,play,win_rate,is_rip}", "data.positions.mid[].{champion,role_rate,pick_rate,play,win_rate,is_rip}", "data.positions.adc[].{champion,role_rate,pick_rate,play,win_rate,is_rip}", "data.positions.support[].{champion,role_rate,pick_rate,play,win_rate,is_rip}"]},
+ "note": "resposta integral; as 5 listas vem na ordem posicional top,mid,jungle,adc,support e todas usam o construtor Top(...)"}

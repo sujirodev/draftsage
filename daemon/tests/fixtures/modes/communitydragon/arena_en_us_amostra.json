@@ -1,0 +1,23 @@
+[
+ {
+  "id": 1,
+  "apiName": "AcceleratingSorcery",
+  "name": "Accelerating Sorcery",
+  "rarity": 2,
+  "iconSmall": "assets/ux/cherry/augments/icons/acceleratingsorcery_small.png"
+ },
+ {
+  "id": 92,
+  "apiName": "Vulnerability",
+  "name": "Vulnerability",
+  "rarity": 1,
+  "iconSmall": "assets/ux/cherry/augments/icons/vulnerability_small.png"
+ },
+ {
+  "id": 102,
+  "apiName": "DontChase",
+  "name": "Don't Chase",
+  "rarity": 0,
+  "iconSmall": "assets/ux/cherry/augments/icons/dontchase_small.png"
+ }
+]

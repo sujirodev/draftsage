@@ -1,0 +1,80 @@
+---
+title: Baixar
+description: O release mais recente, o que o DraftSage faz, o que ele exige e como verificar um download.
+---
+
+import Repo from '../../../components/Repo.astro';
+import ReleaseInfo from '../../../components/ReleaseInfo.astro';
+
+<ReleaseInfo lang="pt-BR" />
+
+## O que o software faz
+
+O DraftSage é um assistente local para a seleção de campeões do League of Legends. Um daemon roda na sua máquina e escuta apenas em `127.0.0.1`. Ele lê o client pela LCU, mostra o matchup da sua rota com runas e itens e grava essas escolhas no client quando você clica. Veja [Funções](../features/).
+
+Há um injetor opcional que carrega o painel na interface do client. Leia [Riscos](../risks/) antes de ligar.
+
+## Requisitos
+
+- Windows 11 x64. O mantenedor testou no Windows 11 x64. Outras versões do Windows não foram verificadas.
+- Client do League: o mantenedor testou o 16.24.848.5056, com CEF 108. Outras versões do client não foram verificadas. Em qualquer outra versão do CEF o core recusa os hooks e o client abre normal, sem o painel.
+- O Pengu Loader 1.1.6 é o caminho comum para mostrar um painel no client. Ele é opcional.
+- Python 3.13 ou mais novo, só se você rodar a partir do código-fonte. O `uv` instala.
+- Para gerar o instalador: Inno Setup 7.1.1. O instalador exige administrador.
+
+## Fontes oficiais
+
+Baixe somente deste site e do <Repo>repositório no GitHub</Repo>. Não há outras fontes oficiais. Não confie em cópia de fórum, descrição de vídeo ou site de compartilhamento de arquivos.
+
+## Verificar um download
+
+Quando existir um release, confira o arquivo antes de executar. Troque o nome pelo do arquivo que você baixou.
+
+Calcule o hash SHA-256 e compare com o da página do release:
+
+```powershell
+Get-FileHash .\draftsage-VERSAO-setup.exe -Algorithm SHA256
+```
+
+```bat
+certutil -hashfile draftsage-VERSAO-setup.exe SHA256
+```
+
+Confira a atestação de build, se o release tiver uma:
+
+```powershell
+gh attestation verify draftsage-VERSAO-setup.exe --repo sujirodev/draftsage
+```
+
+Leia o assinante, se o arquivo for assinado. Um arquivo sem assinatura retorna vazio:
+
+```powershell
+(Get-AuthenticodeSignature .\draftsage-VERSAO-setup.exe).SignerCertificate.Subject
+```
+
+## SmartScreen e antivírus
+
+Hoje os binários não são assinados. O SmartScreen do Windows vai avisar que o editor é desconhecido.
+
+- Aviso de reputação baixa não é detecção de malware. Significa que o arquivo é novo e poucas pessoas o executaram.
+- Programas que injetam uma DLL costumam receber de 1 a 3 detecções heurísticas, em geral chamadas HackTool ou PUP. O DraftSage tem um injetor, então isso pode acontecer. Esta página não promete que o seu antivírus ficará quieto.
+- Se achar que uma detecção é falso positivo, envie o arquivo em `microsoft.com/wdsi/filesubmission`. Não desligue o antivírus para executar.
+
+O código-fonte é público. Você pode ler e gerar os arquivos você mesmo.
+
+## Desinstalar e voltar ao Pengu
+
+Desinstale em Configurações, Aplicativos, draftsage, ou execute `"C:\Program Files\draftsage\unins000.exe"`. Acrescente `/PURGEDATA` para apagar também os seus dados. O desinstalador:
+
+- para o daemon;
+- devolve a entrada do registro ao Pengu Loader, se o instalador guardou uma, ou apaga só a própria entrada;
+- remove as pastas do programa, a entrada de inicialização e o painel na pasta do Pengu;
+- pergunta se deve apagar `%LOCALAPPDATA%\draftsage` e a chave da Anthropic.
+
+Para voltar ao Pengu sem desinstalar, execute `scripts/injector-deactivate.ps1`, do repositório, num PowerShell 7 elevado. Detalhes em [Instalação](../installation/).
+
+## Veja também
+
+- [Code signing policy](../code-signing-policy/)
+- [Privacidade](../privacy/)
+- [Licenças](../licenses/)

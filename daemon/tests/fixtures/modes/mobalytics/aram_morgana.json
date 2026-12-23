@@ -1,0 +1,84 @@
+{
+ "data": {
+  "lol": {
+   "champion": {
+    "activeFilters": {
+     "patch": "16.24",
+     "rank": "All",
+     "role": "MID",
+     "slug": "morgana"
+    },
+    "build": {
+     "type": "MOST_POPULAR",
+     "spells": [
+      4,
+      32
+     ],
+     "perks": {
+      "IDs": [
+       8128,
+       8126,
+       8140,
+       8106,
+       8226,
+       8210,
+       5008,
+       5008,
+       5001
+      ]
+     },
+     "items": [
+      {
+       "type": "Starter",
+       "items": [
+        3802,
+        2031
+       ]
+      },
+      {
+       "type": "Early",
+       "items": null
+      },
+      {
+       "type": "Core",
+       "items": [
+        2503,
+        3020,
+        6653
+       ]
+      },
+      {
+       "type": "FullBuild",
+       "items": [
+        3157,
+        3116,
+        3089
+       ]
+      },
+      {
+       "type": "Situational",
+       "items": [
+        4645,
+        3165,
+        8010,
+        3135,
+        3003,
+        6655
+       ]
+      },
+      {
+       "type": "FirstCore",
+       "items": [
+        2503
+       ]
+      }
+     ],
+     "stats": {
+      "matchCount": 20577,
+      "wins": 10402
+     }
+    }
+   }
+  }
+ }
+}

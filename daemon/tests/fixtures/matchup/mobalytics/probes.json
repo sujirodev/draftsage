@@ -1,0 +1,64 @@
+{
+ "_source": {
+  "date": "2026-12-22",
+  "note": "respostas reais de validacao do schema (introspeccao desativada)"
+ },
+ "introspection": {
+  "status": 200,
+  "body": {
+   "errors": [
+    {
+     "message": "introspection disabled",
+     "path": [
+      "__type"
+     ]
+    }
+   ],
+   "data": {
+    "__type": null
+   }
+  }
+ },
+ "LolChampionFiltersInput.vsChampion": {
+  "status": 422,
+  "message": "Field \"vsChampion\" is not defined by type \"LolChampionFiltersInput\"."
+ },
+ "LolChampion.counters": {
+  "status": 422,
+  "message": "Cannot query field \"counters\" on type \"LolChampion\". Did you mean \"counter\" or \"runes\"?"
+ },
+ "LolChampionCounter.matchups": {
+  "status": 422,
+  "message": "Cannot query field \"matchups\" on type \"LolChampionCounter\". Did you mean \"matchupSlug\" or \"matchupRole\"?"
+ },
+ "counter(filters:{vsChampionSlug:\"mordekaiser\"}) { matchupSlug matchupRole }": {
+  "status": 200,
+  "body": {
+   "data": {
+    "lol": {
+     "champion": {
+      "counter": {
+       "matchupSlug": "mordekaiser",
+       "matchupRole": "TOP"
+      }
+     }
+    }
+   }
+  }
+ },
+ "counter { matchupSlug matchupRole }": {
+  "status": 200,
+  "body": {
+   "data": {
+    "lol": {
+     "champion": {
+      "counter": {
+       "matchupSlug": "riven",
+       "matchupRole": "TOP"
+      }
+     }
+    }
+   }
+  }
+ }
+}

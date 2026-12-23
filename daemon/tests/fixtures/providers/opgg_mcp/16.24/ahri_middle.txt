@@ -1,0 +1,9 @@
+class LolGetChampionAnalysis: champion,position,data
+class Data: summary,core_items,boots,starter_items,fourth_items,summoner_spells,runes,skills
+class Summary: average_stats
+class AverageStats: play,win_rate,pick_rate
+class CoreItems: ids,play,win
+class Runes: primary_page_id,primary_rune_ids,secondary_page_id,secondary_rune_ids,stat_mod_ids,play,win
+class Skills: order,play,win
+
+LolGetChampionAnalysis("AHRI","MID",Data(Summary(AverageStats(242659,0.51,0.11)),CoreItems([3118,4645,3157],7378,3851),CoreItems([3020],65114,33738),CoreItems([1056,2003,2003],2051,1012),[CoreItems([3089],18020,10428),CoreItems([3157],13618,8130),CoreItems([3041],4558,3668)],CoreItems([4,14],2038,1057),Runes(8100,[8112,8139,8140,8106],8200,[8210,8226],[5005,5008,5001],64371,32652),Skills(["W","Q","E","Q","Q","R","Q","W","Q","W","R","W","W","E","E"],1516,877)))

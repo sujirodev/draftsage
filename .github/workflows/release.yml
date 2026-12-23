@@ -1,0 +1,409 @@
+# Copyright (C) 2026 Matheus Alves
+# SPDX-License-Identifier: GPL-3.0-only
+#
+# Release do draftsage. Tudo em runners hospedados pelo GitHub (exigencia da origin
+# verification da SignPath). Gatilhos: tag vX.Y.Z (release de verdade, sai como RASCUNHO para o
+# mantenedor conferir e publicar) e workflow_dispatch (dry-run: faz tudo, menos atestar e criar
+# o Release).
+#
+# Fluxo: verificar -> build -> assinar-binarios -> instalador -> assinar-setup -> publicar.
+# A assinatura e em duas etapas, porque o setup contem os executaveis: primeiro os 4 binarios
+# proprios (configuracao draftsage-binaries), o instalador e compilado com eles, e depois o
+# proprio setup (configuracao draftsage-setup). Os dois jobs de assinatura usam o environment
+# "release" (revisor obrigatorio) e so rodam se a variavel SIGNPATH_PROJECT_SLUG existir. Sem
+# ela, o workflow segue com os arquivos nao assinados e o Release sai como prerelease.
+#
+# Variaveis do repositorio: SIGNPATH_ORGANIZATION_ID, SIGNPATH_PROJECT_SLUG.
+# Segredo (de preferencia no environment "release"): SIGNPATH_API_TOKEN.
+name: release
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verificar:
+    name: Verificar versao
+    runs-on: windows-2025
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Conferir versao unica (e a tag, se for tag)
+        id: version
+        run: ./scripts/check-version.ps1
+
+  build:
+    name: Build
+    needs: verificar
+    runs-on: windows-2025
+    outputs:
+      binarios-id: ${{ steps.up-binarios.outputs.artifact-id }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Daemon (Python via uv). Sem cache: o artefato de release nao herda cache de outras execucoes.
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          working-directory: daemon
+          enable-cache: false
+
+      - name: Daemon - dependencias
+        working-directory: daemon
+        run: uv sync --frozen
+
+      - name: Daemon - PyInstaller
+        working-directory: daemon
+        run: |
+          uv run --frozen --no-sync pyinstaller --noconfirm draftsage.spec
+          if ($LASTEXITCODE) { throw "PyInstaller falhou ($LASTEXITCODE)" }
+
+      # Painel (Node)
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26'
+          package-manager-cache: false
+
+      - name: Painel - build
+        working-directory: painel
+        run: |
+          npm ci
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          npm run build
+
+      # Injetor (MSVC + CMake + Ninja; vcvars64 localizado pelo vswhere). Roda o ctest junto.
+      - name: Injetor - build e ctest
+        run: ./scripts/build-injector.ps1 -Config Release
+
+      - name: Injetor - conferir VERSIONINFO
+        env:
+          VERSION: ${{ needs.verificar.outputs.version }}
+        run: |
+          $v = $env:VERSION
+          foreach ($name in 'draftsage-boot.dll', 'draftsage-core.dll') {
+            $info = (Get-Item "injector/build/windows-x64-release/$name").VersionInfo
+            "{0}: ProductName={1} ProductVersion={2} FileVersion={3} LegalCopyright={4}" -f `
+              $name, $info.ProductName, $info.ProductVersion, $info.FileVersion, $info.LegalCopyright
+            if ($info.ProductName -ne 'draftsage' -or $info.ProductVersion -ne $v -or $info.FileVersion -ne $v) {
+              throw "VERSIONINFO incoerente em $name"
+            }
+          }
+
+      # Artefato 1: so os 4 executaveis proprios, na raiz da entrada da configuracao draftsage-binaries.
+      - name: Separar os executaveis proprios
+        run: |
+          New-Item -ItemType Directory -Force sign-bin/injector, sign-bin/daemon | Out-Null
+          Copy-Item injector/build/windows-x64-release/draftsage-boot.dll, injector/build/windows-x64-release/draftsage-core.dll sign-bin/injector/
+          Copy-Item daemon/dist/draftsage/draftsage.exe, daemon/dist/draftsage/draftsage-cli.exe sign-bin/daemon/
+          Get-ChildItem sign-bin -Recurse -File | ForEach-Object { $_.FullName.Substring((Resolve-Path sign-bin).Path.Length + 1) }
+
+      - name: Upload dos executaveis proprios
+        id: up-binarios
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: binarios-brutos
+          path: sign-bin/
+          retention-days: 7
+          if-no-files-found: error
+
+      # Artefato 2: tudo que o instalador e o zip portatil precisam (os 4 executaveis serao
+      # trocados pelos assinados, se houver assinatura).
+      - name: Montar o build completo
+        run: |
+          New-Item -ItemType Directory -Force stage/injector, stage/panel | Out-Null
+          Copy-Item daemon/dist/draftsage stage/daemon -Recurse
+          Copy-Item injector/build/windows-x64-release/draftsage-boot.dll, injector/build/windows-x64-release/draftsage-core.dll stage/injector/
+          Copy-Item painel/dist/index.js, painel/dist/manifest.json stage/panel/
+
+      - name: Upload do build completo
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: build-completo
+          path: stage/
+          retention-days: 7
+          if-no-files-found: error
+
+  assinar-binarios:
+    name: Assinar executaveis
+    needs: [verificar, build]
+    if: vars.SIGNPATH_PROJECT_SLUG != ''
+    runs-on: windows-2025
+    environment: release
+    permissions:
+      contents: read # minimo exigido pela action da SignPath
+      actions: read # a action da SignPath le o artefato do build pela API do Actions
+    steps:
+      - name: Conferir segredo
+        shell: pwsh
+        env:
+          SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+        run: |
+          if (-not $env:SIGNPATH_API_TOKEN) { throw "SIGNPATH_PROJECT_SLUG existe, mas falta o segredo SIGNPATH_API_TOKEN" }
+
+      - name: Enviar signing request (executaveis proprios)
+        uses: signpath/github-action-submit-signing-request@f6fab66967157cd0cb21458b70a4dcf0d0c273eb # v3.3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: release-signing
+          artifact-configuration-slug: draftsage-binaries
+          github-artifact-id: ${{ needs.build.outputs.binarios-id }}
+          wait-for-completion: true
+          output-artifact-directory: signed-bin
+          parameters: |
+            version: "${{ needs.verificar.outputs.version }}"
+
+      - name: Upload dos executaveis assinados
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: binarios-assinados
+          path: signed-bin/
+          retention-days: 7
+          if-no-files-found: error
+
+  instalador:
+    name: Instalador
+    needs: [verificar, build, assinar-binarios]
+    # Roda com ou sem assinatura, mas nunca depois de falha ou cancelamento.
+    if: >-
+      !cancelled() && needs.build.result == 'success' &&
+      contains(fromJSON('["success","skipped"]'), needs.assinar-binarios.result)
+    runs-on: windows-2025
+    outputs:
+      setup-id: ${{ steps.up-setup.outputs.artifact-id }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: build-completo
+          path: stage
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: needs.assinar-binarios.result == 'success'
+        with:
+          name: binarios-assinados
+          path: signed-bin
+
+      - name: Trocar os executaveis proprios pelos assinados
+        if: needs.assinar-binarios.result == 'success'
+        run: |
+          Copy-Item signed-bin/injector/* stage/injector/ -Force
+          Copy-Item signed-bin/daemon/* stage/daemon/ -Force
+          foreach ($f in 'stage/injector/draftsage-boot.dll', 'stage/injector/draftsage-core.dll', 'stage/daemon/draftsage.exe', 'stage/daemon/draftsage-cli.exe') {
+            $sig = Get-AuthenticodeSignature $f
+            "{0}: {1} {2}" -f $f, $sig.Status, $sig.SignerCertificate.Subject
+            if ($sig.Status -ne 'Valid') { throw "Assinatura invalida em ${f}: $($sig.Status)" }
+          }
+
+      # build-installer.ps1 (-SkipDaemon) le o daemon, o injetor e o painel nos caminhos de build.
+      - name: Colocar o build nos caminhos que o script espera
+        run: |
+          New-Item -ItemType Directory -Force daemon/dist, injector/build/windows-x64-release, painel/dist | Out-Null
+          Copy-Item stage/daemon daemon/dist/draftsage -Recurse
+          Copy-Item stage/injector/* injector/build/windows-x64-release/
+          Copy-Item stage/panel/* painel/dist/
+
+      # O runner traz o Inno Setup 6.7.1; o setup.iss exige o 7.1.1.
+      - name: Instalar Inno Setup 7.1.1 (hash e assinatura conferidos)
+        run: |
+          $url = 'https://github.com/jrsoftware/issrc/releases/download/is-7_1_1/innosetup-7.1.1-x64.exe'
+          $exe = Join-Path $env:RUNNER_TEMP 'innosetup-7.1.1-x64.exe'
+          Invoke-WebRequest $url -OutFile $exe
+          $hash = (Get-FileHash $exe -Algorithm SHA256).Hash
+          if ($hash -ne '8A5A6711C3766A6E5FB74F280BA0E3551E719CE94538D901FDBD1F8F9920B3F0') {
+            throw "SHA-256 inesperado do Inno Setup: $hash"
+          }
+          $sig = Get-AuthenticodeSignature $exe
+          if ($sig.Status -ne 'Valid' -or $sig.SignerCertificate.Subject -notmatch 'Pyrsys B\.V\.') {
+            throw "Assinatura do Inno Setup invalida: $($sig.Status) $($sig.SignerCertificate.Subject)"
+          }
+          $dir = Join-Path $env:RUNNER_TEMP 'inno'
+          Start-Process $exe -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/CURRENTUSER', "/DIR=`"$dir`"" -Wait
+          "ISCC=$dir\ISCC.exe" >> $env:GITHUB_ENV
+
+      - name: Compilar o setup
+        run: ./scripts/build-installer.ps1 -SkipDaemon -Iscc $env:ISCC
+
+      - name: Montar o setup para assinar e o zip portatil
+        env:
+          VERSION: ${{ needs.verificar.outputs.version }}
+        run: |
+          New-Item -ItemType Directory -Force sign-setup/installer, portatil | Out-Null
+          Copy-Item "build/installer/draftsage-$($env:VERSION)-setup.exe" sign-setup/installer/
+
+          $p = "build/portable/draftsage-$($env:VERSION)"
+          New-Item -ItemType Directory -Force $p | Out-Null
+          Copy-Item stage/daemon, stage/injector, stage/panel $p -Recurse
+          Copy-Item daemon/config.default.toml, LICENSE, THIRD_PARTY_NOTICES.md, PRIVACY.md, CODE_SIGNING_POLICY.md, README.md $p
+          Copy-Item injector/THIRD_PARTY_NOTICES.md "$p/THIRD_PARTY_NOTICES-injetor.md"
+          Compress-Archive -Path $p -DestinationPath "portatil/draftsage-$($env:VERSION)-portable.zip"
+          Get-ChildItem sign-setup, portatil -Recurse -File | Select-Object FullName, Length
+
+      - name: Upload do setup (para assinar)
+        id: up-setup
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: setup-bruto
+          path: sign-setup/
+          retention-days: 7
+          if-no-files-found: error
+
+      - name: Upload do zip portatil
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: portatil
+          path: portatil/
+          retention-days: 7
+          if-no-files-found: error
+
+  assinar-setup:
+    name: Assinar setup
+    needs: [verificar, instalador]
+    if: vars.SIGNPATH_PROJECT_SLUG != ''
+    runs-on: windows-2025
+    environment: release
+    permissions:
+      contents: read # minimo exigido pela action da SignPath
+      actions: read # a action da SignPath le o artefato do build pela API do Actions
+    steps:
+      - name: Conferir segredo
+        shell: pwsh
+        env:
+          SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+        run: |
+          if (-not $env:SIGNPATH_API_TOKEN) { throw "SIGNPATH_PROJECT_SLUG existe, mas falta o segredo SIGNPATH_API_TOKEN" }
+
+      - name: Enviar signing request (setup)
+        uses: signpath/github-action-submit-signing-request@f6fab66967157cd0cb21458b70a4dcf0d0c273eb # v3.3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: release-signing
+          artifact-configuration-slug: draftsage-setup
+          github-artifact-id: ${{ needs.instalador.outputs.setup-id }}
+          wait-for-completion: true
+          output-artifact-directory: signed-setup
+          parameters: |
+            version: "${{ needs.verificar.outputs.version }}"
+
+      - name: Upload do setup assinado
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: setup-assinado
+          path: signed-setup/
+          retention-days: 7
+          if-no-files-found: error
+
+  publicar:
+    name: Publicar
+    needs: [verificar, instalador, assinar-setup]
+    if: >-
+      !cancelled() && needs.instalador.result == 'success' &&
+      contains(fromJSON('["success","skipped"]'), needs.assinar-setup.result)
+    runs-on: windows-2025
+    permissions:
+      contents: write # gh release create
+      id-token: write # certificado Sigstore da atestacao
+      attestations: write # grava a atestacao
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      VERSION: ${{ needs.verificar.outputs.version }}
+      ASSINADO: ${{ needs.assinar-setup.result == 'success' }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: portatil
+          path: baixado/portatil
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: needs.assinar-setup.result == 'success'
+        with:
+          name: setup-assinado
+          path: baixado/setup
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: needs.assinar-setup.result != 'success'
+        with:
+          name: setup-bruto
+          path: baixado/setup
+
+      - name: Montar release/ e SHA256SUMS
+        run: |
+          New-Item -ItemType Directory -Force release | Out-Null
+          Copy-Item "baixado/setup/installer/draftsage-$($env:VERSION)-setup.exe" release/
+          Copy-Item "baixado/portatil/draftsage-$($env:VERSION)-portable.zip" release/
+          Get-ChildItem release -File | Where-Object Name -ne SHA256SUMS | ForEach-Object { "{0}  {1}" -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name } | Set-Content release/SHA256SUMS -Encoding ascii
+          Get-Content release/SHA256SUMS
+
+      - name: Conferir assinatura do setup
+        if: needs.assinar-setup.result == 'success'
+        run: |
+          $sig = Get-AuthenticodeSignature "release/draftsage-$($env:VERSION)-setup.exe"
+          "{0} {1}" -f $sig.Status, $sig.SignerCertificate.Subject
+          if ($sig.Status -ne 'Valid') { throw "Assinatura invalida no setup: $($sig.Status)" }
+
+      # Dry-run (workflow_dispatch) para aqui: sem atestacao e sem Release.
+      - name: Atestar os arquivos
+        if: github.ref_type == 'tag'
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: release/*
+
+      - name: Criar o Release (rascunho)
+        if: github.ref_type == 'tag'
+        run: |
+          $notas = @(
+            "draftsage $($env:VERSION). Rascunho: confira os arquivos e publique.",
+            '',
+            ('Confira o download com SHA256SUMS ou com `gh attestation verify <arquivo> --repo ' + $env:GH_REPO + '`.')
+          )
+          $extra = @('--draft')
+          if ($env:ASSINADO -ne 'true') {
+            $notas += ''
+            $notas += 'ATENCAO: binarios nao assinados. Este release foi gerado sem assinatura de codigo (SignPath); o Windows SmartScreen pode avisar.'
+            $extra += '--prerelease'
+          }
+          $notas | Set-Content notas.md -Encoding utf8
+          $arquivos = Get-ChildItem release -File | ForEach-Object { $_.FullName }
+          gh release create $env:GITHUB_REF_NAME --verify-tag --title "draftsage $($env:VERSION)" --notes-file notas.md @extra @arquivos
+          if ($LASTEXITCODE) { throw "gh release create falhou ($LASTEXITCODE)" }
+
+      - name: Upload (dry-run)
+        if: github.ref_type != 'tag'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-dry-run
+          path: release/
+          retention-days: 7
+          if-no-files-found: error

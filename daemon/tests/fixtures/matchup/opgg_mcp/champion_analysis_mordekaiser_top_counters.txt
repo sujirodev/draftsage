@@ -1,0 +1,10 @@
+# tool lol_get_champion_analysis, args: game_mode=ranked champion=MORDEKAISER position=top, desired_output_fields=[champion, data.summary.positions[].name, data.summary.positions[].stats.{play,role_rate,win_rate,pick_rate}, data.strong_counters[].{champion_name,my_win_rate,play,win}, data.weak_counters[].{champion_name,my_win_rate,play,win}] - 2026-12-22
+class LolGetChampionAnalysis: champion,data
+class Data: summary,strong_counters,weak_counters
+class Summary: positions
+class Position: name,stats
+class Stats: play,win_rate,pick_rate,role_rate
+class StrongCounter: champion_name,play,win,my_win_rate
+
+LolGetChampionAnalysis("MORDEKAISER",Data(Summary([Position("TOP",Stats(108495,0.5,0.05,0.91))]),[StrongCounter("Wukong",188,115,0.61),StrongCounter("Rumble",416,236,0.57),StrongCounter("Malphite",2175,1177,0.54)],[StrongCounter("Anivia",148,54,0.36),StrongCounter("Zed",256,96,0.38),StrongCounter("Heimerdinger",313,130,0.42)]))
+OP.GG page: https://op.gg/lol/champions/mordekaiser/build/top?utm_source=opgg_mcp&utm_medium=mcp&utm_campaign=7aa574e66504

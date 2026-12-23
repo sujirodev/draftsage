@@ -1,0 +1,38 @@
+{
+ "yasuo_top_vs_mordekaiser_top.json": {
+  "url": "https://a3.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&tier=emerald_plus&queue=ranked&c=yasuo&lane=top&vs=mordekaiser&vslane=top",
+  "nota": "reduzido: sem sidebar/item/earlyItem/skill6/skill10/skillEarly; listas truncadas"
+ },
+ "yasuo_middle_vs_mordekaiser_middle.json": {
+  "url": "https://a3.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&tier=emerald_plus&queue=ranked&c=yasuo&lane=middle&vs=mordekaiser&vslane=middle",
+  "nota": "reduzido: sem sidebar/item/earlyItem/skill6/skill10/skillEarly; listas truncadas"
+ },
+ "yasuo_all_vs_mordekaiser_all.json": {
+  "url": "https://a3.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&tier=emerald_plus&queue=ranked&c=yasuo&lane=all&vs=mordekaiser&vslane=all",
+  "nota": "reduzido: sem sidebar/item/earlyItem/skill6/skill10/skillEarly; listas truncadas"
+ },
+ "jinx_bottom_vs_caitlyn_bottom.json": {
+  "url": "https://a3.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&tier=emerald_plus&queue=ranked&c=jinx&lane=bottom&vs=caitlyn&vslane=bottom",
+  "nota": "reduzido: sem sidebar/item/earlyItem/skill6/skill10/skillEarly; listas truncadas"
+ },
+ "thresh_support_vs_nautilus_support.json": {
+  "url": "https://a3.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&tier=emerald_plus&queue=ranked&c=thresh&lane=support&vs=nautilus&vslane=support",
+  "nota": "reduzido: sem sidebar/item/earlyItem/skill6/skill10/skillEarly; listas truncadas"
+ },
+ "sem_dados_status404.json": {
+  "url": "https://a3.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&tier=emerald_plus&queue=ranked&c=yasuo&lane=support&vs=mordekaiser&vslane=support",
+  "nota": "HTTP 200 com corpo {\"status\":404}; mesmo corpo em a1.lolalytics.com para qualquer vs"
+ },
+ "invalid_end_point.txt": {
+  "url": "https://a1.lolalytics.com/mega/?ep=counters&v=1&patch=16.24&c=yasuo&lane=middle&tier=emerald_plus&queue=ranked&region=all",
+  "nota": "ep inexistente: HTTP 200, print_r do PHP + \"invalid end point\"; igual em a3"
+ },
+ "counters_html_yasuo_top_reduced.json": {
+  "url": "https://lolalytics.com/lol/yasuo/counters/?lane=top",
+  "nota": "extraido do <script type=\"qwik/json\"> (objs com refs base36 resolvidas); objeto com chaves stats/counters/cache/response; 88 adversarios no original"
+ },
+ "thresh_top_vs_yasuo_top_sem_summary.json": {
+  "url": "https://a3.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&tier=emerald_plus&queue=ranked&c=thresh&lane=top&vs=yasuo&vslane=top",
+  "nota": "capturado em 2026-12-22 (AJ-11): confronto raro (n=8) vem sem summary; reduzido: sem sidebar/item/earlyItem/skill6/skill10/skillEarly"
+ }
+}

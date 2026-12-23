@@ -1,0 +1,8 @@
+---
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+const { entry } = Astro.locals.starlightRoute;
+// Paginas "splash" (landing) trazem o proprio h1 no conteudo.
+const own = entry.data.template === 'splash';
+---
+
+{!own && <Default {...Astro.props}><slot /></Default>}

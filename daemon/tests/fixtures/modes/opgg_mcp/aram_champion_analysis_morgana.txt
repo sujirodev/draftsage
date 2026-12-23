@@ -1,0 +1,9 @@
+class LolGetChampionAnalysis: champion,position,data
+class Data: summary,core_items,boots,starter_items,summoner_spells,runes,counters_meta
+class Summary: average_stats
+class AverageStats: play,win_rate,pick_rate
+class CoreItems: ids,play,win
+class Runes: primary_page_id,primary_rune_ids,secondary_page_id,secondary_rune_ids,stat_mod_ids,play,win
+class CountersMeta: message
+
+LolGetChampionAnalysis("MORGANA","NONE",Data(Summary(AverageStats(100945,0.51,0.13)),CoreItems([2503,6653,3157],48,21),CoreItems([3020],34041,17096),CoreItems([2031,3802],258,148),CoreItems([4,32],515,244),Runes(8100,[8128,8126,8140,8106],8200,[8210,8226],[5008,5008,5001],16302,8075),CountersMeta("Insufficient matchup sample. See data.summary.positions[].counters[] for raw matchup data (smaller sample).")))

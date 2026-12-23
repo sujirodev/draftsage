@@ -1,0 +1,34 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { riotNotice, siteConfig, withBase } from '../site.config';
+
+const { lang } = Astro.locals.starlightRoute;
+const pt = lang === 'pt-BR';
+const notice = riotNotice['pt-BR'];
+const links = {
+  privacy: { href: withBase(`${pt ? 'pt-br/' : ''}privacy/`), label: pt ? 'Privacidade' : 'Privacy' },
+  signing: {
+    href: withBase(`${pt ? 'pt-br/' : ''}code-signing-policy/`),
+    label: 'Code signing policy',
+  },
+};
+---
+
+<Default {...Astro.props}><slot /></Default>
+<div class="ds-footer">
+  <ul>
+    <li><a href={links.privacy.href}>{links.privacy.label}</a></li>
+    <li><a href={links.signing.href}>{links.signing.label}</a></li>
+    <li><a href={siteConfig.repoUrl}>GitHub</a></li>
+  </ul>
+  {
+    siteConfig.signpath.approved && (
+      <p>
+        Free code signing provided by <a href="https://about.signpath.io">SignPath.io</a>, certificate by{' '}
+        <a href="https://signpath.org">SignPath Foundation</a>
+      </p>
+    )
+  }
+  {pt && <p lang="pt-BR">{notice}</p>}
+  <p lang="en">{riotNotice.en}</p>
+</div>

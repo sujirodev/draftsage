@@ -1,0 +1,252 @@
+[
+ {
+  "cid": 887,
+  "rank": 1,
+  "tier": 1,
+  "wr": 61.54,
+  "avgWrDelta": 6.14,
+  "pr": 2.64,
+  "games": 1846,
+  "br": 0
+ },
+ {
+  "cid": 904,
+  "rank": 2,
+  "tier": 1,
+  "wr": 60.98,
+  "avgWrDelta": 6.74,
+  "pr": 3.75,
+  "games": 2619,
+  "br": 0
+ },
+ {
+  "cid": 39,
+  "rank": 3,
+  "tier": 1,
+  "wr": 59,
+  "avgWrDelta": 3.7,
+  "pr": 4.86,
+  "games": 3393,
+  "br": 0
+ },
+ {
+  "cid": 421,
+  "rank": 4,
+  "tier": 1,
+  "wr": 58.68,
+  "avgWrDelta": 3.76,
+  "pr": 1.15,
+  "games": 806,
+  "br": 0
+ },
+ {
+  "cid": 2,
+  "rank": 5,
+  "tier": 1,
+  "wr": 58.3,
+  "avgWrDelta": 5.47,
+  "pr": 2.82,
+  "games": 1971,
+  "br": 0
+ },
+ {
+  "cid": 82,
+  "rank": 6,
+  "tier": 2,
+  "wr": 57.92,
+  "avgWrDelta": 5.13,
+  "pr": 5.56,
+  "games": 3885,
+  "br": 0
+ },
+ {
+  "cid": 498,
+  "rank": 7,
+  "tier": 2,
+  "wr": 57.59,
+  "avgWrDelta": 4.61,
+  "pr": 9.48,
+  "games": 6623,
+  "br": 0
+ },
+ {
+  "cid": 112,
+  "rank": 8,
+  "tier": 2,
+  "wr": 57.44,
+  "avgWrDelta": 2.94,
+  "pr": 8.72,
+  "games": 6088,
+  "br": 0
+ },
+ {
+  "cid": 23,
+  "rank": 9,
+  "tier": 2,
+  "wr": 57.44,
+  "avgWrDelta": 3.45,
+  "pr": 3.49,
+  "games": 2434,
+  "br": 0
+ },
+ {
+  "cid": 157,
+  "rank": 10,
+  "tier": 2,
+  "wr": 56.97,
+  "avgWrDelta": 4.38,
+  "pr": 9.42,
+  "games": 6581,
+  "br": 0
+ },
+ {
+  "cid": 203,
+  "rank": 11,
+  "tier": 2,
+  "wr": 56.93,
+  "avgWrDelta": 2.81,
+  "pr": 5.54,
+  "games": 3866,
+  "br": 0
+ },
+ {
+  "cid": 114,
+  "rank": 12,
+  "tier": 2,
+  "wr": 56.75,
+  "avgWrDelta": 7.85,
+  "pr": 2.2,
+  "games": 1540,
+  "br": 0
+ },
+ {
+  "cid": 5,
+  "rank": 13,
+  "tier": 3,
+  "wr": 56.46,
+  "avgWrDelta": 2.66,
+  "pr": 3.28,
+  "games": 2292,
+  "br": 0
+ },
+ {
+  "cid": 200,
+  "rank": 14,
+  "tier": 3,
+  "wr": 56.33,
+  "avgWrDelta": 2.56,
+  "pr": 1.75,
+  "games": 1225,
+  "br": 0
+ },
+ {
+  "cid": 777,
+  "rank": 15,
+  "tier": 3,
+  "wr": 56.27,
+  "avgWrDelta": 4.41,
+  "pr": 9.92,
+  "games": 6929,
+  "br": 0
+ },
+ {
+  "cid": 10,
+  "rank": 16,
+  "tier": 3,
+  "wr": 55.62,
+  "avgWrDelta": 5.07,
+  "pr": 5.85,
+  "games": 4085,
+  "br": 0
+ },
+ {
+  "cid": 24,
+  "rank": 17,
+  "tier": 3,
+  "wr": 55.55,
+  "avgWrDelta": 2.89,
+  "pr": 5.41,
+  "games": 3777,
+  "br": 0
+ },
+ {
+  "cid": 221,
+  "rank": 18,
+  "tier": 3,
+  "wr": 55.52,
+  "avgWrDelta": 5.75,
+  "pr": 6.1,
+  "games": 4258,
+  "br": 0
+ },
+ {
+  "cid": 11,
+  "rank": 19,
+  "tier": 3,
+  "wr": 55.47,
+  "avgWrDelta": 3.21,
+  "pr": 5.8,
+  "games": 4053,
+  "br": 0
+ },
+ {
+  "cid": 37,
+  "rank": 20,
+  "tier": 4,
+  "wr": 55.41,
+  "avgWrDelta": 0.47,
+  "pr": 4.23,
+  "games": 2956,
+  "br": 0
+ },
+ {
+  "cid": 222,
+  "rank": 21,
+  "tier": 4,
+  "wr": 55.31,
+  "avgWrDelta": 3.66,
+  "pr": 13.08,
+  "games": 9136,
+  "br": 0
+ },
+ {
+  "cid": 223,
+  "rank": 22,
+  "tier": 4,
+  "wr": 55.28,
+  "avgWrDelta": 3.13,
+  "pr": 4.52,
+  "games": 3155,
+  "br": 0
+ },
+ {
+  "cid": 14,
+  "rank": 23,
+  "tier": 4,
+  "wr": 55.08,
+  "avgWrDelta": 1.94,
+  "pr": 4.49,
+  "games": 3137,
+  "br": 0
+ },
+ {
+  "cid": 360,
+  "rank": 24,
+  "tier": 4,
+  "wr": 55.05,
+  "avgWrDelta": 3.98,
+  "pr": 7.52,
+  "games": 5250,
+  "br": 0
+ },
+ {
+  "cid": 13,
+  "rank": 25,
+  "tier": 4,
+  "wr": 55.03,
+  "avgWrDelta": 3.79,
+  "pr": 5.24,
+  "games": 3658,
+  "br": 0
+ }
+]

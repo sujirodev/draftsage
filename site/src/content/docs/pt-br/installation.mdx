@@ -1,0 +1,115 @@
+---
+title: Instalação
+description: O que existe hoje para instalar o DraftSage, a alteração do registro feita pelo injetor e como desligar.
+---
+
+import Repo from '../../../components/Repo.astro';
+
+Não há release público. Hoje você gera o instalador a partir do código-fonte ou roda o daemon a partir do código-fonte. As duas formas são para quem se sente à vontade com o terminal.
+
+O mantenedor testou no Windows 11 x64, com o client do League 16.24.848.5056 (CEF 108). Outras versões do Windows e do client não foram verificadas.
+
+## Instalador gerado a partir do código-fonte
+
+Você precisa de Windows 11, Inno Setup 7.1.1, `uv` e Node.js com npm, com os builds do injetor e do painel feitos. Na raiz do repositório, no PowerShell 7:
+
+```powershell
+pwsh scripts/build-installer.ps1
+```
+
+Ele roda o PyInstaller, monta o payload e executa o compilador do Inno Setup. A saída é `build\installer\draftsage-<versão>-setup.exe`. O setup pede administrador e instala para todos os usuários.
+
+O setup:
+
+1. Mostra o aviso de riscos e de mudanças no sistema. O aceite é obrigatório. Também mostra a política de privacidade.
+2. Pergunta como mostrar o painel no client: ativar o injetor (padrão), usar o Pengu Loader ou não mexer agora.
+3. Oferece desligar as consultas a serviços de terceiros e iniciar com o Windows.
+4. Instala em `C:\Program Files\draftsage\` e a DLL de boot em `C:\ProgramData\draftsage\`.
+5. Inicia o `draftsage.exe` sem privilégios de administrador. Ele fica na bandeja.
+
+Instalação silenciosa, com as tarefas `injector`, `pengu` ou `nomode`, mais `sources` e `autostart`:
+
+```powershell
+draftsage-0.1.0-setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /TASKS="injector,sources,autostart"
+```
+
+O setup nunca fecha o client do League. Uma DLL em uso por um client aberto é movida para `C:\Windows\Temp` e apagada no próximo reinício.
+
+## Alteração no registro (IFEO)
+
+Se você escolher "ativar o injetor", o setup grava um valor `Debugger` para o `LeagueClientUx.exe` em:
+
+```text
+HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\LeagueClientUx.exe
+```
+
+O valor é `rundll32 "C:\ProgramData\draftsage\draftsage-boot.dll", #6000`. Com isso o Windows abre a interface do client pelo boot do DraftSage, que carrega o painel.
+
+Se outro programa já tiver esse valor, como o Pengu Loader, o valor antigo é guardado em `HKLM\SOFTWARE\draftsage\IfeoBackup` e volta quando você desinstala. Só existe um `Debugger` por executável, então o injetor e o Pengu não podem estar ativos ao mesmo tempo.
+
+A inicialização com o Windows usa `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, valor `draftsage`.
+
+## Rodar o daemon a partir do código-fonte
+
+Você precisa do `uv` (ele instala o Python 3.13) e, para o painel, do Node.js.
+
+```powershell
+cd daemon
+uv sync
+uv run draftsage run
+uv run draftsage print-token
+```
+
+Para mostrar o painel com o Pengu Loader 1.1.6:
+
+```powershell
+cd painel
+npm ci
+npm run build
+npm run install-dev
+```
+
+Coloque o daemon em modo `pengu` (`uv run draftsage config set system.mode pengu`) para ele copiar o `bridge.json` para a pasta do plugin. Reinicie a interface do client.
+
+## Injetor sem o setup (desenvolvimento)
+
+Use um PowerShell 7 elevado. Com o DraftSage instalado, pare antes o daemon instalado com `draftsage-cli.exe stop`.
+
+```powershell
+pwsh scripts/build-injector.ps1
+cd painel; npm run build; cd ..
+pwsh scripts/injector-activate.ps1
+```
+
+O `injector-activate.ps1` faz o seguinte:
+
+1. Salva o valor atual de `Debugger`, por exemplo o do Pengu, em `injector\backup-ifeo-pengu.txt`.
+2. Copia o boot, o core e o painel para as pastas deles.
+3. Grava `%LOCALAPPDATA%\draftsage\runtime\active` e zera o circuit breaker.
+4. Troca o valor do IFEO e reinicia a interface do client.
+5. Espera até 90 s o painel conectar. Se não conectar, faz o rollback sozinho.
+
+Para desligar e voltar exatamente ao Pengu:
+
+```powershell
+pwsh scripts/injector-deactivate.ps1 -Restart
+```
+
+O script só mexe no valor se ele for do DraftSage. Não apaga arquivos do Pengu nem os seus.
+
+## Se o client não abrir, ou abrir sem o painel
+
+- Kill switch: crie um arquivo vazio `%LOCALAPPDATA%\draftsage\runtime\disabled` e reinicie a interface. O boot abre o client sem injeção. Apague o arquivo para voltar.
+- Circuit breaker: 3 inícios seguidos sem o core reportar saúde desligam a injeção sozinhos.
+- Patch novo do client com CEF diferente de 108: o core recusa os hooks e o client abre normal.
+- Rollback manual, num prompt elevado: restaure o valor antigo de `Debugger` com `reg add`, ou apague o valor `Debugger` para ficar sem nenhuma das duas ferramentas. Os passos estão no <Repo path="blob/main/README.md">README</Repo>.
+
+## Atualizações
+
+Não há atualizador automático. Para atualizar, instale a versão nova por cima da antiga ou gere de novo a partir do código-fonte.
+
+## Linha de comando
+
+O `draftsage-cli.exe`, ao lado do `draftsage.exe`, tem `activate`, `deactivate`, `pengu-install`, `pengu-uninstall`, `autostart on|off`, `stop` e `self-test`.
+
+Veja também [Baixar](../download/) e [Riscos](../risks/).

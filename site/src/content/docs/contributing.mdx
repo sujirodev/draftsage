@@ -1,0 +1,16 @@
+---
+title: Contributing
+description: How to report a problem, suggest a change or send code.
+---
+
+import Repo from '../../components/Repo.astro';
+
+The project lives in the <Repo>GitHub repository</Repo>.
+
+- Found a bug or have a question: open an issue.
+- Want to change the code: open a pull request. Changes from non-committers get a review before they are merged. See the [Code signing policy](../code-signing-policy/).
+- Run the tests before you send code. Daemon: `uv run pytest -q`, `uv run ruff check .` and `uv run mypy` in `daemon/`. Panel: `npm test` in `painel/`.
+
+The repository has no `CODE_OF_CONDUCT.md` yet. When the file exists, it will be linked here.
+
+The code is under [GPL-3.0-only](../licenses/).

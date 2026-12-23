@@ -1,0 +1,198 @@
+{
+ "_request": {
+  "url": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/championrates.json",
+  "fetched": "2026-12-22",
+  "last_modified": "Wed, 11 Feb 2026 08:33:11 GMT",
+  "note": "reduzido; original tem 191 campeoes"
+ },
+ "patch": "16.3",
+ "data": {
+  "157": {
+   "TOP": {
+    "playRate": 1.459
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 4.93
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "82": {
+   "TOP": {
+    "playRate": 2.648
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "64": {
+   "TOP": {
+    "playRate": 0
+   },
+   "JUNGLE": {
+    "playRate": 4.96
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "104": {
+   "TOP": {
+    "playRate": 0
+   },
+   "JUNGLE": {
+    "playRate": 1.976
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "11": {
+   "TOP": {
+    "playRate": 0
+   },
+   "JUNGLE": {
+    "playRate": 2.528
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "80": {
+   "TOP": {
+    "playRate": 0
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 1.344
+   }
+  },
+  "78": {
+   "TOP": {
+    "playRate": 0
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0.927
+   }
+  },
+  "2": {
+   "TOP": {
+    "playRate": 0.961
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "236": {
+   "TOP": {
+    "playRate": 0
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 5.2
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "3": {
+   "TOP": {
+    "playRate": 0
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 2.233
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "122": {
+   "TOP": {
+    "playRate": 3.335
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "_request": {
+  "url": "https://a1.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&c=mordekaiser&lane=top&tier=emerald_plus&queue=ranked&region=all",
+  "fetched": "2026-12-22",
+  "note": "reduzido a header e nav"
+ },
+ "header": {
+  "patch": "16.24",
+  "defaultLane": "top",
+  "cid": 82,
+  "lane": "top",
+  "queue": 420,
+  "counters": {
+   "strong": [
+    420,
+    223,
+    68
+   ],
+   "weak": [
+    27,
+    78,
+    19
+   ]
+  },
+  "wr": 52.29,
+  "avgWr": 50.32,
+  "avgWrDelta": 1.97,
+  "pr": 5.13,
+  "n": 127902,
+  "br": 8.17,
+  "rank": 31,
+  "rankTotal": 109,
+  "tier": "A-",
+  "topWin": 56.79,
+  "topElo": "Grandmaster",
+  "damage": {
+   "physical": 3024.61,
+   "magic": 21463.48,
+   "true": 1318.95
+  }
+ },
+ "nav": {
+  "lanes": {
+   "top": 91.2,
+   "jungle": 5.4,
+   "middle": 2.5,
+   "bottom": 0.3,
+   "support": 0.5
+  }
+ }
+}

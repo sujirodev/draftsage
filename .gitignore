@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+graphify-out/
+spikes/*.log
+spikes/*.result.json
+*.local.*
+injector/backup-ifeo-pengu.txt
+# nada local/sensivel vai para o repositorio publico
+*.log
+logs/
+injector/backup-ifeo*.txt
+bridge.json
+lockfile
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+*.pfx
+*.p12
+*.key
+# gravacoes brutas de sessao (dados pessoais reais; so cenarios anonimizados entram)
+recordings/

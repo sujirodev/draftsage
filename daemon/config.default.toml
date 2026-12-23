@@ -1,0 +1,129 @@
+schema_version = 1
+
+[api]
+host = "127.0.0.1"          # nao configuravel para outro valor; validador rejeita
+port = 48410                # provisorio (Q-03)
+port_range = 10
+cors_origin_regex = '^https://127\.0\.0\.1:\d+$'   # 00-visao-geral C-12 (V-02)
+
+[lcu]
+discovery_interval_s = 3
+min_request_interval_ms = 50
+wamp_max_message_bytes = 8388608
+wamp_keepalive_s = 20       # 0 desliga (a verificar, ADR-04)
+league_dir = ""             # vazio = auto (RiotClientInstalls.json)
+
+[features]
+read_only = false           # kill switch global de escritas
+auto_import = true          # aplicar build ao travar campeao
+runes = true
+spells = true
+item_sets = true
+pick_ban_suggest = true
+hover_on_click = true
+matchup = true              # card de matchup (spec 05); aplicar so por clique
+advisor = false             # liga so com chave (Q-11)
+auto_accept = false         # risk=automation, exige ack
+auto_ban = false            # risk=automation, exige ack
+auto_lock = false           # risk=automation, exige ack
+auto_accept_invites = false # risk=automation, exige ack (AJ-26)
+
+[features.auto_accept_opts]
+min_delay_ms = 1500         # atraso sorteado entre min e max (ms)
+max_delay_ms = 4500
+safety_margin_ms = 2000     # folga antes do fim do ready-check (~12 s)
+
+[features.auto_accept_invites_opts]
+friends = []                # puuids dos amigos cujos convites sao aceitos
+allow_leave_party = false   # aceitar mesmo num lobby com outras pessoas
+allowed_queues = []         # queueIds permitidos; vazio = qualquer fila
+min_delay_ms = 1500
+max_delay_ms = 4500
+
+[features.pick_ban_auto_opts]
+ban_priority = []           # championIds em ordem
+pick_priority = {}          # {"middle": [103, 7], ...}
+act_before_end_ms = 5000
+
+[features.spells_opts]
+flash_on = "D"              # "D" ou "F"
+
+[modes]                     # toggles por modo de jogo (AJ-25); valem junto com [features]
+# Cada modo aceita: runes, spells, item_sets, auto_import, pick_ban_suggest, hover_on_click,
+# matchup, advisor, auto_accept, auto_ban, auto_lock (padrao true). O que nao se aplica ao
+# modo (ex.: runas na Arena, matchup de rota no ARAM) fica desligado mesmo com true.
+[modes.rift]
+[modes.aram]
+[modes.arena]
+[modes.outro]
+
+[builds]
+tier = "emerald_plus"
+min_games = 200
+cache_ttl_h = 12
+timeout_s = 8
+user_agent = "draftsage/<versao> (+uso pessoal)"
+
+[builds.sources]
+opgg_mcp = true
+lolalytics = true
+mobalytics = true
+ugg = false                 # reservado, sem adaptador na v1
+
+[matchup]                   # spec 05 secao 7; reusa tier, min_games e timeout_s de [builds]
+general_fallback = true     # sem dado do confronto, mostra a build geral
+complement_runes_opgg = true
+lolalytics_host = "a3"      # host que aceita vs/vslane (ADR-M02)
+debounce_ms = 250
+eps = 0.01
+hover_weight = 0.6
+use_enemy_spells = false    # Smite inimigo como evidencia de jungle (depende de V-M1)
+confidence_min = 0.5
+lane_min_p = 0.1            # sugestoes de pick/ban: fracao minima do campeao na rota
+prefetch_min_p = 0.25
+min_games_option = 50
+shrink_k = 100
+max_rune_options = 4
+max_alternatives = 3
+cache_ttl_h = 12
+prior_ttl_h = 24
+negative_ttl_min = 30
+
+[matchup.sources]
+lolalytics = true
+opgg_mcp = true
+mobalytics = true
+
+[advisor]
+model = "claude-opus-5-5"   # Q-10
+effort = "low"
+timeout_s = 6
+max_retries = 1
+deadline_cap_s = 8
+daily_cap_usd = 1.0         # Q-11
+max_tokens = 1024
+backend = "auto"            # auto = api com chave no keyring, senao claude_cli se o CLI existir
+cli_model = "haiku"         # claude_cli: haiku | sonnet | opus (haiku pela latencia)
+cli_path = ""               # vazio = `claude` no PATH
+
+[panel]
+pengu_plugins_dir = ""      # vazio = auto (a verificar, Q-02)
+
+[logging]
+level = "info"
+retention_files = 5
+max_file_mb = 5
+
+[system]                    # dona: etapa 4 (spec 04 secao 7)
+autostart = true
+start_minimized = true
+mode = "none"               # none | pengu | injector
+update_channel = "stable"
+update_check = true
+update_check_interval_h = 6
+update_auto_download = true
+update_apply_on_client_exit = false
+poll_idle_s = 5.0
+poll_active_s = 1.0
+honor_kill_switch = true
+diag_include_config = true

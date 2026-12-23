@@ -1,0 +1,44 @@
+---
+title: Code signing policy
+description: Quais arquivos serão assinados, quem aprova cada assinatura e o estado atual. Hoje os binários não são assinados.
+---
+
+import Repo from '../../../components/Repo.astro';
+
+:::caution[Estado atual]
+Hoje os binários do DraftSage não são assinados. A inscrição na SignPath Foundation está pendente. Esta política vale a partir do primeiro release assinado.
+:::
+
+## O que é assinado
+
+Só os binários PE compilados pelo nosso CI no GitHub Actions, em runners hospedados pelo GitHub, a partir deste repositório:
+
+- `draftsage-boot.dll` e `draftsage-core.dll` (o injetor);
+- `draftsage.exe` (o daemon), quando o empacotamento com PyInstaller estiver no CI.
+
+Todos têm `ProductName = draftsage` e a mesma `ProductVersion` dentro de um build. Binários de terceiros, como as DLLs do Python, entram sem a nossa assinatura. Os arquivos JavaScript do painel não são PE e não recebem assinatura Authenticode.
+
+O código derivado do PenguLoader (MIT) faz parte deste repositório, com crédito nos avisos de terceiros. Não assinamos nenhum binário pronto do PenguLoader.
+
+## Papéis
+
+| Papel | Conta | Responsabilidade |
+|---|---|---|
+| Authors (committers) | [sujirodev](https://github.com/sujirodev) | Podem alterar o código sem revisão adicional. |
+| Reviewers | [sujirodev](https://github.com/sujirodev) | Revisam toda mudança enviada por quem não é committer, incluindo workflows e scripts de build. |
+| Approvers | [sujirodev](https://github.com/sujirodev) | Aprovam manualmente cada signing request na SignPath. |
+
+## Regras
+
+1. Aprovação manual: todo signing request de release é aprovado manualmente por um Approver. Não há aprovação automática de release.
+2. Origem verificável: o signing request sai do workflow de build, só com runners hospedados pelo GitHub, a partir de uma tag `v*` criada na `main`. A configuração do artefato está no repositório.
+3. Revisão: mudanças de quem não é committer entram por pull request e precisam de um Reviewer. A `main` deve bloquear push forçado e exigir pull request para contribuições externas.
+4. MFA: todos os membros da equipe usam autenticação multifator no GitHub e na SignPath.
+5. Sem recursos proibidos: o DraftSage não contém malware, não procura nem explora vulnerabilidades e não contorna medidas de segurança do ambiente, como anti-cheat, Vanguard ou verificação de integridade do client. O injetor só carrega o painel na interface do client (`LeagueClientUx.exe`) e não toca no processo do jogo.
+6. Mudanças no sistema: ligar o injetor altera o registro do Windows (Image File Execution Options do `LeagueClientUx.exe`). O instalador avisa dessa mudança antes de aplicá-la e o desinstalador a desfaz. Nenhum release assinado sai sem isso. Veja [Instalação](../installation/).
+
+## Privacidade
+
+O DraftSage não tem telemetria. Veja em [Privacidade](../privacy/) todas as conexões que ele faz.
+
+O texto completo desta política também está em <Repo path="blob/main/CODE_SIGNING_POLICY.md">CODE_SIGNING_POLICY.md</Repo>, no repositório.

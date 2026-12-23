@@ -1,0 +1,14 @@
+{
+ "_source": {
+  "date": "2026-12-22",
+  "urls": [
+   "https://a1.lolalytics.com/mega/?ep=build-full&v=1&patch=16.24&c=yasuo&lane=top&tier=emerald_plus&queue=ranked&region=all&vs=mordekaiser&vslane=top",
+   "...&vs=mordekaiser",
+   "...&vs=82&vslane=top"
+  ],
+  "note": "o parametro matchup=mordekaiser&vslane=top e ignorado (resposta identica a sem filtro, n=72953); host a1: o filtro vs so funciona em a3.lolalytics.com (ver _source.json de outro agente)"
+ },
+ "body": {
+  "status": 404
+ }
+}

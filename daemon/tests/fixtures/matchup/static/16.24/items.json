@@ -1,0 +1,3643 @@
+[
+{
+"id": 1001,
+"name": "Boots",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 1004,
+"name": "Faerie Charm",
+"categories": [
+"ManaRegen"
+]
+},
+{
+"id": 1006,
+"name": "Rejuvenation Bead",
+"categories": [
+"HealthRegen"
+]
+},
+{
+"id": 1011,
+"name": "Giant's Belt",
+"categories": [
+"Health"
+]
+},
+{
+"id": 1018,
+"name": "Cloak of Agility",
+"categories": [
+"CriticalStrike"
+]
+},
+{
+"id": 1026,
+"name": "Blasting Wand",
+"categories": [
+"SpellDamage"
+]
+},
+{
+"id": 1027,
+"name": "Sapphire Crystal",
+"categories": [
+"Mana"
+]
+},
+{
+"id": 1028,
+"name": "Ruby Crystal",
+"categories": [
+"Health"
+]
+},
+{
+"id": 1029,
+"name": "Cloth Armor",
+"categories": [
+"Armor"
+]
+},
+{
+"id": 1031,
+"name": "Chain Vest",
+"categories": [
+"Armor"
+]
+},
+{
+"id": 1033,
+"name": "Null-Magic Mantle",
+"categories": [
+"SpellBlock"
+]
+},
+{
+"id": 1035,
+"name": "Emberknife",
+"categories": [
+"LifeSteal",
+"SpellVamp",
+"Jungle"
+]
+},
+{
+"id": 1036,
+"name": "Long Sword",
+"categories": [
+"Damage",
+"Lane"
+]
+},
+{
+"id": 1037,
+"name": "Pickaxe",
+"categories": [
+"Damage"
+]
+},
+{
+"id": 1038,
+"name": "B. F. Sword",
+"categories": [
+"Damage"
+]
+},
+{
+"id": 1039,
+"name": "Hailblade",
+"categories": [
+"LifeSteal",
+"SpellVamp",
+"Jungle"
+]
+},
+{
+"id": 1040,
+"name": "Obsidian Edge",
+"categories": [
+"LifeSteal",
+"SpellVamp",
+"Jungle"
+]
+},
+{
+"id": 1042,
+"name": "Dagger",
+"categories": [
+"AttackSpeed"
+]
+},
+{
+"id": 1043,
+"name": "Recurve Bow",
+"categories": [
+"AttackSpeed",
+"OnHit"
+]
+},
+{
+"id": 1052,
+"name": "Amplifying Tome",
+"categories": [
+"SpellDamage"
+]
+},
+{
+"id": 1053,
+"name": "Vampiric Scepter",
+"categories": [
+"Damage",
+"LifeSteal"
+]
+},
+{
+"id": 1054,
+"name": "Doran's Shield",
+"categories": [
+"Health",
+"HealthRegen",
+"Lane"
+]
+},
+{
+"id": 1055,
+"name": "Doran's Blade",
+"categories": [
+"Health",
+"Damage",
+"LifeSteal",
+"SpellVamp",
+"Lane"
+]
+},
+{
+"id": 1056,
+"name": "Doran's Ring",
+"categories": [
+"Health",
+"Lane",
+"ManaRegen",
+"SpellDamage"
+]
+},
+{
+"id": 1057,
+"name": "Negatron Cloak",
+"categories": [
+"SpellBlock"
+]
+},
+{
+"id": 1058,
+"name": "Needlessly Large Rod",
+"categories": [
+"SpellDamage"
+]
+},
+{
+"id": 1082,
+"name": "Dark Seal",
+"categories": [
+"Health",
+"SpellDamage",
+"Lane"
+]
+},
+{
+"id": 1083,
+"name": "Cull",
+"categories": [
+"Damage",
+"OnHit",
+"Lane"
+]
+},
+{
+"id": 1086,
+"name": "Doran's Bow",
+"categories": [
+"Damage",
+"AttackSpeed",
+"SpellVamp",
+"Lane"
+]
+},
+{
+"id": 1090,
+"name": "Quest: Top",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1091,
+"name": "Quest: Mid",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1092,
+"name": "Quest: Bot",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1093,
+"name": "Quest: Support",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1094,
+"name": "Quest: Jungle",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1101,
+"name": "Scorchclaw Pup",
+"categories": [
+"Jungle"
+]
+},
+{
+"id": 1102,
+"name": "Gustwalker Hatchling",
+"categories": [
+"Jungle"
+]
+},
+{
+"id": 1103,
+"name": "Mosstomper Seedling",
+"categories": [
+"Jungle"
+]
+},
+{
+"id": 1104,
+"name": "Eye of the Herald",
+"categories": [
+"Trinket",
+"Active"
+]
+},
+{
+"id": 1105,
+"name": "Mosstomper Seedling",
+"categories": [
+"Jungle"
+]
+},
+{
+"id": 1106,
+"name": "Gustwalker Hatchling",
+"categories": [
+"Jungle"
+]
+},
+{
+"id": 1107,
+"name": "Scorchclaw Pup",
+"categories": [
+"Jungle"
+]
+},
+{
+"id": 1111,
+"name": "Jarvan I's",
+"categories": [
+"Armor",
+"AttackSpeed",
+"Boots",
+"Tenacity",
+"MagicPenetration",
+"MagicResist",
+"AbilityHaste"
+]
+},
+{
+"id": 1120,
+"name": "Doran's Helm",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"Lane"
+]
+},
+{
+"id": 1200,
+"name": "Top Lane Quest",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1201,
+"name": "Mid Lane Quest",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1202,
+"name": "Bot Lane Quest",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1203,
+"name": "Support Quest",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1204,
+"name": "Jungle Quest",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1205,
+"name": "Jungle Quest Reward",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1206,
+"name": "Mid Lane Quest Reward",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1207,
+"name": "Bot Lane Quest Reward",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1208,
+"name": "Support Quest Reward",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1209,
+"name": "Jungle Quest Reward",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1210,
+"name": "Jungle Quest Reward",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1211,
+"name": "Jungle Quest Reward",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1220,
+"name": "Unleashed Teleport (Top Lane Quest Reward)",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1221,
+"name": "Top Lane Quest Reward",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1222,
+"name": "Top Lane Quest",
+"categories": [
+"Lane"
+]
+},
+{
+"id": 1500,
+"name": "Penetrating Bullets",
+"categories": [
+"HealthRegen",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1501,
+"name": "Fortification",
+"categories": []
+},
+{
+"id": 1502,
+"name": "Reinforced Armor",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1503,
+"name": "Warden's Eye",
+"categories": [
+"HealthRegen",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1504,
+"name": "Vanguard",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1505,
+"name": "Reinforced Armor",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1506,
+"name": "Reinforced Armor",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1507,
+"name": "Overcharged",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1508,
+"name": "Anti-tower Socks",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1509,
+"name": "Gusto",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1510,
+"name": "Phreakish Gusto",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1511,
+"name": "Super Mech Armor",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1512,
+"name": "Super Mech Power Field",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1515,
+"name": "Turret Plating",
+"categories": [
+"Armor"
+]
+},
+{
+"id": 1516,
+"name": "Structure Bounty",
+"categories": [
+"HealthRegen",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1517,
+"name": "Structure Bounty",
+"categories": [
+"HealthRegen",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1518,
+"name": "Structure Bounty",
+"categories": [
+"HealthRegen",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1519,
+"name": "Structure Bounty",
+"categories": [
+"HealthRegen",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1520,
+"name": "OvererchargedHA",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1521,
+"name": "Fortification",
+"categories": [
+"OnHit"
+]
+},
+{
+"id": 1522,
+"name": "Tower Power-Up",
+"categories": [
+"Armor",
+"Damage"
+]
+},
+{
+"id": 1523,
+"name": "Overcharged",
+"categories": [
+"Armor",
+"ManaRegen",
+"OnHit"
+]
+},
+{
+"id": 1524,
+"name": "Overgrowth",
+"categories": [
+"Armor",
+"Damage"
+]
+},
+{
+"id": 2001,
+"name": "Recall",
+"categories": []
+},
+{
+"id": 2002,
+"name": "Enhanced Recall",
+"categories": []
+},
+{
+"id": 2003,
+"name": "Health Potion",
+"categories": [
+"HealthRegen",
+"Consumable",
+"Lane",
+"Jungle"
+]
+},
+{
+"id": 2007,
+"name": "Disabled Recall",
+"categories": []
+},
+{
+"id": 2008,
+"name": "",
+"categories": []
+},
+{
+"id": 2010,
+"name": "Total Biscuit of Everlasting Will",
+"categories": []
+},
+{
+"id": 2015,
+"name": "Kircheis Shard",
+"categories": [
+"Damage",
+"OnHit"
+]
+},
+{
+"id": 2019,
+"name": "Steel Sigil",
+"categories": [
+"Armor",
+"Damage"
+]
+},
+{
+"id": 2020,
+"name": "The Brutalizer",
+"categories": [
+"Damage",
+"CooldownReduction",
+"ArmorPenetration"
+]
+},
+{
+"id": 2021,
+"name": "Tunneler",
+"categories": [
+"Health",
+"Damage"
+]
+},
+{
+"id": 2022,
+"name": "Glowing Mote",
+"categories": [
+"CooldownReduction"
+]
+},
+{
+"id": 2031,
+"name": "Refillable Potion",
+"categories": [
+"HealthRegen",
+"Consumable",
+"Active",
+"Lane",
+"Jungle"
+]
+},
+{
+"id": 2033,
+"name": "Corrupting Potion",
+"categories": [
+"Active",
+"Consumable",
+"HealthRegen",
+"Lane",
+"ManaRegen"
+]
+},
+{
+"id": 2049,
+"name": "Guardian's Amulet",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"CooldownReduction",
+"Lane",
+"AbilityHaste"
+]
+},
+{
+"id": 2050,
+"name": "Guardian's Shroud",
+"categories": [
+"Health",
+"SpellDamage",
+"CooldownReduction",
+"Lane",
+"AbilityHaste"
+]
+},
+{
+"id": 2051,
+"name": "Guardian's Horn",
+"categories": [
+"Health",
+"HealthRegen",
+"Lane"
+]
+},
+{
+"id": 2052,
+"name": "Poro-Snax",
+"categories": []
+},
+{
+"id": 2055,
+"name": "Control Ward",
+"categories": [
+"Consumable",
+"Lane",
+"Stealth",
+"Vision"
+]
+},
+{
+"id": 2056,
+"name": "Stealth Ward",
+"categories": [
+"Consumable",
+"Lane",
+"Stealth",
+"Vision"
+]
+},
+{
+"id": 2065,
+"name": "Shurelya's Battlesong",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"Active",
+"CooldownReduction",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 2138,
+"name": "Elixir of Iron",
+"categories": [
+"Health",
+"Consumable",
+"NonbootsMovement",
+"Tenacity"
+]
+},
+{
+"id": 2139,
+"name": "Elixir of Sorcery",
+"categories": [
+"Consumable",
+"ManaRegen",
+"SpellDamage"
+]
+},
+{
+"id": 2140,
+"name": "Elixir of Wrath",
+"categories": [
+"Consumable",
+"Damage",
+"LifeSteal",
+"SpellVamp"
+]
+},
+{
+"id": 2141,
+"name": "Cappa Juice",
+"categories": [
+"Damage",
+"Consumable"
+]
+},
+{
+"id": 2142,
+"name": "Juice of Power",
+"categories": [
+"SpellDamage",
+"Consumable"
+]
+},
+{
+"id": 2143,
+"name": "Juice of Vitality",
+"categories": [
+"Health",
+"Consumable"
+]
+},
+{
+"id": 2144,
+"name": "Juice of Haste",
+"categories": [
+"Consumable",
+"CooldownReduction"
+]
+},
+{
+"id": 2145,
+"name": "Lucky Dice",
+"categories": [
+"Consumable"
+]
+},
+{
+"id": 2146,
+"name": "Enhanced Lucky Dice",
+"categories": [
+"Consumable"
+]
+},
+{
+"id": 2147,
+"name": "Augment Level",
+"categories": [
+"Consumable"
+]
+},
+{
+"id": 2150,
+"name": "Elixir of Skill",
+"categories": [
+"Consumable"
+]
+},
+{
+"id": 2151,
+"name": "Elixir of Avarice",
+"categories": [
+"Health",
+"Consumable",
+"Tenacity"
+]
+},
+{
+"id": 2152,
+"name": "Elixir of Force",
+"categories": [
+"Consumable",
+"Tenacity"
+]
+},
+{
+"id": 2161,
+"name": "Bandle Juice of Power",
+"categories": [
+"SpellDamage",
+"Consumable"
+]
+},
+{
+"id": 2162,
+"name": "Bandle Juice of Vitality",
+"categories": [
+"Health",
+"Consumable"
+]
+},
+{
+"id": 2163,
+"name": "Bandle Juice of Haste",
+"categories": [
+"Consumable",
+"CooldownReduction"
+]
+},
+{
+"id": 2403,
+"name": "Minion Dematerializer",
+"categories": []
+},
+{
+"id": 2420,
+"name": "Seeker's Armguard",
+"categories": [
+"Armor",
+"SpellDamage",
+"Active"
+]
+},
+{
+"id": 2421,
+"name": "Shattered Armguard",
+"categories": []
+},
+{
+"id": 2422,
+"name": "Slightly Magical Footwear",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 2501,
+"name": "Overlord's Bloodmail",
+"categories": [
+"Health",
+"Damage"
+]
+},
+{
+"id": 2502,
+"name": "Unending Despair",
+"categories": [
+"Health",
+"Armor",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 2503,
+"name": "Blackfire Torch",
+"categories": [
+"SpellDamage",
+"Mana",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 2504,
+"name": "Kaenic Rookern",
+"categories": [
+"Health",
+"SpellBlock",
+"HealthRegen"
+]
+},
+{
+"id": 2508,
+"name": "Fated Ashes",
+"categories": [
+"SpellDamage"
+]
+},
+{
+"id": 2510,
+"name": "Dusk and Dawn",
+"categories": [
+"Health",
+"AttackSpeed",
+"SpellDamage",
+"OnHit",
+"AbilityHaste"
+]
+},
+{
+"id": 2512,
+"name": "Fiendhunter Bolts",
+"categories": [
+"CriticalStrike",
+"AttackSpeed",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 2517,
+"name": "Endless Hunger",
+"categories": [
+"Damage",
+"LifeSteal",
+"SpellVamp",
+"Tenacity",
+"AbilityHaste"
+]
+},
+{
+"id": 2520,
+"name": "Bastionbreaker",
+"categories": [
+"Damage",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 2522,
+"name": "Actualizer",
+"categories": [
+"SpellDamage",
+"Mana",
+"AbilityHaste"
+]
+},
+{
+"id": 2523,
+"name": "Hexoptics C44",
+"categories": [
+"Damage",
+"CriticalStrike"
+]
+},
+{
+"id": 2524,
+"name": "Bandlepipes",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"AttackSpeed",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 2525,
+"name": "Protoplasm Harness",
+"categories": [
+"Health",
+"NonbootsMovement",
+"Tenacity",
+"AbilityHaste"
+]
+},
+{
+"id": 2526,
+"name": "Whispering Circlet",
+"categories": [
+"Health",
+"Mana",
+"ManaRegen"
+]
+},
+{
+"id": 2530,
+"name": "Diadem of Songs",
+"categories": [
+"Health",
+"Mana",
+"ManaRegen",
+"AbilityHaste"
+]
+},
+{
+"id": 3001,
+"name": "Evenshroud",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"AbilityHaste"
+]
+},
+{
+"id": 3002,
+"name": "Trailblazer",
+"categories": [
+"Health",
+"Armor",
+"NonbootsMovement"
+]
+},
+{
+"id": 3003,
+"name": "Archangel's Staff",
+"categories": [
+"SpellDamage",
+"Mana",
+"AbilityHaste"
+]
+},
+{
+"id": 3004,
+"name": "Manamune",
+"categories": [
+"Damage",
+"Mana",
+"CooldownReduction",
+"OnHit",
+"AbilityHaste"
+]
+},
+{
+"id": 3005,
+"name": "Ghostcrawlers",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 3006,
+"name": "Berserker's Greaves",
+"categories": [
+"AttackSpeed",
+"Boots"
+]
+},
+{
+"id": 3008,
+"name": "Gluttonous Greaves",
+"categories": [
+"LifeSteal",
+"SpellVamp",
+"Boots"
+]
+},
+{
+"id": 3009,
+"name": "Boots of Swiftness",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 3010,
+"name": "Symbiotic Soles",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 3011,
+"name": "Chemtech Putrifier",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"AbilityHaste"
+]
+},
+{
+"id": 3012,
+"name": "Chalice of Blessing",
+"categories": [
+"Health",
+"ManaRegen"
+]
+},
+{
+"id": 3013,
+"name": "Synchronized Souls",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 3020,
+"name": "Sorcerer's Shoes",
+"categories": [
+"Boots",
+"MagicPenetration"
+]
+},
+{
+"id": 3023,
+"name": "Lifewell Pendant",
+"categories": [
+"Health",
+"Armor",
+"AbilityHaste"
+]
+},
+{
+"id": 3024,
+"name": "Glacial Buckler",
+"categories": [
+"Armor",
+"Mana",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3026,
+"name": "Guardian Angel",
+"categories": [
+"Armor",
+"Damage"
+]
+},
+{
+"id": 3031,
+"name": "Infinity Edge",
+"categories": [
+"CriticalStrike",
+"Damage"
+]
+},
+{
+"id": 3032,
+"name": "Yun Tal Wildarrows",
+"categories": [
+"Damage",
+"CriticalStrike",
+"AttackSpeed"
+]
+},
+{
+"id": 3033,
+"name": "Mortal Reminder",
+"categories": [
+"Damage",
+"CriticalStrike",
+"ArmorPenetration"
+]
+},
+{
+"id": 3035,
+"name": "Last Whisper",
+"categories": [
+"ArmorPenetration",
+"Damage"
+]
+},
+{
+"id": 3036,
+"name": "Lord Dominik's Regards",
+"categories": [
+"Damage",
+"CriticalStrike",
+"ArmorPenetration"
+]
+},
+{
+"id": 3039,
+"name": "Atma's Reckoning",
+"categories": [
+"Health",
+"CriticalStrike"
+]
+},
+{
+"id": 3040,
+"name": "Seraph's Embrace",
+"categories": [
+"SpellDamage",
+"Mana",
+"AbilityHaste"
+]
+},
+{
+"id": 3041,
+"name": "Mejai's Soulstealer",
+"categories": [
+"Health",
+"SpellDamage",
+"NonbootsMovement"
+]
+},
+{
+"id": 3042,
+"name": "Muramana",
+"categories": [
+"Damage",
+"Mana",
+"CooldownReduction",
+"OnHit",
+"ArmorPenetration"
+]
+},
+{
+"id": 3044,
+"name": "Phage",
+"categories": [
+"Health",
+"Damage",
+"NonbootsMovement"
+]
+},
+{
+"id": 3046,
+"name": "Phantom Dancer",
+"categories": [
+"CriticalStrike",
+"AttackSpeed",
+"NonbootsMovement"
+]
+},
+{
+"id": 3047,
+"name": "Plated Steelcaps",
+"categories": [
+"Armor",
+"Boots"
+]
+},
+{
+"id": 3050,
+"name": "Zeke's Convergence",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"AbilityHaste"
+]
+},
+{
+"id": 3051,
+"name": "Hearthbound Axe",
+"categories": [
+"Damage",
+"AttackSpeed"
+]
+},
+{
+"id": 3053,
+"name": "Sterak's Gage",
+"categories": [
+"Health",
+"Damage",
+"Tenacity"
+]
+},
+{
+"id": 3057,
+"name": "Sheen",
+"categories": [
+"OnHit",
+"AbilityHaste"
+]
+},
+{
+"id": 3065,
+"name": "Spirit Visage",
+"categories": [
+"Health",
+"SpellBlock",
+"HealthRegen",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3066,
+"name": "Winged Moonplate",
+"categories": [
+"Health",
+"NonbootsMovement"
+]
+},
+{
+"id": 3067,
+"name": "Kindlegem",
+"categories": [
+"Health",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3068,
+"name": "Sunfire Aegis",
+"categories": [
+"Health",
+"Armor",
+"Aura",
+"AbilityHaste"
+]
+},
+{
+"id": 3070,
+"name": "Tear of the Goddess",
+"categories": [
+"Mana",
+"ManaRegen"
+]
+},
+{
+"id": 3071,
+"name": "Black Cleaver",
+"categories": [
+"Health",
+"Damage",
+"CooldownReduction",
+"OnHit",
+"NonbootsMovement",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 3072,
+"name": "Bloodthirster",
+"categories": [
+"Damage",
+"LifeSteal"
+]
+},
+{
+"id": 3073,
+"name": "Experimental Hexplate",
+"categories": [
+"Health",
+"Damage",
+"AttackSpeed",
+"CooldownReduction",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 3074,
+"name": "Ravenous Hydra",
+"categories": [
+"Damage",
+"LifeSteal",
+"CooldownReduction",
+"OnHit",
+"AbilityHaste"
+]
+},
+{
+"id": 3075,
+"name": "Thornmail",
+"categories": [
+"Health",
+"Armor"
+]
+},
+{
+"id": 3076,
+"name": "Bramble Vest",
+"categories": [
+"Armor"
+]
+},
+{
+"id": 3077,
+"name": "Tiamat",
+"categories": [
+"Damage",
+"OnHit"
+]
+},
+{
+"id": 3078,
+"name": "Trinity Force",
+"categories": [
+"Health",
+"Damage",
+"AttackSpeed",
+"CooldownReduction",
+"OnHit",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 3082,
+"name": "Warden's Mail",
+"categories": [
+"Armor"
+]
+},
+{
+"id": 3083,
+"name": "Warmog's Armor",
+"categories": [
+"Health",
+"HealthRegen"
+]
+},
+{
+"id": 3084,
+"name": "Heartsteel",
+"categories": [
+"Health",
+"HealthRegen"
+]
+},
+{
+"id": 3085,
+"name": "Runaan's Hurricane",
+"categories": [
+"CriticalStrike",
+"AttackSpeed",
+"OnHit",
+"NonbootsMovement"
+]
+},
+{
+"id": 3086,
+"name": "Zeal",
+"categories": [
+"CriticalStrike",
+"AttackSpeed",
+"NonbootsMovement"
+]
+},
+{
+"id": 3087,
+"name": "Statikk Shiv",
+"categories": [
+"Damage",
+"AttackSpeed",
+"SpellDamage",
+"OnHit",
+"NonbootsMovement"
+]
+},
+{
+"id": 3089,
+"name": "Rabadon's Deathcap",
+"categories": [
+"SpellDamage"
+]
+},
+{
+"id": 3091,
+"name": "Wit's End",
+"categories": [
+"SpellBlock",
+"AttackSpeed",
+"OnHit",
+"Tenacity"
+]
+},
+{
+"id": 3094,
+"name": "Rapid Firecannon",
+"categories": [
+"CriticalStrike",
+"AttackSpeed",
+"NonbootsMovement"
+]
+},
+{
+"id": 3095,
+"name": "Stormrazor",
+"categories": [
+"Damage",
+"CriticalStrike",
+"AttackSpeed",
+"NonbootsMovement"
+]
+},
+{
+"id": 3100,
+"name": "Lich Bane",
+"categories": [
+"SpellDamage",
+"OnHit",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 3102,
+"name": "Banshee's Veil",
+"categories": [
+"SpellBlock",
+"SpellDamage"
+]
+},
+{
+"id": 3105,
+"name": "Aegis of the Legion",
+"categories": [
+"SpellBlock",
+"Armor",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3107,
+"name": "Redemption",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3108,
+"name": "Fiendish Codex",
+"categories": [
+"SpellDamage",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3109,
+"name": "Knight's Vow",
+"categories": [
+"Health",
+"HealthRegen",
+"Armor",
+"Aura",
+"Active",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3110,
+"name": "Frozen Heart",
+"categories": [
+"Armor",
+"Mana",
+"Aura",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3111,
+"name": "Mercury's Treads",
+"categories": [
+"Boots",
+"SpellBlock",
+"Tenacity"
+]
+},
+{
+"id": 3112,
+"name": "Guardian's Orb",
+"categories": [
+"Health",
+"SpellDamage",
+"ManaRegen",
+"Lane"
+]
+},
+{
+"id": 3113,
+"name": "Aether Wisp",
+"categories": [
+"NonbootsMovement",
+"SpellDamage"
+]
+},
+{
+"id": 3114,
+"name": "Forbidden Idol",
+"categories": [
+"ManaRegen"
+]
+},
+{
+"id": 3115,
+"name": "Nashor's Tooth",
+"categories": [
+"AttackSpeed",
+"SpellDamage",
+"OnHit",
+"AbilityHaste"
+]
+},
+{
+"id": 3116,
+"name": "Rylai's Crystal Scepter",
+"categories": [
+"Health",
+"SpellDamage",
+"Slow"
+]
+},
+{
+"id": 3117,
+"name": "Mobility Boots",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 3118,
+"name": "Malignance",
+"categories": [
+"SpellDamage",
+"Mana",
+"AbilityHaste"
+]
+},
+{
+"id": 3119,
+"name": "Winter's Approach",
+"categories": [
+"Health",
+"Mana",
+"AbilityHaste"
+]
+},
+{
+"id": 3121,
+"name": "Fimbulwinter",
+"categories": [
+"Health",
+"Mana",
+"AbilityHaste"
+]
+},
+{
+"id": 3123,
+"name": "Executioner's Calling",
+"categories": [
+"Damage"
+]
+},
+{
+"id": 3124,
+"name": "Guinsoo's Rageblade",
+"categories": [
+"Damage",
+"AttackSpeed",
+"SpellDamage",
+"OnHit"
+]
+},
+{
+"id": 3128,
+"name": "Deathfire Grasp",
+"categories": [
+"SpellDamage",
+"CooldownReduction"
+]
+},
+{
+"id": 3131,
+"name": "Sword of the Divine",
+"categories": [
+"Damage",
+"CriticalStrike",
+"AttackSpeed"
+]
+},
+{
+"id": 3133,
+"name": "Caulfield's Warhammer",
+"categories": [
+"Damage",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3134,
+"name": "Serrated Dirk",
+"categories": [
+"Damage",
+"ArmorPenetration"
+]
+},
+{
+"id": 3135,
+"name": "Void Staff",
+"categories": [
+"MagicPenetration",
+"SpellDamage"
+]
+},
+{
+"id": 3137,
+"name": "Cryptbloom",
+"categories": [
+"SpellDamage",
+"MagicPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 3139,
+"name": "Mercurial Scimitar",
+"categories": [
+"SpellBlock",
+"Damage",
+"LifeSteal",
+"Active",
+"NonbootsMovement",
+"Tenacity"
+]
+},
+{
+"id": 3140,
+"name": "Quicksilver Sash",
+"categories": [
+"Active",
+"SpellBlock"
+]
+},
+{
+"id": 3142,
+"name": "Youmuu's Ghostblade",
+"categories": [
+"Damage",
+"Active",
+"NonbootsMovement",
+"ArmorPenetration"
+]
+},
+{
+"id": 3143,
+"name": "Randuin's Omen",
+"categories": [
+"Health",
+"Armor",
+"Active",
+"Slow"
+]
+},
+{
+"id": 3144,
+"name": "Scout's Slingshot",
+"categories": [
+"AttackSpeed"
+]
+},
+{
+"id": 3145,
+"name": "Hextech Alternator",
+"categories": [
+"SpellDamage"
+]
+},
+{
+"id": 3146,
+"name": "Hextech Gunblade",
+"categories": [
+"Damage",
+"LifeSteal",
+"SpellDamage",
+"Active",
+"SpellVamp"
+]
+},
+{
+"id": 3147,
+"name": "Haunting Guise",
+"categories": [
+"Health",
+"SpellDamage"
+]
+},
+{
+"id": 3152,
+"name": "Hextech Rocketbelt",
+"categories": [
+"Health",
+"SpellDamage",
+"Active",
+"CooldownReduction",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 3153,
+"name": "Blade of The Ruined King",
+"categories": [
+"Damage",
+"AttackSpeed",
+"LifeSteal",
+"Slow",
+"OnHit"
+]
+},
+{
+"id": 3155,
+"name": "Hexdrinker",
+"categories": [
+"Damage",
+"SpellBlock"
+]
+},
+{
+"id": 3156,
+"name": "Maw of Malmortius",
+"categories": [
+"SpellBlock",
+"Damage",
+"LifeSteal",
+"SpellVamp",
+"AbilityHaste"
+]
+},
+{
+"id": 3157,
+"name": "Zhonya's Hourglass",
+"categories": [
+"Armor",
+"SpellDamage",
+"Active"
+]
+},
+{
+"id": 3158,
+"name": "Ionian Boots of Lucidity",
+"categories": [
+"Boots",
+"CooldownReduction"
+]
+},
+{
+"id": 3161,
+"name": "Spear of Shojin",
+"categories": [
+"Health",
+"Damage",
+"AbilityHaste"
+]
+},
+{
+"id": 3165,
+"name": "Morellonomicon",
+"categories": [
+"Health",
+"SpellDamage",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3168,
+"name": "Immortal Path",
+"categories": [
+"LifeSteal",
+"SpellVamp",
+"Boots"
+]
+},
+{
+"id": 3170,
+"name": "Swiftmarch",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 3171,
+"name": "Crimson Lucidity",
+"categories": [
+"CooldownReduction",
+"Boots"
+]
+},
+{
+"id": 3172,
+"name": "Gunmetal Greaves",
+"categories": [
+"AttackSpeed",
+"LifeSteal",
+"NonbootsMovement"
+]
+},
+{
+"id": 3173,
+"name": "Chainlaced Crushers",
+"categories": [
+"SpellBlock",
+"Boots",
+"Tenacity",
+"MagicResist"
+]
+},
+{
+"id": 3174,
+"name": "Armored Advance",
+"categories": [
+"Armor",
+"Boots"
+]
+},
+{
+"id": 3175,
+"name": "Spellslinger's Shoes",
+"categories": [
+"Boots",
+"MagicPenetration"
+]
+},
+{
+"id": 3176,
+"name": "Forever Forward",
+"categories": [
+"Boots"
+]
+},
+{
+"id": 3177,
+"name": "Guardian's Blade",
+"categories": [
+"Health",
+"Damage",
+"Lane",
+"AbilityHaste"
+]
+},
+{
+"id": 3179,
+"name": "Umbral Glaive",
+"categories": [
+"Damage",
+"Vision",
+"CooldownReduction",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 3181,
+"name": "Hullbreaker",
+"categories": [
+"Health",
+"Damage",
+"NonbootsMovement"
+]
+},
+{
+"id": 3184,
+"name": "Guardian's Hammer",
+"categories": [
+"Health",
+"Damage",
+"LifeSteal",
+"Lane"
+]
+},
+{
+"id": 3190,
+"name": "Locket of the Iron Solari",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"Aura",
+"Active",
+"MagicResist",
+"AbilityHaste"
+]
+},
+{
+"id": 3193,
+"name": "Gargoyle Stoneplate",
+"categories": [
+"SpellBlock",
+"Armor",
+"Active",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3211,
+"name": "Spectre's Cowl",
+"categories": [
+"Health",
+"HealthRegen",
+"SpellBlock"
+]
+},
+{
+"id": 3222,
+"name": "Mikael's Blessing",
+"categories": [
+"Health",
+"ManaRegen",
+"Active",
+"CooldownReduction",
+"Tenacity",
+"AbilityHaste"
+]
+},
+{
+"id": 3302,
+"name": "Terminus",
+"categories": [
+"Damage",
+"AttackSpeed",
+"OnHit",
+"MagicPenetration",
+"ArmorPenetration"
+]
+},
+{
+"id": 3330,
+"name": "Scarecrow Effigy",
+"categories": [
+"Active",
+"Jungle",
+"Lane",
+"Trinket",
+"Vision"
+]
+},
+{
+"id": 3340,
+"name": "Stealth Ward",
+"categories": [
+"Active",
+"Jungle",
+"Lane",
+"Trinket",
+"Vision"
+]
+},
+{
+"id": 3348,
+"name": "Arcane Sweeper",
+"categories": [
+"Active",
+"Jungle",
+"Lane",
+"Trinket",
+"Vision"
+]
+},
+{
+"id": 3349,
+"name": "Lucent Singularity",
+"categories": [
+"Active",
+"Jungle",
+"Lane",
+"Trinket",
+"Vision"
+]
+},
+{
+"id": 3363,
+"name": "Farsight Alteration",
+"categories": [
+"Active",
+"Trinket",
+"Vision"
+]
+},
+{
+"id": 3364,
+"name": "Oracle Lens",
+"categories": [
+"Active",
+"Trinket",
+"Vision"
+]
+},
+{
+"id": 3398,
+"name": "Small Party Favor",
+"categories": [
+"Consumable",
+"GoldPer"
+]
+},
+{
+"id": 3399,
+"name": "Party Favor",
+"categories": [
+"Consumable",
+"GoldPer"
+]
+},
+{
+"id": 3400,
+"name": "Your Cut",
+"categories": [
+"Consumable",
+"GoldPer"
+]
+},
+{
+"id": 3430,
+"name": "Rite Of Ruin",
+"categories": [
+"CriticalStrike",
+"SpellDamage",
+"CooldownReduction"
+]
+},
+{
+"id": 3504,
+"name": "Ardent Censer",
+"categories": [
+"AttackSpeed",
+"SpellDamage",
+"ManaRegen",
+"NonbootsMovement"
+]
+},
+{
+"id": 3508,
+"name": "Essence Reaver",
+"categories": [
+"Damage",
+"CriticalStrike",
+"ManaRegen",
+"CooldownReduction",
+"OnHit",
+"AbilityHaste"
+]
+},
+{
+"id": 3513,
+"name": "Eye of the Herald",
+"categories": [
+"Trinket",
+"Active"
+]
+},
+{
+"id": 3599,
+"name": "Kalista's Black Spear",
+"categories": [
+"Consumable"
+]
+},
+{
+"id": 3600,
+"name": "Kalista's Black Spear",
+"categories": [
+"Consumable"
+]
+},
+{
+"id": 3742,
+"name": "Dead Man's Plate",
+"categories": [
+"Health",
+"Armor",
+"Slow",
+"NonbootsMovement"
+]
+},
+{
+"id": 3748,
+"name": "Titanic Hydra",
+"categories": [
+"Health",
+"HealthRegen",
+"Damage",
+"OnHit"
+]
+},
+{
+"id": 3801,
+"name": "Crystalline Bracer",
+"categories": [
+"Health",
+"HealthRegen"
+]
+},
+{
+"id": 3802,
+"name": "Lost Chapter",
+"categories": [
+"SpellDamage",
+"Mana",
+"ManaRegen",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 3803,
+"name": "Catalyst of Aeons",
+"categories": [
+"Health",
+"HealthRegen",
+"Mana",
+"ManaRegen"
+]
+},
+{
+"id": 3814,
+"name": "Edge of Night",
+"categories": [
+"Health",
+"Damage",
+"ArmorPenetration"
+]
+},
+{
+"id": 3850,
+"name": "Spellthief's Edge",
+"categories": [
+"Health",
+"SpellDamage",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3851,
+"name": "Frostfang",
+"categories": [
+"GoldPer",
+"Lane",
+"ManaRegen",
+"SpellDamage"
+]
+},
+{
+"id": 3853,
+"name": "Shard of True Ice",
+"categories": [
+"GoldPer",
+"Lane",
+"ManaRegen",
+"SpellDamage"
+]
+},
+{
+"id": 3854,
+"name": "Steel Shoulderguards",
+"categories": [
+"Health",
+"HealthRegen",
+"Damage",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3855,
+"name": "Runesteel Spaulders",
+"categories": [
+"Health",
+"HealthRegen",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3857,
+"name": "Pauldrons of Whiterock",
+"categories": [
+"Health",
+"HealthRegen",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3858,
+"name": "Relic Shield",
+"categories": [
+"Health",
+"HealthRegen",
+"SpellDamage",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3859,
+"name": "Targon's Buckler",
+"categories": [
+"Health",
+"HealthRegen",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3860,
+"name": "Bulwark of the Mountain",
+"categories": [
+"Health",
+"HealthRegen",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3862,
+"name": "Spectral Sickle",
+"categories": [
+"Health",
+"Damage",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3863,
+"name": "Harrowing Crescent",
+"categories": [
+"Health",
+"ManaRegen",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3864,
+"name": "Black Mist Scythe",
+"categories": [
+"Health",
+"ManaRegen",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3865,
+"name": "World Atlas",
+"categories": [
+"Health",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3866,
+"name": "Runic Compass",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3867,
+"name": "Bounty of Worlds",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3869,
+"name": "Celestial Opposition",
+"categories": [
+"Health",
+"HealthRegen",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3870,
+"name": "Dream Maker",
+"categories": [
+"Health",
+"HealthRegen",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3871,
+"name": "Zaz'Zak's Realmspike",
+"categories": [
+"Health",
+"HealthRegen",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3876,
+"name": "Solstice Sleigh",
+"categories": [
+"Health",
+"HealthRegen",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3877,
+"name": "Bloodsong",
+"categories": [
+"Health",
+"HealthRegen",
+"ManaRegen",
+"Vision",
+"GoldPer",
+"Lane"
+]
+},
+{
+"id": 3901,
+"name": "<rarityLegendary>Fire at Will</rarityLegendary><br><subtitleLeft> <silver>500 Silver Serpents</silver></subtitleLeft>",
+"categories": []
+},
+{
+"id": 3902,
+"name": "<rarityLegendary>Death's Daughter</rarityLegendary><br><subtitleLeft> <silver>500 Silver Serpents</silver></subtitleLeft>",
+"categories": []
+},
+{
+"id": 3903,
+"name": "<rarityLegendary>Raise Morale</rarityLegendary><br><subtitleLeft> <silver>500 Silver Serpents</silver></subtitleLeft>",
+"categories": []
+},
+{
+"id": 3916,
+"name": "Oblivion Orb",
+"categories": [
+"SpellDamage"
+]
+},
+{
+"id": 4003,
+"name": "Lifeline",
+"categories": [
+"Damage",
+"NonbootsMovement",
+"ArmorPenetration"
+]
+},
+{
+"id": 4004,
+"name": "Spectral Cutlass",
+"categories": [
+"Damage",
+"NonbootsMovement",
+"ArmorPenetration"
+]
+},
+{
+"id": 4005,
+"name": "Imperial Mandate",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 4010,
+"name": "Bloodletter's Curse",
+"categories": [
+"SpellBlock",
+"SpellDamage",
+"CooldownReduction",
+"MagicPenetration"
+]
+},
+{
+"id": 4011,
+"name": "Sword of Blossoming Dawn",
+"categories": [
+"Health",
+"SpellDamage",
+"CooldownReduction",
+"OnHit",
+"AbilityHaste"
+]
+},
+{
+"id": 4012,
+"name": "Sin Eater",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"Tenacity"
+]
+},
+{
+"id": 4013,
+"name": "Lightning Braid",
+"categories": [
+"SpellBlock",
+"Armor",
+"SpellDamage",
+"Tenacity"
+]
+},
+{
+"id": 4014,
+"name": "Frozen Mallet",
+"categories": [
+"Health",
+"Damage",
+"AttackSpeed",
+"Slow"
+]
+},
+{
+"id": 4015,
+"name": "Perplexity",
+"categories": [
+"SpellDamage",
+"CooldownReduction",
+"NonbootsMovement",
+"MagicPenetration",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 4016,
+"name": "Wordless Promise",
+"categories": [
+"SpellDamage",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 4017,
+"name": "Hellfire Hatchet",
+"categories": [
+"Damage",
+"ArmorPenetration"
+]
+},
+{
+"id": 4401,
+"name": "Force of Nature",
+"categories": [
+"Health",
+"SpellBlock",
+"NonbootsMovement"
+]
+},
+{
+"id": 4402,
+"name": "Innervating Locket",
+"categories": [
+"Health",
+"Damage",
+"Mana",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 4403,
+"name": "The Golden Spatula",
+"categories": [
+"Health",
+"SpellBlock",
+"HealthRegen",
+"Armor",
+"Damage",
+"CriticalStrike",
+"AttackSpeed",
+"LifeSteal",
+"SpellDamage",
+"Mana",
+"ManaRegen",
+"CooldownReduction",
+"NonbootsMovement"
+]
+},
+{
+"id": 4628,
+"name": "Horizon Focus",
+"categories": [
+"SpellDamage",
+"AbilityHaste"
+]
+},
+{
+"id": 4629,
+"name": "Cosmic Drive",
+"categories": [
+"Health",
+"SpellDamage",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 4630,
+"name": "Blighting Jewel",
+"categories": [
+"MagicPenetration",
+"SpellDamage"
+]
+},
+{
+"id": 4632,
+"name": "Verdant Barrier",
+"categories": [
+"SpellBlock",
+"SpellDamage"
+]
+},
+{
+"id": 4633,
+"name": "Riftmaker",
+"categories": [
+"Health",
+"SpellDamage",
+"CooldownReduction",
+"SpellVamp"
+]
+},
+{
+"id": 4635,
+"name": "Leeching Leer",
+"categories": [
+"Health",
+"SpellDamage",
+"SpellVamp"
+]
+},
+{
+"id": 4636,
+"name": "Night Harvester",
+"categories": [
+"Health",
+"SpellDamage",
+"CooldownReduction",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 4637,
+"name": "Demonic Embrace",
+"categories": [
+"Health",
+"SpellDamage"
+]
+},
+{
+"id": 4638,
+"name": "Watchful Wardstone",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"Vision",
+"Active",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 4641,
+"name": "Stirring Wardstone",
+"categories": [
+"Health",
+"Damage",
+"SpellDamage",
+"ManaRegen",
+"Vision",
+"Active",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 4642,
+"name": "Bandleglass Mirror",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 4643,
+"name": "Vigilant Wardstone",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"Vision",
+"Active",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 4644,
+"name": "Crown of the Shattered Queen",
+"categories": [
+"Health",
+"SpellDamage",
+"Mana",
+"NonbootsMovement",
+"AbilityHaste"
+]
+},
+{
+"id": 4645,
+"name": "Shadowflame",
+"categories": [
+"SpellDamage",
+"MagicPenetration"
+]
+},
+{
+"id": 4646,
+"name": "Stormsurge",
+"categories": [
+"SpellDamage",
+"GoldPer",
+"NonbootsMovement",
+"MagicPenetration"
+]
+},
+{
+"id": 6029,
+"name": "Ironspike Whip",
+"categories": [
+"Damage",
+"Active"
+]
+},
+{
+"id": 6032,
+"name": "Stat Bonus",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"Damage",
+"CriticalStrike",
+"AttackSpeed",
+"SpellDamage",
+"Mana",
+"Consumable",
+"CooldownReduction",
+"SpellVamp",
+"NonbootsMovement",
+"Tenacity",
+"MagicPenetration",
+"ArmorPenetration",
+"MagicResist",
+"AbilityHaste"
+]
+},
+{
+"id": 6035,
+"name": "Silvermere Dawn",
+"categories": [
+"Health",
+"SpellBlock",
+"Damage",
+"Active",
+"Tenacity"
+]
+},
+{
+"id": 6333,
+"name": "Death's Dance",
+"categories": [
+"Armor",
+"Damage",
+"AbilityHaste"
+]
+},
+{
+"id": 6609,
+"name": "Chempunk Chainsword",
+"categories": [
+"Health",
+"Damage",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 6610,
+"name": "Sundered Sky",
+"categories": [
+"Health",
+"Damage",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 6616,
+"name": "Staff of Flowing Water",
+"categories": [
+"SpellDamage",
+"ManaRegen",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 6617,
+"name": "Moonstone Renewer",
+"categories": [
+"Health",
+"SpellDamage",
+"ManaRegen",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 6620,
+"name": "Echoes of Helia",
+"categories": [
+"Health",
+"SpellDamage",
+"ManaRegen",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 6621,
+"name": "Dawncore",
+"categories": [
+"SpellDamage",
+"ManaRegen"
+]
+},
+{
+"id": 6630,
+"name": "Goredrinker",
+"categories": [
+"Health",
+"Damage",
+"LifeSteal",
+"Active",
+"CooldownReduction",
+"SpellVamp",
+"AbilityHaste"
+]
+},
+{
+"id": 6631,
+"name": "Stridebreaker",
+"categories": [
+"Health",
+"Damage",
+"AttackSpeed",
+"Slow"
+]
+},
+{
+"id": 6632,
+"name": "Divine Sunderer",
+"categories": [
+"Health",
+"Damage",
+"CooldownReduction",
+"OnHit",
+"MagicPenetration",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6653,
+"name": "Liandry's Torment",
+"categories": [
+"Health",
+"SpellDamage"
+]
+},
+{
+"id": 6655,
+"name": "Luden's Echo",
+"categories": [
+"SpellDamage",
+"Mana",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 6656,
+"name": "Everfrost",
+"categories": [
+"Health",
+"SpellDamage",
+"Mana",
+"Active",
+"CooldownReduction",
+"Slow",
+"AbilityHaste"
+]
+},
+{
+"id": 6657,
+"name": "Rod of Ages",
+"categories": [
+"Health",
+"HealthRegen",
+"SpellDamage",
+"Mana",
+"ManaRegen"
+]
+},
+{
+"id": 6660,
+"name": "Bami's Cinder",
+"categories": [
+"Health",
+"AbilityHaste"
+]
+},
+{
+"id": 6662,
+"name": "Iceborn Gauntlet",
+"categories": [
+"Health",
+"Armor",
+"CooldownReduction",
+"Slow",
+"OnHit",
+"AbilityHaste"
+]
+},
+{
+"id": 6664,
+"name": "Hollow Radiance",
+"categories": [
+"Health",
+"SpellBlock",
+"HealthRegen",
+"Aura",
+"MagicResist",
+"AbilityHaste"
+]
+},
+{
+"id": 6665,
+"name": "Jak'Sho, The Protean",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"MagicResist"
+]
+},
+{
+"id": 6667,
+"name": "Radiant Virtue",
+"categories": [
+"Health",
+"SpellBlock",
+"Armor",
+"Aura",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 6670,
+"name": "Noonquiver",
+"categories": [
+"Damage",
+"CriticalStrike"
+]
+},
+{
+"id": 6671,
+"name": "Galeforce",
+"categories": [
+"Damage",
+"CriticalStrike",
+"AttackSpeed",
+"Active",
+"NonbootsMovement"
+]
+},
+{
+"id": 6672,
+"name": "Kraken Slayer",
+"categories": [
+"Damage",
+"AttackSpeed",
+"OnHit",
+"NonbootsMovement"
+]
+},
+{
+"id": 6673,
+"name": "Immortal Shieldbow",
+"categories": [
+"Damage",
+"CriticalStrike"
+]
+},
+{
+"id": 6675,
+"name": "Navori Flickerblade",
+"categories": [
+"CriticalStrike",
+"AttackSpeed",
+"NonbootsMovement"
+]
+},
+{
+"id": 6676,
+"name": "The Collector",
+"categories": [
+"Damage",
+"CriticalStrike",
+"ArmorPenetration"
+]
+},
+{
+"id": 6677,
+"name": "Rageknife",
+"categories": [
+"AttackSpeed",
+"OnHit"
+]
+},
+{
+"id": 6690,
+"name": "Rectrix",
+"categories": [
+"Damage",
+"NonbootsMovement"
+]
+},
+{
+"id": 6691,
+"name": "Duskblade of Draktharr",
+"categories": [
+"Damage",
+"Stealth",
+"CooldownReduction",
+"Slow",
+"NonbootsMovement",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6692,
+"name": "Eclipse",
+"categories": [
+"Damage",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 6693,
+"name": "Prowler's Claw",
+"categories": [
+"Damage",
+"CooldownReduction",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6694,
+"name": "Serylda's Grudge",
+"categories": [
+"Damage",
+"CooldownReduction",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6695,
+"name": "Serpent's Fang",
+"categories": [
+"Damage",
+"ArmorPenetration"
+]
+},
+{
+"id": 6696,
+"name": "Axiom Arc",
+"categories": [
+"Damage",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6697,
+"name": "Hubris",
+"categories": [
+"Damage",
+"Active",
+"CooldownReduction",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6698,
+"name": "Profane Hydra",
+"categories": [
+"Damage",
+"Active",
+"CooldownReduction",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6699,
+"name": "Voltaic Cyclosword",
+"categories": [
+"Damage",
+"Active",
+"CooldownReduction",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6700,
+"name": "Shield of the Rakkor",
+"categories": [
+"Armor",
+"Damage",
+"Active",
+"CooldownReduction",
+"ArmorPenetration",
+"AbilityHaste"
+]
+},
+{
+"id": 6701,
+"name": "Opportunity",
+"categories": [
+"Damage",
+"Active",
+"NonbootsMovement",
+"ArmorPenetration"
+]
+},
+{
+"id": 6702,
+"name": "Scouting Ahead",
+"categories": [
+"Active",
+"Jungle",
+"Lane",
+"Trinket",
+"Vision"
+]
+},
+{
+"id": 7050,
+"name": "Gangplank Placeholder",
+"categories": []
+},
+{
+"id": 8001,
+"name": "Anathema's Chains",
+"categories": [
+"Health",
+"Active",
+"CooldownReduction",
+"AbilityHaste"
+]
+},
+{
+"id": 8010,
+"name": "Bloodletter's Curse",
+"categories": [
+"Health",
+"SpellDamage",
+"CooldownReduction",
+"MagicPenetration"
+]
+},
+{
+"id": 8020,
+"name": "Abyssal Mask",
+"categories": [
+"Health",
+"SpellBlock",
+"CooldownReduction",
+"MagicResist",
+"AbilityHaste"
+]
+},
+{
+"id": 9168,
+"name": "Locked Weapon Slot",
+"categories": []
+},
+{
+"id": 9171,
+"name": "Cyclonic Slicers",
+"categories": []
+},
+{
+"id": 9172,
+"name": "YuumiBot",
+"categories": []
+},
+{
+"id": 9173,
+"name": "Radiant Field",
+"categories": []
+},
+{
+"id": 9174,
+"name": "Statikk Sword",
+"categories": []
+},
+{
+"id": 9175,
+"name": "Lioness's Lament",
+"categories": []
+},
+{
+"id": 9176,
+"name": "Gatling Bunny-Guns",
+"categories": []
+},
+{
+"id": 9177,
+"name": "Searing Shortbow",
+"categories": []
+},
+{
+"id": 9178,
+"name": "The Annihilator",
+"categories": []
+},
+{
+"id": 9179,
+"name": "Battle Bunny Crossbow",
+"categories": []
+},
+{
+"id": 9180,
+"name": "UwU Blaster",
+"categories": []
+},
+{
+"id": 9181,
+"name": "Vortex Glove",
+"categories": []
+},
+{
+"id": 9183,
+"name": "Blade-o-rang",
+"categories": []
+},
+{
+"id": 9184,
+"name": "Bunny Mega-Blast",
+"categories": []
+},
+{
+"id": 9185,
+"name": "Anti-Shark Sea Mine",
+"categories": []
+},
+{
+"id": 9187,
+"name": "T.I.B.B.E.R.S",
+"categories": []
+},
+{
+"id": 9188,
+"name": "Ani-Mines",
+"categories": []
+},
+{
+"id": 9189,
+"name": "Final City Transit",
+"categories": []
+},
+{
+"id": 9190,
+"name": "Echoing Batblades",
+"categories": []
+},
+{
+"id": 9192,
+"name": "Paw Print Poisoner",
+"categories": []
+},
+{
+"id": 9193,
+"name": "Iceblast Armor",
+"categories": []
+},
+{
+"id": 9271,
+"name": "Unceasing Cyclone",
+"categories": []
+},
+{
+"id": 9272,
+"name": "YuumiBot_Final_FINAL",
+"categories": []
+},
+{
+"id": 9273,
+"name": "Explosive Embrace",
+"categories": []
+},
+{
+"id": 9274,
+"name": "Prumbis's Electrocarver",
+"categories": []
+},
+{
+"id": 9275,
+"name": "Enveloping Light",
+"categories": []
+},
+{
+"id": 9276,
+"name": "Double Bun-Bun Barrage",
+"categories": []
+},
+{
+"id": 9277,
+"name": "Evolved Embershot",
+"categories": []
+},
+{
+"id": 9278,
+"name": "Animapocalypse",
+"categories": []
+},
+{
+"id": 9279,
+"name": "Bunny Prime Ballista",
+"categories": []
+},
+{
+"id": 9280,
+"name": "OwO Blaster",
+"categories": []
+},
+{
+"id": 9281,
+"name": "Tempest's Gauntlet",
+"categories": []
+},
+{
+"id": 9283,
+"name": "Quad-o-rang",
+"categories": []
+},
+{
+"id": 9284,
+"name": "Rapid Rabbit Raindown",
+"categories": []
+},
+{
+"id": 9285,
+"name": "Neverending Mobstomper",
+"categories": []
+},
+{
+"id": 9287,
+"name": "T.I.B.B.E.R.S (B.E.E.G Edition)",
+"categories": []
+},
+{
+"id": 9288,
+"name": "Jinx's Tri-Namite",
+"categories": []
+},
+{
+"id": 9289,
+"name": "FC Limited Express",
+"categories": []
+},
+{
+"id": 9290,
+"name": "Vayne's Chromablades",
+"categories": []
+},
+{
+"id": 9292,
+"name": "Bearfoot Chem-Dispenser",
+"categories": []
+},
+{
+"id": 9293,
+"name": "Deep Freeze",
+"categories": []
+},
+{
+"id": 9300,
+"name": "Meow Meow",
+"categories": []
+},
+{
+"id": 9301,
+"name": "Shield Slam",
+"categories": []
+},
+{
+"id": 9302,
+"name": "Sound Wave",
+"categories": []
+},
+{
+"id": 9303,
+"name": "Pillory Swipe",
+"categories": []
+},
+{
+"id": 9304,
+"name": "Steel Tempest",
+"categories": []
+},
+{
+"id": 9305,
+"name": "Tentacle Slam",
+"categories": []
+},
+{
+"id": 9306,
+"name": "Winged Dagger",
+"categories": []
+},
+{
+"id": 9307,
+"name": "Guiding Hex",
+"categories": []
+},
+{
+"id": 9308,
+"name": "Bunny Hop",
+"categories": []
+},
+{
+"id": 9400,
+"name": "Battle Cat Barrage",
+"categories": []
+},
+{
+"id": 9401,
+"name": "Light of the Lion",
+"categories": []
+},
+{
+"id": 9402,
+"name": "Anima Echo",
+"categories": []
+},
+{
+"id": 9403,
+"name": "Savage Slice",
+"categories": []
+},
+{
+"id": 9404,
+"name": "Wandering Storms",
+"categories": []
+},
+{
+"id": 9405,
+"name": "Grizzly Smash",
+"categories": []
+},
+{
+"id": 9406,
+"name": "Lover's Ricochet",
+"categories": []
+},
+{
+"id": 9407,
+"name": "Hopped-Up Hex",
+"categories": []
+},
+{
+"id": 9408,
+"name": "Carrot Crash",
+"categories": []
+}
+]

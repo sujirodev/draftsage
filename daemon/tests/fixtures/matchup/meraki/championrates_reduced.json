@@ -1,0 +1,95 @@
+{
+ "_source": {
+  "url": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/championrates.json",
+  "date": "2026-12-22",
+  "reduced": "so 5 campeoes"
+ },
+ "patch": "16.3",
+ "data": {
+  "157": {
+   "TOP": {
+    "playRate": 1.459
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 4.93
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "82": {
+   "TOP": {
+    "playRate": 2.648
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "92": {
+   "TOP": {
+    "playRate": 2.396
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "1": {
+   "TOP": {
+    "playRate": 0
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0.595
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  },
+  "2": {
+   "TOP": {
+    "playRate": 0.961
+   },
+   "JUNGLE": {
+    "playRate": 0
+   },
+   "MIDDLE": {
+    "playRate": 0
+   },
+   "BOTTOM": {
+    "playRate": 0
+   },
+   "UTILITY": {
+    "playRate": 0
+   }
+  }
+ }
+}

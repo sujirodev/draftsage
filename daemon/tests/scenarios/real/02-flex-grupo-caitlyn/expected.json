@@ -1,0 +1,179 @@
+{
+ "fases": [
+  "Lobby",
+  "Matchmaking",
+  "Lobby",
+  "Matchmaking",
+  "Lobby",
+  "Matchmaking",
+  "ReadyCheck",
+  "ChampSelect",
+  "GameStart",
+  "InProgress",
+  "WaitingForStats",
+  "PreEndOfGame",
+  "EndOfGame"
+ ],
+ "champ_select": {
+  "queue_kind": "ranked_flex",
+  "local_cell_id": 5,
+  "posicoes": [
+   "bottom"
+  ],
+  "campeao_travado": 51
+ },
+ "matchup_final": {
+  "my_position": "bottom",
+  "my_champion_id": 51,
+  "opponent_id": 145,
+  "source": "opgg_mcp",
+  "scope": "matchup"
+ },
+ "acoes": [
+  {
+   "t": 422105,
+   "kind": "runes",
+   "origin": "feature",
+   "details": {
+    "page_id": 643429350,
+    "mode": "updated"
+   }
+  },
+  {
+   "t": 422349,
+   "kind": "spells",
+   "origin": "feature",
+   "details": {
+    "spell1_id": 4,
+    "spell2_id": 21
+   }
+  },
+  {
+   "t": 422483,
+   "kind": "item_sets",
+   "origin": "feature",
+   "details": {
+    "uid": "draftsage-51-bottom",
+    "sets": 3
+   }
+  }
+ ],
+ "sugestoes": [
+  {
+   "t": 341763,
+   "action_type": "ban",
+   "sources": [],
+   "champion_ids": []
+  },
+  {
+   "t": 379156,
+   "action_type": "pick",
+   "sources": [
+    "ranker"
+   ],
+   "champion_ids": [
+    75,
+    51,
+    58
+   ]
+  },
+  {
+   "t": 386842,
+   "action_type": "pick",
+   "sources": [
+    "advisor"
+   ],
+   "champion_ids": [
+    75,
+    51,
+    58
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "t": 418281,
+   "status": "loading",
+   "champion_id": null,
+   "position": null,
+   "source": null
+  },
+  {
+   "t": 421473,
+   "status": "ready",
+   "champion_id": 51,
+   "position": "bottom",
+   "source": "opgg_mcp"
+  },
+  {
+   "t": 516835,
+   "status": "idle",
+   "champion_id": null,
+   "position": null,
+   "source": null
+  }
+ ],
+ "matchup": [
+  {
+   "t": 341887,
+   "status": "waiting_enemies",
+   "my_position": "bottom",
+   "position_source": "assigned",
+   "my_champion_id": null,
+   "opponent_id": null,
+   "source": null,
+   "scope": null
+  },
+  {
+   "t": 396698,
+   "status": "uncertain",
+   "my_position": "bottom",
+   "position_source": "assigned",
+   "my_champion_id": null,
+   "opponent_id": null,
+   "source": null,
+   "scope": null
+  },
+  {
+   "t": 420144,
+   "status": "uncertain",
+   "my_position": "bottom",
+   "position_source": "assigned",
+   "my_champion_id": 51,
+   "opponent_id": null,
+   "source": null,
+   "scope": null
+  },
+  {
+   "t": 444647,
+   "status": "loading",
+   "my_position": "bottom",
+   "position_source": "assigned",
+   "my_champion_id": 51,
+   "opponent_id": 145,
+   "source": null,
+   "scope": null
+  },
+  {
+   "t": 449933,
+   "status": "ready",
+   "my_position": "bottom",
+   "position_source": "assigned",
+   "my_champion_id": 51,
+   "opponent_id": 145,
+   "source": "opgg_mcp",
+   "scope": "matchup"
+  }
+ ],
+ "cenario": "02-flex-grupo-caitlyn",
+ "inicio_utc": "2026-12-22T16:18:45Z",
+ "auto_accept": {
+  "daemon_aceitou": false,
+  "aceite_manual_ms": 1516,
+  "obs": "Daemon agendou e pulou com ready_check_over: usuario aceitou antes (AJ-10)."
+ },
+ "notas": [
+  "Flex (440) em grupo: amigos entram, rota muda no lobby, duas filas canceladas.",
+  "Rota bottom, lock Caitlyn (51); matchup vs Kai'Sa (145): parser Lolalytics quebrou (startSet vazio, AJ-09, corrigido em 9d568a9) e fallback OP.GG."
+ ]
+}
