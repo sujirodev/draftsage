@@ -160,6 +160,20 @@ def test_find_leaks_acha_valor_real() -> None:
     assert find_leaks({"n": 412, "s": "top"}, reals) == []
 
 
+def test_real_values_ignora_valores_falsos_do_log_do_replay(tmp_path: Path) -> None:
+    """Validacao do lote 1: o daemon.jsonl da gravacao pega o log do daemon em replay, com os
+    valores falsos dos cenarios; eles nao podem contar como reais."""
+    (tmp_path / "lcu.jsonl").write_text("", encoding="utf-8")
+    (tmp_path / "live.jsonl").write_text("", encoding="utf-8")
+    fake = {"puuid": "00000000-0000-4000-a000-000000000002", "summonerId": 9100003}
+    real = {"puuid": PUUID, "summonerId": 1234567}
+    lines = [json.dumps({"msg": {"data": [fake, real]}})]
+    (tmp_path / "daemon.jsonl").write_text("\n".join(lines), encoding="utf-8")
+    reals = real_values(tmp_path)
+    assert PUUID in reals.exact and 1234567 in reals.ids
+    assert fake["puuid"] not in reals.exact and 9100003 not in reals.ids
+
+
 def test_slim_resume_fim_de_jogo_e_sessao_do_gameflow() -> None:
     eog = {
         "gameId": 1,

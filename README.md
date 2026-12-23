@@ -80,6 +80,15 @@ uv run mypy
 uv run pytest -m live -s  # precisa do client aberto; ver tests/live
 ```
 
+Progresso e previsao de fim (AJ-31): a suite grava `daemon/.test-progress.json` a cada teste e
+o painel grava `painel/.test-progress.json`. Em segundo plano, rode com saida sem buffer e
+acompanhe pelo script:
+
+```powershell
+$env:PYTHONUNBUFFERED = '1'; uv run pytest -q > pytest.log
+pwsh scripts/test-progress.ps1 -Watch   # daemon 212/431 (49%), 0 falhas, faltam ~1min30s, ...
+```
+
 ## Painel
 
 ```powershell

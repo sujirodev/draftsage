@@ -204,8 +204,12 @@ class ReplayPlayer:
         self.pause_at_ms = pause_at_ms
         self.writes_file = writes_file
         self.subscribe_timeout_s = subscribe_timeout_s
-        self.items = self._timeline([normalize(i) for i in items])
-        self.duration_ms = self.items[-1].t if self.items else 0
+        norm = [normalize(i) for i in items]
+        # A linha interna comeca no primeiro evento; `t_ms`, `--pausar-em` e seek usam o `t` do
+        # cenario (o do README), por isso somam/subtraem `t0`.
+        self.t0 = int(norm[0]["t"]) if norm else 0
+        self.items = self._timeline(norm)
+        self.duration_ms = self.t0 + (self.items[-1].t if self.items else 0)
         self.status: Status = "waiting"
         self.idx = 0
         self._paused = False
@@ -223,7 +227,7 @@ class ReplayPlayer:
         c = 0.0
         for it in items:
             if out:
-                gap = it["t"] - out[-1].t
+                gap = it["t"] - t0 - out[-1].t
                 c += gap if self.max_gap_ms is None else min(gap, self.max_gap_ms)
             out.append(_Item(it["t"] - t0, c, it))
         return out
@@ -249,7 +253,7 @@ class ReplayPlayer:
                 frac = (c - prev.c) / span if span > 0 else 1.0
                 return int(prev.t + frac * (it.t - prev.t))
             prev = it
-        return self.duration_ms
+        return self.items[-1].t
 
     def _t_to_c(self, t: int) -> float:
         if not self.items or t <= 0:
@@ -263,7 +267,7 @@ class ReplayPlayer:
 
     @property
     def t_ms(self) -> int:
-        return self._c_to_t(self._cpos())
+        return self.t0 + self._c_to_t(self._cpos())
 
     def info(self) -> dict[str, Any]:
         return {
@@ -333,7 +337,7 @@ class ReplayPlayer:
     async def _step(self) -> float | None:
         """Aplica o que ja venceu; devolve quanto esperar (None = ate um controle)."""
         c = self._cpos()
-        stop_c = self._t_to_c(self.pause_at_ms) if self.pause_at_ms is not None else None
+        stop_c = self._t_to_c(self.pause_at_ms - self.t0) if self.pause_at_ms is not None else None
         if stop_c is not None and c >= stop_c:
             c = stop_c
         while self.idx < len(self.items) and self.items[self.idx].c <= c:
@@ -388,7 +392,7 @@ class ReplayPlayer:
             paused = self._paused or self.status == "finished"
             if target < self.t_ms:
                 await self._restart_locked()
-            c = self._t_to_c(target)
+            c = self._t_to_c(target - self.t0)
             while self.idx < len(self.items) and self.items[self.idx].c <= c:
                 await apply_item(self.fake, self.items[self.idx].raw, frozenset())
                 self.idx += 1

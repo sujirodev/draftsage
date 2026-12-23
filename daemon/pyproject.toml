@@ -74,6 +74,8 @@ asyncio_mode = "strict"
 asyncio_default_fixture_loop_scope = "function"
 timeout = 30
 addopts = "-m 'not live and not tls'"
+# Saida por arquivo com percentual; em segundo plano rode com PYTHONUNBUFFERED=1 (AJ-31).
+console_output_style = "progress"
 markers = [
     "live: precisa do client do League aberto",
     "tls: integracao com FakeLcu sobre TLS real",
