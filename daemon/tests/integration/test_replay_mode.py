@@ -81,13 +81,16 @@ async def replay_daemon(tmp_path: Path, args: Any) -> AsyncIterator[Replaying]:
             sock.close()
 
 
-def small_scenario(tmp_path: Path) -> Path:
+def small_scenario(tmp_path: Path, offset_ms: int = 0) -> Path:
     """Cenario sintetico: Lobby (0 s), Matchmaking (10 s), Lobby (20 s), EndOfGame (30 s)."""
     d = tmp_path / "99-sintetico"
     d.mkdir()
     rest = {"/lol-summoner/v1/current-summoner": {"summonerId": 123}}
     (d / "snapshot.json").write_text(json.dumps({"rest": rest}), encoding="utf-8")
-    phases = [(0, "Lobby"), (10000, "Matchmaking"), (20000, "Lobby"), (30000, "EndOfGame")]
+    phases = [
+        (t + offset_ms, p)
+        for t, p in [(0, "Lobby"), (10000, "Matchmaking"), (20000, "Lobby"), (30000, "EndOfGame")]
+    ]
     lines = [
         json.dumps({"t": t, "kind": "wamp", "uri": PHASE, "eventType": "Update", "data": p})
         for t, p in phases
@@ -109,9 +112,11 @@ async def test_run_replay_expoe_modo_e_nao_escreve_na_lcu(
         "--replay",
         str(REAL / slug),
         "--velocidade",
-        "100",
+        "25",
         "--pausa-max-ms",
         "2500",
+        "--pausar-em",
+        "2:50",
         "--escritas",
         str(writes_file),
     )
@@ -119,10 +124,23 @@ async def test_run_replay_expoe_modo_e_nao_escreve_na_lcu(
         health = (await r.api.get("/v1/health")).json()
         assert health["mode"] == "replay"
         assert health["replay"]["scenario"] == slug
-        assert health["replay"]["speed"] == 100
+        assert health["replay"]["speed"] == 25
 
-        await until(lambda: r.player.status == "finished", within=40)
+        # AJ-24: a 25x a champ select dura ~1 s real depois do lock e o import podia ser
+        # interrompido pelo fim dela em CI lento. Pausa logo depois do lock (166,7 s), espera o
+        # import inteiro chegar ao FakeLcu e so entao continua ate o fim.
         fake = r.player.fake
+        await until(lambda: r.player.status == "paused", within=30)
+
+        def imported() -> bool:
+            uris = {(w["method"], w["uri"]) for w in fake.writes}
+            return ("PATCH", "/lol-champ-select/v1/session/my-selection") in uris and any(
+                w["uri"].startswith("/lol-item-sets/") for w in fake.writes
+            )
+
+        await until(imported, within=30)
+        assert (await r.api.post("/v1/dev/replay/resume")).json()["status"] == "playing"
+        await until(lambda: r.player.status == "finished", within=40)
         connector = r.core.connector
         assert connector is not None and isinstance(connector.watch, ReplayWatch)
         assert connector.http is not None
@@ -190,6 +208,20 @@ async def test_pausar_em_congela_no_instante(tmp_path: Path) -> None:
         info = (await r.api.get("/v1/dev/replay")).json()
         assert (info["t_ms"], info["events"]) == (15000, 2)
         await until(lambda: r.phase() == "Matchmaking")
+
+
+async def test_tempo_do_selo_e_o_do_cenario_mesmo_sem_evento_em_zero(tmp_path: Path) -> None:
+    """Validacao do lote 1: o 01 comeca em t=38,9 s; `--pausar-em` e o selo usam o `t` do
+    cenario (o do README), nao o tempo desde o primeiro evento."""
+    args = run_args(
+        "--replay", str(small_scenario(tmp_path, 5000)), "--velocidade", "20", "--pausar-em", "0:12"
+    )
+    async with replay_daemon(tmp_path, args) as r:
+        await until(lambda: r.player.status == "paused", within=5)
+        info = (await r.api.get("/v1/dev/replay")).json()
+        assert (info["t_ms"], info["events"], info["duration_ms"]) == (12000, 1, 35000)
+        jumped = (await r.api.post("/v1/dev/replay/seek", json={"t_ms": 15000})).json()
+        assert (jumped["t_ms"], jumped["events"]) == (15000, 2)
 
 
 async def test_rotas_de_replay_fora_do_modo_replay(tmp_path: Path) -> None:

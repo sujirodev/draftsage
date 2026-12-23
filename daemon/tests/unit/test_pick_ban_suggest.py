@@ -326,3 +326,29 @@ async def test_aj04_recalculo_que_cai_no_ranqueador_mantem_o_advisor_que_chegou_
 async def _settle_loop() -> None:
     for _ in range(10):
         await asyncio.sleep(0)
+
+
+@pytest.mark.asyncio
+async def test_validacao_campeao_banido_ou_escolhido_sai_da_lista_mantida(tmp_path: Path) -> None:
+    """Validacao do lote 1 (cenarios 02 e 03): a lista de pickable da LCU nao tira banidos nem
+    escolhidos; a lista do advisor mantida no recalculo nao pode trazer esses campeoes."""
+    ctx = Context(settings=Settings(), paths=Paths(tmp_path))
+    feat = _feat(ctx, _QueueRanker("advisor", "ranker", "ranker"))
+    await ctx.state.set_slice("champ_select", _cs("top"))
+    assert (await feat.refresh() or {})["items"][0]["champion_id"] == 1
+
+    published: list[Any] = []
+    real = feat._publish
+
+    async def spy(value: Any) -> None:
+        published.append(value)
+        await real(value)
+
+    feat._publish = spy  # type: ignore[method-assign]
+    await ctx.state.set_slice("champ_select", _cs("top") | {"banned_champion_ids": [1]})
+    await feat.refresh()
+    await ctx.state.set_slice("champ_select", _cs("top") | {"enemy_champion_ids": [1]})
+    await feat.refresh()
+    ids = [i["champion_id"] for v in published if v for i in v["items"]]
+    assert 1 not in ids
+    assert ctx.state.snapshot.suggestions["items"][0]["champion_id"] == 3

@@ -13,6 +13,9 @@ from keyring.errors import PasswordDeleteError
 from draftsage.config.settings import Paths
 from draftsage.obs import redact
 
+# Progresso e ETA da suite em .test-progress.json (AJ-31); vale para qualquer selecao de testes.
+pytest_plugins = ["tests.progress_plugin"]
+
 
 class MemoryKeyring(KeyringBackend):
     priority = 1

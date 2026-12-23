@@ -28,3 +28,8 @@ lockfile
 *.key
 # gravacoes brutas de sessao (dados pessoais reais; so cenarios anonimizados entram)
 recordings/
+# progresso e duracoes das suites de teste (AJ-31)
+.test-progress.json
+.test-progress.json.*.tmp
+.test-durations.json
+.test-durations.json.*.tmp

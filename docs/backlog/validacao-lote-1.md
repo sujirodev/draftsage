@@ -150,3 +150,54 @@ Correcoes com teste automatico; falta ver no client:
 
 Para cada item: data, fila ou cenario usado, resultado (ok ou falhou) e, se falhou, o log do
 daemon (`logs/daemon.jsonl`) do intervalo. Item aprovado vira "feito" no `README.md` do backlog.
+
+## Resultado (2026-12-22 e 2026-12-23)
+
+Executado pelo agente com a maquina liberada pelo usuario (sem fila, sem Co-op vs IA, sem TFT).
+Daemon de dev do `main` (e831712, 36a7621), painel identico ao servido (sha256 af7dcab5...).
+Suite: daemon 434 passed, 2 xfailed (ruff e mypy limpos); painel 116 testes, typecheck e build ok.
+Escritas do replay: `%LOCALAPPDATA%\draftsage\logs\replay-<cenario>-escritas.jsonl`. Sala custom:
+`evidencias/validacao-lote1-custom-2026-12-23.log`. Runas e item sets da LCU real conferidos
+contra um snapshot antes e depois dos replays (iguais) e restaurados apos as salas custom.
+
+| Item | Resultado | Evidencia e observacoes |
+| --- | --- | --- |
+| Preparacao | ok | daemon normal (`mode: normal`), `ws.welcome` do painel a cada recarga da UX |
+| AJ-05 | ok (parcial) | `evidencias/AJ-05-selo-pausado.png` (so o estado pausado); pausar, continuar e reiniciar pela API do selo, nao pelos botoes (o clique por script no CEF nao chega); reiniciar volta ao primeiro evento (`t` do cenario, 00:10 no 04, correcao e831712); client real ficou no lobby; escritas so no FakeLcu (porta do FakeLcu no log, nenhuma na 16594); reiniciar o 03 na mesma champ select: NAO COMPROVADO (no `daemon.log`, depois do reinicio de 18:26:30Z a acao de pick ainda estava aberta as 18:26:45Z e o daemon parou as 18:26:55Z; nao ha prova de que o lock em t=185,8 foi tocado de novo, entao a falta de escrita nova nao mostra nada); `replay-voltar.ps1` ok |
+| AJ-02 | ok em replay | `AJ-02-sugestoes-ban-cenario01.png`, `AJ-02-intent-aliado-fora-picks-ia-cenario02.png`; sala custom 3110: bans vazios (bannable com 1 campeao), vira AJ-33; sem internet: NAO TESTADO |
+| AJ-03 | ok | `AJ-03-sugestoes-pick-suporte-cenario01.png`, `AJ-03-sugestoes-pick-topo-apos-troca-cenario01.png`; custom 3110 com top manual: Renekton, Yasuo, Zac |
+| AJ-04 | ok em replay | `AJ-04-atualizando-lista-ia-cenario02.png`, `AJ-04-lista-ia-apos-recalculo-cenario02.png`; resposta atrasada so em teste automatico |
+| AJ-06 | ok (custom 3110, Garen) | lock em top grava runas, feiticos e `draftsage-86-top`; middle reaplica (`[draftsage] Garen middle`); middle de novo nao escreve; volta para top reaplica; duas trocas rapidas terminam em top |
+| AJ-08 | ok | ranqueada (replay 01): `AJ-08-rota-manual-ignorada-ranqueada.png`; custom 3110: `position_source: manual` com `assignedPosition` utility |
+| AJ-10 e AJ-01 | ok | ao vivo pelo daemon: 2026-12-22 8 POSTs `ready-check/accept` 204 entre 19:06:24Z e 20:27:54Z (atraso 1,7 a 4,4 s) e ranqueada 2026-12-23 15:20:46Z (3629 ms); aba Funcoes: `AJ-10-ultimo-ready-check-aceito-ao-vivo.png`; replay 04 pausado em 00:59,5: POST de aceite no FakeLcu, `outcome: accepted`, 4494 ms (`AJ-10-replay04-aceito-pelo-draftsage.png`); aceite manual, recusa e funcao desligada ao vivo: NAO TESTADO (exigem fila real) |
+| AJ-11 | ok | `AJ-11-thresh-vs-yasuo-opgg-cenario01.png`; `matchup.no_data` da Lolalytics em 21:34:16Z, sem `invalid_payload`, consultas seguintes a Lolalytics com 200 |
+| AJ-13 | ok | `AJ-13-testar-aguardando.png`, `AJ-13-testar-resultado.png`; `POST /v1/advisor/test` em 2026-12-23: claude_cli, haiku, 3443 ms |
+| AJ-17 | ok no daemon | tres subidas do daemon: `advisor.status` lido por polling de `GET /v1/state` (nao no painel) foi `starting` e depois `ready` em 2 a 4 s, sem `disabled`; texto "iniciando"/"pronto" no painel: NAO COMPROVADO (sem print); reconfiguracao do advisor e item 4: NAO TESTADO |
+| AJ-25 | ok em replay e custom | Arena: `AJ-25-arena-ban-top3-cenario04.png`, `AJ-25-arena-pick-trio-cenario04.png`, `AJ-25-arena-lock-nautilus-cenario04.png`, so o item set `[draftsage] Nautilus Arena` (mapa 30), sem `/lol-perks` nem `my-selection`, sem `builds.provider_failed` no replay; ARAM: `AJ-25-aram-build-morgana-cenario05.png`; sala custom 3200 (fila listada como Available; 3210, 3220 e 3270 tambem): `mode` e `champ_select.mode` aram, queue 3200, game_mode ARAM, lock Morgana grava `[draftsage] Morgana ARAM` e `draftsage-25-aram` (mapa 12), feiticos 4 e 32 (sem Teleporte), import manual de Rift responde 409 `unsupported_mode`; tabela Por modo e troca de campeao em ARAM real: NAO TESTADO |
+| AJ-26 | ok ao vivo (usuario) | 2026-12-22 22:18:45Z: POST `/lol-lobby/v2/received-invitations/{id}/accept` 204, atraso 3159 ms, amigo marcado; replay 06: aceite so no FakeLcu; itens 4 a 7: NAO TESTADO (exigem outra pessoa) |
+| Revisao 1 e 2 | ok em replay | intent de aliado fora (cenario 02); Arena sem mudar bans no hover (cenario 04) |
+| Revisao 3 e 4 | NAO TESTADO | painel preso na aba Funcoes (clique por script nao chega ao CEF); convite exige outra pessoa |
+
+Achados: o teste de vazamento falhava porque o `daemon.jsonl` da gravacao (gravador ainda ligado)
+passou a ter o log do daemon em replay, com os valores falsos (36a7621); ready-check transitorio de
+sala custom aparece como "aceite recusado: policy_blocked" (AJ-32, o PolicyGuard barrou, nada
+escrito); bans vazios em sala custom (AJ-33). Na sala ARAM o cancelamento chegou tarde e o jogo
+abriu: fechado com WM_CLOSE, fase None.
+
+## Verificacao independente (2026-12-23)
+
+Conferencia das evidencias citadas acima, sem repetir a validacao.
+
+- Comprovado pelos arquivos: escritas do replay so no FakeLcu (portas 27425 e 29351 no
+  `daemon.log`; o log do client real fica em fase None nas janelas dos replays de hoje); AJ-06 e
+  AJ-25 ARAM custom (log `evidencias/validacao-lote1-custom-2026-12-23.log` e escritas na 16594 so
+  entre 18:12Z e 18:18Z); AJ-08 custom (`position_source: manual`); AJ-03 custom (58, 157, 154);
+  AJ-11 (`matchup.no_data` 21:34:16Z, Lolalytics seguinte com 200); AJ-10/AJ-01 (aceite real
+  15:20:46Z, 3629 ms, ranqueada 420; replay 04 17:57:07Z); AJ-26 (aceite 204 22:18:45Z, 3159 ms);
+  AJ-13 e AJ-25 Arena pelos prints.
+- Suite do daemon rodada de novo nesta verificacao: 434 passed, 2 skipped, 2 xfailed.
+- Rebaixado: AJ-05 passo 6 (reiniciar nao repete o import) e AJ-17 no painel, para NAO COMPROVADO.
+- Pagina de runas: o snapshot inicial (tirado as 17:43Z, depois da ranqueada) ja tinha a
+  643429350 `[draftsage] Morgana utili` como atual, porque o import da ranqueada das 15:22Z trocou a
+  pagina; a restauracao para esse estado bate com o snapshot. A pagina 2013571382 "Nasus" esta
+  intacta, mas nao e a atual.

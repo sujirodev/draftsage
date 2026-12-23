@@ -52,6 +52,18 @@ def _signature(cs: dict[str, Any], position: str | None) -> tuple[Any, ...]:
     )
 
 
+def _taken(cs: dict[str, Any]) -> set[int]:
+    """Campeoes que nao podem ser sugeridos: a lista de pickable da LCU nao tira banidos nem
+    escolhidos (visto nos cenarios 02 e 03 da validacao do lote 1)."""
+    keys = (
+        "ally_champion_ids",
+        "ally_pick_intent_ids",
+        "enemy_champion_ids",
+        "banned_champion_ids",
+    )
+    return {int(c) for k in keys for c in cs.get(k) or [] if c and int(c) > 0}
+
+
 def _request(cs: dict[str, Any], position: str | None) -> tuple[Any, ...]:
     """O que torna uma resposta valida: mesma sessao, rota e acao (id e tipo)."""
     action = cs.get("my_action") or {}
@@ -107,11 +119,14 @@ class PickBanSuggest:
         if self.ranker is not None and self.registry.active_in("pick_ban_suggest", cs.get("mode")):
             position = self.position_of(cs)
             key = _request(cs, position)
+            taken = _taken(cs)
             kept = self._advisor[1] if self._advisor and self._advisor[0] == key else None
             if kept is not None:
-                await self._publish(kept | {"stale": True})
+                left = [i for i in kept["items"] if i["champion_id"] not in taken]
+                await self._publish(kept | {"items": left, "stale": True})
             r = await self.gateway.get(LIST_URI[action["type"]])
             pool = [int(c) for c in r.body] if r.ok and isinstance(r.body, list) else []
+            pool = [c for c in pool if c not in taken]
             if action["type"] == "pick" and position:
                 pool = await self._in_lane(pool, position)
             view = cs | {"my_position": position}

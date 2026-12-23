@@ -713,7 +713,22 @@ def real_values(rec: Path) -> Reals:
     reals = anon.reals()
     # Tag real igual a constante da LCU (regiao do chat): nao e vazamento.
     reals.exact -= _LCU_CONSTANTS
+    # O daemon.jsonl da gravacao tambem pega o log do daemon em replay (AJ-05), que ja mostra os
+    # valores falsos dos cenarios: esses nao sao reais.
+    reals.exact = {s for s in reals.exact if not _FAKE_STR.search(s)}
+    reals.embedded = {s for s in reals.embedded if not _FAKE_STR.search(s)}
+    reals.ids = {i for i in reals.ids if not _is_fake_int(i)}
     return reals
+
+
+_FAKE_STR = re.compile(
+    r"00000000-0000-4000-[ab]000-\d{12}|^Jogador\d+$|^TAG\d+$|^10\.0\.0\.\d+$"
+    r"|^jogador\d+@example\.invalid$|^id-[a-z]+-\d+$"
+)
+
+
+def _is_fake_int(i: int) -> bool:
+    return 9_100_000 < i < 9_200_000 or 9_900_000_000 < i < 9_900_100_000
 
 
 # Cenarios desta gravacao ------------------------------------------------------------------
